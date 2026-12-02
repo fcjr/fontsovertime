@@ -1,11 +1,11 @@
 domain,hn_stories,hn_points,source
-simonwillison.net,143,61014,kagi-smallweb hn-popularity
-krebsonsecurity.com,84,25885,hn-popularity
-jeffgeerling.com,83,26195,kagi-smallweb hn-popularity hn-personal-blogs
-righto.com,69,13585,kagi-smallweb hn-popularity
-shkspr.mobi,50,13871,kagi-smallweb hn-popularity hn-personal-blogs
+simonwillison.net,146,62218,kagi-smallweb hn-popularity
+krebsonsecurity.com,86,26356,hn-popularity
+jeffgeerling.com,84,26369,kagi-smallweb hn-popularity hn-personal-blogs
+righto.com,70,13706,kagi-smallweb hn-popularity
+shkspr.mobi,53,14572,kagi-smallweb hn-popularity hn-personal-blogs
 lcamtuf.substack.com,49,11886,hn-popularity
-seangoedecke.com,44,16088,kagi-smallweb hn-popularity
+seangoedecke.com,46,16375,kagi-smallweb hn-popularity
 rachelbythebay.com,44,12996,kagi-smallweb hn-popularity
 jvns.ca,43,14550,kagi-smallweb hn-popularity
 fabiensanglard.net,42,12692,kagi-smallweb hn-popularity
@@ -13,98 +13,100 @@ pluralistic.net,41,11765,kagi-smallweb hn-popularity
 matklad.github.io,37,8988,kagi-smallweb hn-popularity
 construction-physics.com,37,8691,hn-popularity
 daringfireball.net,35,13842,kagi-smallweb hn-popularity
+lucumr.pocoo.org,33,9816,kagi-smallweb hn-popularity
 xeiaso.net,32,11517,kagi-smallweb hn-popularity hn-personal-blogs
-lucumr.pocoo.org,32,9331,kagi-smallweb hn-popularity
+dynomight.net,32,8750,kagi-smallweb hn-popularity
 stratechery.com,32,8715,hn-popularity
-dynomight.net,31,8511,kagi-smallweb hn-popularity
+terrytao.wordpress.com,32,7275,kagi-smallweb hn-popularity
 daniel.haxx.se,31,7802,kagi-smallweb hn-popularity
-danluu.com,30,10967,kagi-smallweb hn-popularity
+danluu.com,30,10971,kagi-smallweb hn-popularity
+gwern.net,30,7035,hn-popularity
 paulgraham.com,29,10809,hn-popularity
-gwern.net,29,6868,hn-popularity
-terrytao.wordpress.com,29,6143,kagi-smallweb hn-popularity
+computer.rip,29,7387,kagi-smallweb hn-popularity
 thebignewsletter.com,28,8965,hn-popularity
-computer.rip,28,7257,kagi-smallweb hn-popularity
 susam.net,27,6811,kagi-smallweb hn-popularity hn-personal-blogs
-martinfowler.com,26,5997,kagi-smallweb hn-popularity
+lemire.me,27,4917,kagi-smallweb hn-popularity
+martinfowler.com,26,6007,kagi-smallweb hn-popularity
 blog.jim-nielsen.com,25,10190,kagi-smallweb hn-popularity
 writings.stephenwolfram.com,25,8117,kagi-smallweb hn-popularity
-lemire.me,25,4410,kagi-smallweb hn-popularity
 bitsaboutmoney.com,24,6918,kagi-smallweb hn-popularity
 words.filippo.io,24,6560,kagi-smallweb
-wheresyoured.at,24,6500,hn-popularity
+wheresyoured.at,24,6500,kagi-smallweb hn-popularity
+filfre.net,24,5866,kagi-smallweb hn-popularity
 tedium.co,24,5694,kagi-smallweb hn-popularity
 abortretry.fail,24,4717,hn-popularity
+nullprogram.com,24,4504,kagi-smallweb hn-popularity
 resobscura.substack.com,24,4471,hn-popularity
 oldvcr.blogspot.com,24,4295,kagi-smallweb hn-popularity
+scottaaronson.blog,23,8267,kagi-smallweb hn-popularity
+eli.thegreenplace.net,23,4172,kagi-smallweb hn-popularity
 johndcook.com,23,3926,kagi-smallweb hn-popularity
+mitchellh.com,22,14660,kagi-smallweb hn-popularity
 antirez.com,22,10906,kagi-smallweb hn-popularity
 practical.engineering,22,6801,kagi-smallweb hn-popularity
+garymarcus.substack.com,22,5980,hn-popularity
+experimental-history.com,22,5827,kagi-smallweb hn-popularity
 ntietz.com,22,5401,kagi-smallweb hn-popularity hn-personal-blogs
+borretti.me,22,5276,kagi-smallweb hn-popularity hn-personal-blogs
 taylor.town,22,5205,kagi-smallweb hn-popularity hn-personal-blogs
-filfre.net,22,5170,kagi-smallweb hn-popularity
-nullprogram.com,22,4221,kagi-smallweb hn-popularity
-mitchellh.com,21,13566,kagi-smallweb hn-popularity
+marginalia.nu,21,7140,kagi-smallweb hn-popularity hn-personal-blogs
 matduggan.com,21,6594,kagi-smallweb hn-popularity hn-personal-blogs
-garymarcus.substack.com,21,5707,hn-popularity
-experimental-history.com,21,5597,hn-popularity
-borretti.me,21,5051,kagi-smallweb hn-popularity hn-personal-blogs
+geohot.github.io,21,6531,kagi-smallweb hn-popularity
 acoup.blog,21,4433,kagi-smallweb hn-popularity
-marginalia.nu,20,6912,kagi-smallweb hn-popularity hn-personal-blogs
 blog.jgc.org,20,6724,kagi-smallweb hn-personal-blogs
 lapcatsoftware.com,20,5962,kagi-smallweb hn-popularity
 bernsteinbear.com,20,3832,kagi-smallweb hn-popularity hn-personal-blogs
-eli.thegreenplace.net,20,3630,kagi-smallweb hn-popularity
-geohot.github.io,19,6128,kagi-smallweb hn-popularity
+unsung.aresluna.org,19,6020,kagi-smallweb hn-popularity
 schneier.com,19,5083,kagi-smallweb hn-popularity
 tonsky.me,18,10996,kagi-smallweb hn-popularity
 idiallo.com,18,7955,kagi-smallweb hn-popularity
 troyhunt.com,18,7103,kagi-smallweb hn-popularity hn-personal-blogs
-unsung.aresluna.org,18,5681,kagi-smallweb hn-popularity
+magazine.sebastianraschka.com,18,6265,hn-popularity
+blog.plover.com,18,4573,kagi-smallweb hn-popularity hn-personal-blogs
 mjg59.dreamwidth.org,18,4156,kagi-smallweb hn-popularity
+dfarq.homeip.net,18,4040,kagi-smallweb hn-popularity
 neal.fun,17,16444,hn-popularity
-magazine.sebastianraschka.com,17,6016,hn-popularity
-scottaaronson.blog,17,4711,kagi-smallweb hn-popularity
-blog.plover.com,17,4468,kagi-smallweb hn-popularity hn-personal-blogs
 research.swtch.com,17,4394,kagi-smallweb hn-popularity
 datagubbe.se,17,3959,kagi-smallweb hn-popularity
 tech.marksblogg.com,17,3642,kagi-smallweb hn-popularity
 entropicthoughts.com,17,3568,kagi-smallweb hn-popularity
 ploum.net,16,4120,kagi-smallweb hn-popularity hn-personal-blogs
-dfarq.homeip.net,16,3709,kagi-smallweb hn-popularity
 hillelwayne.com,16,3682,kagi-smallweb hn-popularity
 thechipletter.substack.com,16,2716,hn-popularity
+maurycyz.com,15,7951,kagi-smallweb hn-popularity
 derekthompson.org,15,5663,hn-popularity
+aphyr.com,15,5634,kagi-smallweb hn-popularity
 berthub.eu,15,4853,hn-popularity
 joanwestenberg.com,15,4833,hn-popularity
-henrikkarlsson.xyz,15,4603,hn-popularity
+henrikkarlsson.xyz,15,4603,kagi-smallweb hn-popularity
 joshwcomeau.com,15,4090,kagi-smallweb hn-popularity
 purplesyringa.moe,15,3649,kagi-smallweb hn-popularity
 drewdevault.com,15,3166,kagi-smallweb hn-popularity
-ratfactor.com,15,3071,kagi-smallweb hn-popularity
+ratfactor.com,15,3072,kagi-smallweb hn-popularity
+cs.cmu.edu,14,7487,hn-popularity
 patrick-breyer.de,14,5584,kagi-smallweb hn-popularity
-aphyr.com,14,5184,kagi-smallweb hn-popularity
 downtowndougbrown.com,14,4688,kagi-smallweb hn-popularity
 dmitry.gr,14,4142,kagi-smallweb hn-popularity
+ounapuu.ee,14,4008,kagi-smallweb hn-popularity hn-personal-blogs
 herman.bearblog.dev,14,4003,kagi-smallweb hn-popularity
 austinhenley.com,14,3589,kagi-smallweb hn-popularity hn-personal-blogs
 brooker.co.za,14,3519,kagi-smallweb hn-popularity
 sive.rs,14,3390,kagi-smallweb hn-popularity
 antonz.org,14,2859,kagi-smallweb hn-popularity
 devever.net,14,2737,hn-popularity hn-personal-blogs
+muratbuffalo.blogspot.com,14,2667,kagi-smallweb hn-popularity hn-personal-blogs
 ciechanow.ski,13,13132,kagi-smallweb hn-popularity
-maurycyz.com,13,7404,kagi-smallweb hn-popularity
 stackdiary.com,13,5839,hn-popularity
 mtlynch.io,13,5641,kagi-smallweb hn-popularity
 mitxela.com,13,5639,kagi-smallweb hn-popularity
-cs.cmu.edu,13,5097,hn-popularity
 minimaxir.com,13,5014,kagi-smallweb hn-popularity
 beej.us,13,4341,kagi-smallweb hn-popularity
+steveblank.com,13,3653,kagi-smallweb hn-popularity
 tbray.org,13,3520,kagi-smallweb hn-popularity
-ounapuu.ee,13,3389,kagi-smallweb hn-popularity hn-personal-blogs
 xkcd.com,13,3002,hn-popularity
 tidyfirst.substack.com,13,2955,hn-popularity
+jefftk.com,13,2798,kagi-smallweb hn-popularity hn-personal-blogs
 openmymind.net,13,2440,kagi-smallweb
-muratbuffalo.blogspot.com,13,2190,kagi-smallweb hn-popularity hn-personal-blogs
 nicole.express,13,2024,kagi-smallweb hn-popularity
 tratt.net,13,1949,kagi-smallweb hn-popularity
 blog.gingerbeardman.com,13,1743,kagi-smallweb
@@ -117,43 +119,45 @@ brendangregg.com,12,3871,kagi-smallweb hn-popularity
 gatesnotes.com,12,3772,hn-popularity
 astralcodexten.com,12,3624,hn-popularity
 jyn.dev,12,3421,kagi-smallweb hn-popularity
-steveblank.com,12,3167,kagi-smallweb hn-popularity
 admiralcloudberg.medium.com,12,3107,hn-popularity
 yosefk.com,12,2842,kagi-smallweb hn-popularity
-jefftk.com,12,2685,kagi-smallweb hn-popularity hn-personal-blogs
+mattkeeter.com,12,2522,kagi-smallweb hn-popularity hn-personal-blogs
 underjord.io,12,2286,kagi-smallweb hn-popularity
 verdagon.dev,12,2181,kagi-smallweb hn-popularity
 eieio.games,11,6083,kagi-smallweb hn-popularity
 ludic.mataroa.blog,11,5658,kagi-smallweb hn-popularity
+nolanlawson.com,11,4729,kagi-smallweb hn-popularity
 overreacted.io,11,4584,kagi-smallweb hn-popularity
-nolanlawson.com,11,4379,kagi-smallweb hn-popularity
 martinalderson.com,11,4184,kagi-smallweb hn-popularity
 jsomers.net,11,4023,kagi-smallweb hn-popularity
+dbushell.com,11,3996,kagi-smallweb hn-popularity
 lalitm.com,11,3886,kagi-smallweb hn-popularity
 blogsystem5.substack.com,11,3118,hn-popularity
+kevinboone.me,11,3095,kagi-smallweb
 olano.dev,11,2982,kagi-smallweb hn-popularity
-bitecode.dev,11,2968,hn-popularity
+bitecode.dev,11,2968,kagi-smallweb hn-popularity
+folklore.org,11,2852,hn-popularity
 blog.benjojo.co.uk,11,2783,kagi-smallweb hn-popularity
 bellard.org,11,2762,hn-popularity
 eugeneyan.com,11,2693,kagi-smallweb hn-popularity
 rubenerd.com,11,2651,kagi-smallweb hn-popularity
 michael.stapelberg.ch,11,2615,kagi-smallweb hn-popularity
-mattkeeter.com,11,2375,kagi-smallweb hn-popularity hn-personal-blogs
 raymii.org,11,2285,kagi-smallweb hn-popularity
 ianvisits.co.uk,11,1975,kagi-smallweb hn-popularity
 surfingcomplexity.blog,11,1941,kagi-smallweb
+signoregalilei.com,11,1871,kagi-smallweb
 vermaden.wordpress.com,11,1687,kagi-smallweb
-dbushell.com,10,3896,kagi-smallweb hn-popularity
 bcantrill.dtrace.org,10,3852,kagi-smallweb
 seths.blog,10,3635,kagi-smallweb hn-popularity
+fzakaria.com,10,3367,kagi-smallweb
 vickiboykis.com,10,3260,kagi-smallweb hn-popularity
 dwarkesh.com,10,3133,hn-popularity
-jepsen.io,10,3000,hn-popularity
+jepsen.io,10,3079,hn-popularity
+aresluna.org,10,3023,kagi-smallweb hn-popularity
 micahflee.com,10,2970,kagi-smallweb hn-popularity
 jakelazaroff.com,10,2958,kagi-smallweb hn-popularity hn-personal-blogs
 alexwlchan.net,10,2867,kagi-smallweb hn-popularity hn-personal-blogs
-dbreunig.com,10,2865,kagi-smallweb hn-popularity
-folklore.org,10,2699,hn-popularity
+dbreunig.com,10,2867,kagi-smallweb hn-popularity
 graydon2.dreamwidth.org,10,2676,hn-popularity
 calnewport.com,10,2564,kagi-smallweb hn-popularity
 blog.yossarian.net,10,2420,kagi-smallweb hn-personal-blogs
@@ -163,6 +167,7 @@ ssp.sh,10,2259,kagi-smallweb
 corecursive.com,10,2167,hn-popularity
 wingolog.org,10,2059,kagi-smallweb hn-popularity
 brandur.org,10,2049,kagi-smallweb hn-popularity
+masteringemacs.org,10,2046,kagi-smallweb hn-popularity
 morling.dev,10,1978,kagi-smallweb hn-personal-blogs
 honest-broker.com,10,1852,hn-popularity
 lock.cmpxchg8b.com,9,4200,hn-popularity
@@ -173,45 +178,45 @@ anildash.com,9,3118,kagi-smallweb hn-popularity
 danq.me,9,3077,kagi-smallweb
 it-notes.dragas.net,9,2992,kagi-smallweb hn-popularity
 corrode.dev,9,2743,hn-popularity
-kevinboone.me,9,2605,kagi-smallweb
+allthingsdistributed.com,9,2668,kagi-smallweb hn-popularity
 allenpike.com,9,2499,hn-popularity hn-personal-blogs
 blog.cryptographyengineering.com,9,2491,kagi-smallweb hn-popularity
 viewfromthewing.com,9,2463,hn-popularity
 gaultier.github.io,9,2380,kagi-smallweb
 ascii.textfiles.com,9,2320,kagi-smallweb hn-popularity
 qntm.org,9,2238,kagi-smallweb hn-popularity
+phoboslab.org,9,2162,kagi-smallweb hn-popularity
 ben-evans.com,9,2105,kagi-smallweb hn-popularity
-daemonology.net,9,2038,kagi-smallweb hn-popularity
+daemonology.net,9,2056,kagi-smallweb hn-popularity
 en.andros.dev,9,2011,kagi-smallweb
 popovicu.com,9,1928,kagi-smallweb hn-popularity
 notes.eatonphil.com,9,1894,kagi-smallweb hn-personal-blogs
 lilianweng.github.io,9,1825,kagi-smallweb
 softwaredoug.com,9,1777,kagi-smallweb hn-personal-blogs
-masteringemacs.org,9,1753,kagi-smallweb hn-popularity
+mattlakeman.org,9,1750,kagi-smallweb hn-popularity
+johncarlosbaez.wordpress.com,9,1736,kagi-smallweb hn-popularity
 blog.samaltman.com,9,1725,kagi-smallweb hn-popularity
 two-wrongs.com,9,1669,hn-popularity
 jacquesmattheij.com,9,1650,kagi-smallweb hn-popularity
-signoregalilei.com,9,1583,kagi-smallweb
 ericmigi.com,8,5932,hn-popularity
 samwho.dev,8,4682,kagi-smallweb hn-popularity
-nullpt.rs,8,3512,kagi-smallweb
+nullpt.rs,8,3533,kagi-smallweb
+rakhim.exotext.com,8,3515,kagi-smallweb hn-popularity
 refactoringenglish.com,8,3472,kagi-smallweb hn-popularity
 davidoks.blog,8,3427,hn-popularity
 blog.miguelgrinberg.com,8,3001,kagi-smallweb
 danielchasehooper.com,8,2841,kagi-smallweb hn-popularity
 redblobgames.com,8,2742,kagi-smallweb hn-popularity
-aresluna.org,8,2453,kagi-smallweb hn-popularity
 anderegg.ca,8,2452,kagi-smallweb hn-personal-blogs
+prog21.dadgum.com,8,2245,hn-popularity
 baldurbjarnason.com,8,2233,kagi-smallweb hn-popularity
 blog.ericgoldman.org,8,2169,kagi-smallweb
 xn--gckvb8fzb.com,8,2157,kagi-smallweb hn-popularity
 copetti.org,8,2152,kagi-smallweb hn-popularity
-fzakaria.com,8,2084,kagi-smallweb
 without.boats,8,2003,kagi-smallweb hn-popularity
 longform.asmartbear.com,8,1982,kagi-smallweb
 blog.cr.yp.to,8,1946,kagi-smallweb hn-popularity
 palant.info,8,1902,kagi-smallweb hn-popularity
-phoboslab.org,8,1894,kagi-smallweb hn-popularity
 benhoyt.com,8,1888,kagi-smallweb hn-popularity hn-personal-blogs
 sethmlarson.dev,8,1867,kagi-smallweb
 mcyoung.xyz,8,1867,kagi-smallweb hn-popularity
@@ -222,10 +227,10 @@ chriscoyier.net,8,1645,kagi-smallweb hn-popularity
 thenumb.at,8,1635,kagi-smallweb
 ochagavia.nl,8,1606,kagi-smallweb hn-personal-blogs
 lethain.com,8,1592,kagi-smallweb hn-popularity
-mattlakeman.org,8,1589,kagi-smallweb hn-popularity
 world.hey.com,8,1559,kagi-smallweb hn-personal-blogs
+kalzumeus.com,8,1546,kagi-smallweb hn-popularity
 probablydance.com,8,1515,kagi-smallweb hn-popularity
-johncarlosbaez.wordpress.com,8,1422,kagi-smallweb hn-popularity
+mceglowski.substack.com,8,1433,hn-popularity
 scattered-thoughts.net,8,1407,kagi-smallweb hn-popularity
 interconnected.org,8,1379,kagi-smallweb
 kerkour.com,8,1276,kagi-smallweb hn-popularity
@@ -233,19 +238,20 @@ walzr.com,7,6567,hn-popularity
 geoffreylitt.com,7,3736,kagi-smallweb hn-popularity
 idlewords.com,7,3088,kagi-smallweb hn-popularity
 raptitude.com,7,2996,kagi-smallweb hn-popularity
-rakhim.exotext.com,7,2943,kagi-smallweb hn-popularity
 blinry.org,7,2903,kagi-smallweb hn-popularity
 alexharri.com,7,2692,kagi-smallweb hn-popularity
 vgel.me,7,2603,kagi-smallweb hn-popularity
 makingsoftware.com,7,2530,hn-popularity
 werd.io,7,2471,kagi-smallweb hn-personal-blogs
-allthingsdistributed.com,7,2452,kagi-smallweb hn-popularity
+nicholas.carlini.com,7,2428,kagi-smallweb
 tylercipriani.com,7,2362,kagi-smallweb hn-popularity
 xania.org,7,2332,kagi-smallweb hn-popularity
 soatok.blog,7,2118,kagi-smallweb hn-popularity hn-personal-blogs
 kristoff.it,7,2095,kagi-smallweb hn-popularity
 bessstillman.substack.com,7,2024,hn-popularity
 avi.im,7,1951,kagi-smallweb
+lyra.horse,7,1906,kagi-smallweb
+dotat.at,7,1904,kagi-smallweb hn-popularity hn-personal-blogs
 lisyarus.github.io,7,1846,kagi-smallweb
 512pixels.net,7,1843,kagi-smallweb hn-popularity
 jasoneckert.github.io,7,1814,kagi-smallweb hn-personal-blogs
@@ -261,21 +267,22 @@ gleam.run,7,1619,hn-popularity
 maggieappleton.com,7,1616,kagi-smallweb hn-popularity
 henrikwarne.com,7,1610,kagi-smallweb
 calpaterson.com,7,1599,kagi-smallweb hn-popularity
+norvig.com,7,1591,hn-popularity
 til.simonwillison.net,7,1575,kagi-smallweb
 mmapped.blog,7,1552,kagi-smallweb
 jakearchibald.com,7,1482,kagi-smallweb hn-popularity
 bitfieldconsulting.com,7,1481,kagi-smallweb hn-popularity
 aethermug.com,7,1472,kagi-smallweb
 davidrevoy.com,7,1458,kagi-smallweb hn-popularity
+healeycodes.com,7,1437,kagi-smallweb
 j3s.sh,7,1412,kagi-smallweb hn-popularity
-kalzumeus.com,7,1406,hn-popularity
+xenodium.com,7,1380,kagi-smallweb hn-personal-blogs
 paulkrugman.substack.com,7,1356,hn-popularity
 orlp.net,7,1346,kagi-smallweb hn-popularity hn-personal-blogs
 blog.greg.technology,7,1332,kagi-smallweb
 blog.glyph.im,7,1329,kagi-smallweb
 jacobfilipp.com,7,1321,kagi-smallweb
 lewiscampbell.tech,7,1319,kagi-smallweb
-mceglowski.substack.com,7,1276,hn-popularity
 rednafi.com,7,1256,kagi-smallweb hn-popularity
 brainbaking.com,7,1256,kagi-smallweb
 neugierig.org,7,1192,kagi-smallweb hn-popularity
@@ -298,22 +305,20 @@ karpathy.github.io,6,2835,kagi-smallweb hn-popularity
 neilzone.co.uk,6,2774,kagi-smallweb hn-popularity
 jacobbartlett.substack.com,6,2737,hn-popularity
 waxy.org,6,2612,kagi-smallweb hn-popularity
+nelson.cloud,6,2602,kagi-smallweb hn-personal-blogs
 mrbruh.com,6,2547,kagi-smallweb hn-popularity
 mariozechner.at,6,2492,kagi-smallweb hn-popularity
 michaelgeist.ca,6,2428,kagi-smallweb hn-popularity
 axleos.com,6,2300,hn-popularity
 build-your-own.org,6,2128,hn-popularity
+xenaproject.wordpress.com,6,1966,kagi-smallweb
 diamondgeezer.blogspot.com,6,1928,hn-popularity
-nicholas.carlini.com,6,1927,kagi-smallweb
 drobinin.com,6,1901,kagi-smallweb
 amygoodchild.com,6,1889,kagi-smallweb hn-popularity
 kk.org,6,1888,kagi-smallweb hn-popularity
 httptoolkit.com,6,1856,hn-popularity
-prog21.dadgum.com,6,1849,hn-popularity
 robinsloan.com,6,1847,kagi-smallweb hn-popularity
 vadimkravcenko.com,6,1808,hn-popularity hn-personal-blogs
-dotat.at,6,1789,kagi-smallweb hn-popularity hn-personal-blogs
-lyra.horse,6,1783,kagi-smallweb
 martin.kleppmann.com,6,1761,kagi-smallweb hn-popularity
 futilitycloset.com,6,1746,kagi-smallweb hn-popularity
 ben.page,6,1681,kagi-smallweb hn-popularity
@@ -322,6 +327,7 @@ stephendiehl.com,6,1662,kagi-smallweb hn-popularity
 alexmolas.com,6,1650,kagi-smallweb hn-popularity hn-personal-blogs
 moultano.wordpress.com,6,1648,kagi-smallweb hn-popularity
 blog.nelhage.com,6,1629,kagi-smallweb
+iankduncan.com,6,1619,kagi-smallweb
 louwrentius.com,6,1591,kagi-smallweb
 read.engineerscodex.com,6,1582,hn-popularity
 mazzo.li,6,1555,kagi-smallweb
@@ -335,13 +341,13 @@ notgull.net,6,1483,kagi-smallweb
 andreinc.net,6,1470,kagi-smallweb hn-popularity
 huyenchip.com,6,1461,kagi-smallweb
 agwa.name,6,1459,kagi-smallweb
-norvig.com,6,1440,hn-popularity
 ma.tt,6,1422,kagi-smallweb hn-popularity
 whynothugo.nl,6,1420,kagi-smallweb
 gustedt.wordpress.com,6,1389,kagi-smallweb
 30fps.net,6,1363,kagi-smallweb
 blog.codingconfessions.com,6,1359,hn-popularity
-virtuallyfun.com,6,1343,kagi-smallweb hn-popularity
+virtuallyfun.com,6,1351,kagi-smallweb hn-popularity
+beyondloom.com,6,1343,kagi-smallweb hn-popularity
 fi-le.net,6,1341,kagi-smallweb
 andre.arko.net,6,1332,kagi-smallweb
 blog.maximeheckel.com,6,1310,kagi-smallweb
@@ -350,11 +356,11 @@ byroot.github.io,6,1293,kagi-smallweb
 gregorygundersen.com,6,1272,kagi-smallweb
 bunniestudios.com,6,1267,kagi-smallweb hn-popularity
 joeyh.name,6,1262,kagi-smallweb hn-popularity
-xenodium.com,6,1258,kagi-smallweb hn-personal-blogs
 abuseofnotation.github.io,6,1247,kagi-smallweb
 ishadeed.com,6,1238,kagi-smallweb
 blog.demofox.org,6,1237,kagi-smallweb
 taoofmac.com,6,1232,kagi-smallweb hn-popularity hn-personal-blogs
+autodidacts.io,6,1229,kagi-smallweb
 hakibenita.com,6,1223,kagi-smallweb
 nibblestew.blogspot.com,6,1207,kagi-smallweb hn-popularity
 beautifulpublicdata.com,6,1199,kagi-smallweb
@@ -367,25 +373,32 @@ blog.brixit.nl,6,1088,kagi-smallweb hn-popularity
 blog.koehntopp.info,6,1086,kagi-smallweb
 kguttag.com,6,1029,kagi-smallweb
 pagetable.com,6,958,hn-popularity
+movq.de,6,909,kagi-smallweb
 lukeplant.me.uk,6,892,kagi-smallweb hn-personal-blogs
 centauri-dreams.org,6,858,kagi-smallweb
 blog.pkh.me,6,843,kagi-smallweb
+leancrew.com,6,702,kagi-smallweb
 ben-mini.com,5,3551,kagi-smallweb hn-popularity
 fortressofdoors.com,5,3474,kagi-smallweb hn-popularity hn-personal-blogs
 orchidfiles.com,5,3442,kagi-smallweb hn-popularity
 unix.foo,5,3000,kagi-smallweb hn-popularity
 simedw.com,5,2427,kagi-smallweb
-nelson.cloud,5,2258,kagi-smallweb hn-personal-blogs
+scotthelme.co.uk,5,2272,kagi-smallweb hn-popularity
 lunduke.locals.com,5,2172,hn-popularity
 birchtree.me,5,2164,kagi-smallweb
 mertbulan.com,5,2150,kagi-smallweb hn-popularity
 alecmuffett.com,5,2098,kagi-smallweb
+blog.tymscar.com,5,2051,kagi-smallweb
+blog.jsbarretto.com,5,1942,kagi-smallweb
+jola.dev,5,1915,kagi-smallweb hn-popularity
 worksonmymachine.substack.com,5,1869,hn-popularity
+icode4.coffee,5,1855,kagi-smallweb
 stephango.com,5,1850,kagi-smallweb
 pages.cs.wisc.edu,5,1784,hn-popularity
 joshcollinsworth.com,5,1783,kagi-smallweb
 cprimozic.net,5,1717,kagi-smallweb
-xenaproject.wordpress.com,5,1631,kagi-smallweb
+notesbylex.com,5,1716,kagi-smallweb
+hypercritical.co,5,1687,kagi-smallweb hn-popularity
 ersei.net,5,1611,kagi-smallweb
 daniel.lawrence.lu,5,1580,kagi-smallweb hn-popularity
 nuejs.org,5,1552,hn-popularity
@@ -398,13 +411,15 @@ xuanwo.io,5,1484,kagi-smallweb
 manuelmoreale.com,5,1445,kagi-smallweb hn-personal-blogs
 amazingcto.com,5,1427,hn-popularity
 charity.wtf,5,1420,hn-popularity
+frantic.im,5,1418,kagi-smallweb hn-popularity hn-personal-blogs
 blog.liw.fi,5,1394,kagi-smallweb
 stavros.io,5,1389,kagi-smallweb hn-popularity
 codemanship.wordpress.com,5,1387,kagi-smallweb
 fromjason.xyz,5,1357,kagi-smallweb hn-popularity
 successfulsoftware.net,5,1339,kagi-smallweb
+wilsoniumite.com,5,1337,kagi-smallweb hn-popularity
 jank-lang.org,5,1316,kagi-smallweb
-philipotoole.com,5,1308,kagi-smallweb
+philipotoole.com,5,1309,kagi-smallweb
 craigmod.com,5,1301,kagi-smallweb hn-popularity hn-personal-blogs
 thehftguy.com,5,1295,kagi-smallweb hn-popularity
 steveklabnik.com,5,1291,kagi-smallweb
@@ -419,16 +434,16 @@ josem.co,5,1224,kagi-smallweb
 windytan.com,5,1218,kagi-smallweb hn-popularity
 embracethered.com,5,1218,kagi-smallweb
 jeremykun.com,5,1212,kagi-smallweb hn-popularity
-beyondloom.com,5,1212,kagi-smallweb hn-popularity
+timdbg.com,5,1209,kagi-smallweb
 destroyallsoftware.com,5,1203,hn-popularity
 simonschreibt.de,5,1189,kagi-smallweb
-iankduncan.com,5,1189,kagi-smallweb
+herbsutter.com,5,1186,kagi-smallweb
 kevinlynagh.com,5,1179,kagi-smallweb
 blog.matthewbrunelle.com,5,1168,kagi-smallweb
 meyerweb.com,5,1153,kagi-smallweb
 markround.com,5,1150,kagi-smallweb
 matt.might.net,5,1118,hn-popularity
-autodidacts.io,5,1114,kagi-smallweb
+micjm.com,5,1106,kagi-smallweb
 jamesshore.com,5,1101,kagi-smallweb hn-personal-blogs
 nnethercote.github.io,5,1099,kagi-smallweb
 cliffle.com,5,1094,kagi-smallweb hn-popularity
@@ -438,9 +453,10 @@ maxread.substack.com,5,1091,hn-popularity
 ahelwer.ca,5,1067,kagi-smallweb
 jpcamara.com,5,1065,kagi-smallweb
 ferd.ca,5,1064,kagi-smallweb hn-popularity
+danielsada.tech,5,1064,kagi-smallweb hn-personal-blogs
 dri.es,5,1060,kagi-smallweb
+vitalik.eth.limo,5,1059,kagi-smallweb
 daverupert.com,5,1033,kagi-smallweb
-vitalik.eth.limo,5,1025,kagi-smallweb
 papersplease.org,5,1013,kagi-smallweb
 steve-yegge.medium.com,5,1004,hn-popularity
 boz.com,5,991,kagi-smallweb
@@ -459,12 +475,13 @@ zverok.space,5,937,kagi-smallweb
 pointersgonewild.com,5,913,kagi-smallweb
 arcadeblogger.com,5,904,kagi-smallweb
 ashvardanian.com,5,873,kagi-smallweb hn-personal-blogs
-healeycodes.com,5,860,kagi-smallweb
+akkartik.name,5,865,kagi-smallweb
+blog.regehr.org,5,863,kagi-smallweb hn-popularity
 journal.stuffwithstuff.com,5,856,kagi-smallweb hn-popularity
+wadetregaskis.com,5,841,kagi-smallweb
 yummymelon.com,5,811,kagi-smallweb
 caseyhandmer.wordpress.com,5,801,kagi-smallweb hn-popularity
 thephd.dev,5,790,kagi-smallweb
-movq.de,5,778,kagi-smallweb
 mssv.net,5,754,kagi-smallweb hn-personal-blogs
 v5.chriskrycho.com,5,706,kagi-smallweb
 svpow.com,5,695,kagi-smallweb
@@ -475,6 +492,7 @@ timsh.org,4,2928,kagi-smallweb hn-popularity
 crawshaw.io,4,2872,kagi-smallweb hn-popularity
 cabel.com,4,2650,kagi-smallweb hn-popularity
 buchodi.com,4,2591,kagi-smallweb hn-popularity
+iter.ca,4,2383,kagi-smallweb hn-popularity
 chadnauseam.com,4,2356,kagi-smallweb hn-popularity
 manualdousuario.net,4,2318,kagi-smallweb
 grantslatton.com,4,2191,kagi-smallweb hn-popularity
@@ -482,18 +500,15 @@ grantslatton.com,4,2191,kagi-smallweb hn-popularity
 alicegg.tech,4,2182,kagi-smallweb hn-personal-blogs
 not-ship.com,4,2178,hn-popularity
 awesomekling.substack.com,4,2106,hn-popularity
-chriskiehl.com,4,2080,kagi-smallweb hn-popularity
+chriskiehl.com,4,2081,kagi-smallweb hn-popularity
 matan-h.com,4,2073,kagi-smallweb hn-popularity
 sambent.com,4,2053,kagi-smallweb hn-popularity
-scotthelme.co.uk,4,2042,kagi-smallweb hn-popularity
 christianselig.com,4,1992,kagi-smallweb
 visualrambling.space,4,1930,kagi-smallweb
 jenson.org,4,1911,kagi-smallweb hn-popularity
 sprocketfox.io,4,1910,kagi-smallweb
 bryanbraun.com,4,1840,kagi-smallweb hn-popularity
-icode4.coffee,4,1716,kagi-smallweb
 ankursethi.com,4,1712,kagi-smallweb
-jola.dev,4,1710,kagi-smallweb hn-popularity
 blog.frost.kiwi,4,1702,kagi-smallweb
 alexschapiro.com,4,1648,kagi-smallweb
 andrewkchan.dev,4,1642,hn-popularity
@@ -510,23 +525,25 @@ darrellowens.substack.com,4,1490,hn-popularity
 varun.ch,4,1460,kagi-smallweb
 drew.silcock.dev,4,1431,kagi-smallweb
 lr0.org,4,1420,kagi-smallweb hn-popularity
-furbo.org,4,1391,kagi-smallweb
+furbo.org,4,1392,kagi-smallweb
 sebastianraschka.com,4,1389,kagi-smallweb
 jmmv.dev,4,1383,kagi-smallweb hn-personal-blogs
+blog.startifact.com,4,1374,kagi-smallweb hn-popularity
 noahpinion.substack.com,4,1372,hn-popularity
-hypercritical.co,4,1371,kagi-smallweb hn-popularity
 notes.alinpanaitiu.com,4,1370,hn-popularity
 blog.danielh.cc,4,1361,kagi-smallweb
 hforsten.com,4,1357,kagi-smallweb
-blog.tymscar.com,4,1350,kagi-smallweb
-frantic.im,4,1315,kagi-smallweb hn-popularity hn-personal-blogs
+nathan.rs,4,1321,kagi-smallweb
+herecomesthemoon.net,4,1309,kagi-smallweb
 quarter--mile.com,4,1281,kagi-smallweb
 neelc.org,4,1276,kagi-smallweb hn-popularity
 blog.glyphdrawing.club,4,1266,kagi-smallweb
 ghuntley.com,4,1263,kagi-smallweb
 vidarholen.net,4,1248,kagi-smallweb
+rhaas.blogspot.com,4,1237,kagi-smallweb hn-popularity
 haskellforall.com,4,1234,kagi-smallweb hn-popularity
 xorvoid.com,4,1228,kagi-smallweb hn-personal-blogs
+p.migdal.pl,4,1225,kagi-smallweb hn-popularity
 electrospaces.net,4,1225,kagi-smallweb
 solipsys.co.uk,4,1214,hn-popularity
 xlii.space,4,1212,kagi-smallweb
@@ -541,10 +558,10 @@ sheldonbrown.com,4,1145,kagi-smallweb
 lexaloffle.com,4,1138,kagi-smallweb hn-popularity
 rahuljuliato.com,4,1138,kagi-smallweb hn-popularity
 garrit.xyz,4,1118,kagi-smallweb hn-popularity
+qsantos.fr,4,1114,kagi-smallweb hn-personal-blogs
 jacobian.org,4,1110,kagi-smallweb hn-popularity
 box2d.org,4,1109,kagi-smallweb
 amanvir.com,4,1094,kagi-smallweb hn-popularity
-wilsoniumite.com,4,1090,kagi-smallweb hn-popularity
 blogs.igalia.com,4,1087,kagi-smallweb
 boston.conman.org,4,1080,kagi-smallweb hn-personal-blogs
 tuananh.net,4,1077,kagi-smallweb hn-popularity
@@ -553,8 +570,8 @@ larstofus.com,4,1074,kagi-smallweb
 thehistoryblog.com,4,1071,kagi-smallweb
 elijahpotter.dev,4,1064,kagi-smallweb
 scd31.com,4,1062,kagi-smallweb
+moq.dev,4,1059,kagi-smallweb
 boyter.org,4,1056,kagi-smallweb hn-popularity hn-personal-blogs
-herbsutter.com,4,1037,kagi-smallweb
 onemileatatime.com,4,1032,hn-popularity
 erikbern.com,4,1022,kagi-smallweb hn-popularity
 12gramsofcarbon.com,4,1004,hn-popularity
@@ -564,8 +581,8 @@ jasonfantl.com,4,986,kagi-smallweb
 ralfj.de,4,982,kagi-smallweb
 gingerbill.org,4,981,kagi-smallweb
 neilmadden.blog,4,973,kagi-smallweb
+blog.persistent.info,4,971,kagi-smallweb
 floooh.github.io,4,970,kagi-smallweb
-blog.persistent.info,4,968,kagi-smallweb
 worseonpurpose.com,4,964,hn-popularity
 readonlymemo.com,4,958,kagi-smallweb
 adamj.eu,4,950,kagi-smallweb
@@ -598,7 +615,7 @@ gregegan.net,4,869,kagi-smallweb
 bentasker.co.uk,4,863,kagi-smallweb hn-personal-blogs
 macchaffee.com,4,857,kagi-smallweb hn-personal-blogs
 specbranch.com,4,856,kagi-smallweb hn-popularity hn-personal-blogs
-bret.dk,4,838,kagi-smallweb
+bret.dk,4,839,kagi-smallweb
 stitcher.io,4,822,kagi-smallweb hn-popularity
 christianheilmann.com,4,818,kagi-smallweb
 charlespetzold.com,4,807,kagi-smallweb hn-popularity
@@ -606,14 +623,13 @@ essenceia.github.io,4,804,kagi-smallweb
 fractalfir.github.io,4,798,kagi-smallweb
 passo.uno,4,798,kagi-smallweb
 jxnl.co,4,795,kagi-smallweb
+netmeister.org,4,788,kagi-smallweb hn-popularity
 zknill.io,4,782,kagi-smallweb
 blog.haschek.at,4,780,kagi-smallweb hn-popularity
 zackoverflow.dev,4,777,kagi-smallweb
 jacob.gold,4,760,kagi-smallweb
-blog.regehr.org,4,750,kagi-smallweb hn-popularity
 spacebar.news,4,749,kagi-smallweb
 projectgus.com,4,748,kagi-smallweb
-danielsada.tech,4,743,kagi-smallweb hn-personal-blogs
 blog.zarfhome.com,4,742,kagi-smallweb
 technoblogy.com,4,741,kagi-smallweb
 belkadan.com,4,740,kagi-smallweb
@@ -625,10 +641,8 @@ hiandrewquinn.github.io,4,726,hn-popularity
 jvt.me,4,725,kagi-smallweb hn-personal-blogs
 jackkelly.name,4,721,kagi-smallweb
 serd.es,4,710,kagi-smallweb
-akkartik.name,4,709,kagi-smallweb
 jack-vanlightly.com,4,707,kagi-smallweb
 funcall.blogspot.com,4,703,kagi-smallweb
-wadetregaskis.com,4,700,kagi-smallweb
 blog.julik.nl,4,700,kagi-smallweb
 rodneybrooks.com,4,697,kagi-smallweb
 stevelosh.com,4,695,kagi-smallweb hn-popularity
@@ -640,6 +654,7 @@ gregoryszorc.com,4,678,kagi-smallweb
 obrhubr.org,4,666,kagi-smallweb
 maplant.com,4,649,kagi-smallweb
 linuxjedi.co.uk,4,648,kagi-smallweb
+alperenkeles.com,4,647,kagi-smallweb
 blog.codinghorror.com,4,638,kagi-smallweb hn-popularity
 sandordargo.com,4,635,kagi-smallweb
 constructionphysics.substack.com,4,628,hn-popularity
@@ -667,22 +682,24 @@ nrk.neocities.org,4,523,kagi-smallweb
 mathenchant.wordpress.com,4,512,kagi-smallweb
 mattgreer.dev,4,507,kagi-smallweb
 int10h.org,4,504,kagi-smallweb
-leancrew.com,4,491,kagi-smallweb
 mnot.net,4,488,kagi-smallweb
-fgiesen.wordpress.com,4,458,kagi-smallweb hn-popularity
+fgiesen.wordpress.com,4,471,kagi-smallweb hn-popularity
+karpathy.bearblog.dev,3,3965,kagi-smallweb
 thereallo.dev,3,3541,kagi-smallweb
 mayerowitz.io,3,3326,kagi-smallweb hn-popularity
 bbycroft.net,3,3204,hn-popularity
 jimmyhmiller.github.io,3,2731,hn-popularity
-karpathy.bearblog.dev,3,2561,kagi-smallweb
+jayd.ml,3,2725,kagi-smallweb hn-popularity
 file770.com,3,2400,hn-popularity
 thatprivacyguy.com,3,2390,kagi-smallweb hn-popularity
 laplab.me,3,2369,kagi-smallweb hn-popularity
 jamesbvaughan.com,3,2284,kagi-smallweb hn-popularity
 blog.alexellis.io,3,2254,kagi-smallweb
 tombedor.dev,3,2208,kagi-smallweb hn-popularity
+gruhn.me,3,2197,kagi-smallweb
 switowski.com,3,2101,kagi-smallweb hn-popularity
 matt.sh,3,2099,kagi-smallweb
+weli.dev,3,2092,kagi-smallweb
 tenderlovemaking.com,3,2086,kagi-smallweb
 maxleiter.com,3,2079,kagi-smallweb hn-popularity hn-personal-blogs
 dmitrybrant.com,3,1999,kagi-smallweb hn-popularity
@@ -692,12 +709,16 @@ people.kernel.org,3,1901,kagi-smallweb
 nooneshappy.com,3,1847,kagi-smallweb hn-popularity
 calv.info,3,1834,kagi-smallweb
 leanrada.com,3,1830,kagi-smallweb hn-popularity
+blog.nns.ee,3,1794,kagi-smallweb hn-popularity
+scottjg.com,3,1788,hn-popularity
 steipete.me,3,1771,kagi-smallweb hn-popularity
-iter.ca,3,1764,kagi-smallweb hn-popularity
+macanorak.com,3,1720,kagi-smallweb
+www-cs-faculty.stanford.edu,3,1704,hn-popularity
 eidel.io,3,1691,kagi-smallweb
 dkb.blog,3,1689,hn-popularity
 anvaka.github.io,3,1689,hn-popularity
 claytonwramsey.com,3,1678,kagi-smallweb
+ncase.me,3,1677,hn-popularity
 0xkato.xyz,3,1676,kagi-smallweb hn-popularity
 engineersneedart.com,3,1657,kagi-smallweb
 lina.sh,3,1655,kagi-smallweb
@@ -707,14 +728,16 @@ adriano.fyi,3,1639,kagi-smallweb hn-personal-blogs
 matthewstrom.com,3,1619,hn-popularity
 anandsanwal.me,3,1600,kagi-smallweb hn-popularity
 blog.wilsonl.in,3,1598,kagi-smallweb
+burntsushi.net,3,1574,kagi-smallweb hn-popularity
 jenn.site,3,1554,kagi-smallweb
+nicolasbouliane.com,3,1526,kagi-smallweb
 neatnik.net,3,1497,kagi-smallweb
 blog.jakesaunders.dev,3,1471,kagi-smallweb
 stevehanov.ca,3,1462,kagi-smallweb hn-popularity
 deadlanguagesociety.com,3,1460,hn-popularity
 iamvishnu.com,3,1449,kagi-smallweb hn-personal-blogs
 catskull.net,3,1448,kagi-smallweb hn-popularity
-stevekrouse.com,3,1425,kagi-smallweb
+stevekrouse.com,3,1426,kagi-smallweb
 endler.dev,3,1419,kagi-smallweb
 jackpoulson.substack.com,3,1417,hn-popularity
 jameshaydon.github.io,3,1387,kagi-smallweb hn-popularity
@@ -730,21 +753,19 @@ noperator.dev,3,1258,kagi-smallweb
 this.weekinsecurity.com,3,1258,hn-popularity
 lorenstew.art,3,1239,kagi-smallweb
 timkellogg.me,3,1235,kagi-smallweb hn-popularity
+danilafe.com,3,1234,kagi-smallweb hn-popularity
 thomask.sdf.org,3,1228,hn-popularity hn-personal-blogs
 robertheaton.com,3,1196,kagi-smallweb hn-popularity
-blog.jsbarretto.com,3,1180,kagi-smallweb
 blog.senko.net,3,1166,kagi-smallweb hn-personal-blogs
 blog.0x7d0.dev,3,1165,kagi-smallweb hn-popularity
 technicalwriting.dev,3,1149,kagi-smallweb
 nishtahir.com,3,1143,kagi-smallweb
+blog.infected.systems,3,1135,kagi-smallweb
 iliana.fyi,3,1134,kagi-smallweb
 blog.ctms.me,3,1131,kagi-smallweb
 blog.fogus.me,3,1116,kagi-smallweb hn-popularity hn-personal-blogs
 jackcook.com,3,1111,kagi-smallweb
-herecomesthemoon.net,3,1092,kagi-smallweb
 johnnydecimal.com,3,1089,kagi-smallweb
-notesbylex.com,3,1082,kagi-smallweb
-blog.startifact.com,3,1081,kagi-smallweb hn-popularity
 scotto.me,3,1078,kagi-smallweb
 awesomekling.github.io,3,1066,hn-popularity
 lars.ingebrigtsen.no,3,1064,kagi-smallweb
@@ -764,7 +785,6 @@ blog.hofstede.it,3,1032,kagi-smallweb hn-popularity
 giuliomagnifico.blog,3,1031,kagi-smallweb hn-personal-blogs
 wizardzines.com,3,1031,hn-popularity
 mrmarket.lol,3,1029,kagi-smallweb hn-popularity
-nathan.rs,3,1026,kagi-smallweb
 mynoise.net,3,1022,kagi-smallweb
 crisesnotes.com,3,1015,hn-popularity
 dnhkng.github.io,3,1015,kagi-smallweb
@@ -778,22 +798,21 @@ sankalp.bearblog.dev,3,979,kagi-smallweb
 lexi-lambda.github.io,3,971,kagi-smallweb
 10maurycy10.github.io,3,967,hn-popularity
 craftinginterpreters.com,3,962,hn-popularity
-moq.dev,3,958,kagi-smallweb
+george.mand.is,3,953,kagi-smallweb
 matt.blwt.io,3,941,kagi-smallweb
 robinlinacre.com,3,941,kagi-smallweb
 jeffhuang.com,3,941,hn-popularity
 boydkane.com,3,937,kagi-smallweb
 coryzue.com,3,935,kagi-smallweb hn-popularity
 tynan.com,3,934,kagi-smallweb hn-personal-blogs
-qsantos.fr,3,932,kagi-smallweb hn-personal-blogs
 yaky.dev,3,928,kagi-smallweb
 vincentschmalbach.com,3,928,kagi-smallweb
 rachsmith.com,3,927,kagi-smallweb
 chollinger.com,3,925,kagi-smallweb
+nickvsnetworking.com,3,919,kagi-smallweb
 codeconfessions.substack.com,3,916,hn-personal-blogs
 blog.nuclearsecrecy.com,3,906,kagi-smallweb hn-popularity
 evilsocket.net,3,906,kagi-smallweb
-p.migdal.pl,3,897,kagi-smallweb hn-popularity
 erichartford.com,3,894,kagi-smallweb
 macwright.com,3,889,kagi-smallweb hn-popularity
 maxrozen.com,3,878,kagi-smallweb hn-personal-blogs
@@ -819,6 +838,7 @@ bytesauna.com,3,796,kagi-smallweb
 lastweekinaws.com,3,795,kagi-smallweb
 cybercultural.com,3,793,kagi-smallweb
 wattenberger.com,3,792,kagi-smallweb
+huijzer.xyz,3,790,kagi-smallweb
 boringsql.com,3,789,kagi-smallweb
 a1k0n.net,3,787,kagi-smallweb
 photonlines.substack.com,3,785,hn-personal-blogs
@@ -832,7 +852,7 @@ timdettmers.com,3,756,kagi-smallweb
 chadaustin.me,3,756,kagi-smallweb
 sophiebits.com,3,750,kagi-smallweb
 practicalbetterments.com,3,746,kagi-smallweb hn-popularity
-blog.orange.tw,3,744,kagi-smallweb
+blog.orange.tw,3,746,kagi-smallweb
 devz.cl,3,737,kagi-smallweb
 kirancodes.me,3,734,kagi-smallweb
 arnon.dk,3,730,kagi-smallweb
@@ -841,6 +861,8 @@ avestura.dev,3,725,kagi-smallweb hn-personal-blogs
 btxx.org,3,725,kagi-smallweb
 blog.phronemophobic.com,3,724,kagi-smallweb
 grossack.site,3,724,kagi-smallweb
+blog.raed.dev,3,723,kagi-smallweb
+joshblais.com,3,723,kagi-smallweb
 awealthofcommonsense.com,3,720,kagi-smallweb
 dannyguo.com,3,717,kagi-smallweb hn-personal-blogs
 lcamtuf.coredump.cx,3,716,hn-popularity
@@ -850,6 +872,7 @@ willem.com,3,714,kagi-smallweb
 slatestarcodex.com,3,709,hn-popularity
 karthinks.com,3,709,kagi-smallweb
 nickjanetakis.com,3,708,kagi-smallweb hn-personal-blogs
+matthewsinclair.com,3,704,kagi-smallweb
 blog.kronis.dev,3,702,kagi-smallweb
 tim.blog,3,701,hn-popularity
 oranlooney.com,3,699,kagi-smallweb
@@ -858,11 +881,12 @@ morepablo.com,3,698,kagi-smallweb
 blog.reverberate.org,3,694,kagi-smallweb
 jack.bio,3,694,kagi-smallweb
 glthr.com,3,688,kagi-smallweb hn-popularity hn-personal-blogs
+anil.recoil.org,3,688,kagi-smallweb
 eshelyaron.com,3,685,kagi-smallweb
 andrewlock.net,3,680,kagi-smallweb
 blog.jez.io,3,679,kagi-smallweb
 growingswe.com,3,675,kagi-smallweb
-benjamincongdon.me,3,672,kagi-smallweb
+benjamincongdon.me,3,673,kagi-smallweb
 leodemoura.github.io,3,671,kagi-smallweb
 lnav.org,3,670,kagi-smallweb
 dayvster.com,3,669,kagi-smallweb
@@ -881,13 +905,13 @@ leebriggs.co.uk,3,645,kagi-smallweb
 tomcritchlow.com,3,642,kagi-smallweb
 nuxx.net,3,637,kagi-smallweb hn-personal-blogs
 jamesg.blog,3,636,kagi-smallweb hn-popularity hn-personal-blogs
-netmeister.org,3,635,kagi-smallweb hn-popularity
 viralinstruction.com,3,632,kagi-smallweb hn-personal-blogs
 richg42.blogspot.com,3,630,kagi-smallweb
 robert.ocallahan.org,3,628,kagi-smallweb hn-popularity
 grumpygamer.com,3,627,kagi-smallweb
 iev.ee,3,626,kagi-smallweb
 clivethompson.medium.com,3,625,hn-popularity
+stoppels.ch,3,625,kagi-smallweb
 gomakethings.com,3,621,kagi-smallweb
 yoric.github.io,3,617,kagi-smallweb
 gavinhoward.com,3,609,kagi-smallweb hn-personal-blogs
@@ -900,8 +924,11 @@ anubis.techaro.lol,3,591,kagi-smallweb
 worrydream.com,3,588,kagi-smallweb hn-popularity
 justin.searls.co,3,587,kagi-smallweb
 vincent.bernat.ch,3,584,kagi-smallweb hn-personal-blogs
+copyrightlately.com,3,578,kagi-smallweb
+jimmyhmiller.com,3,576,kagi-smallweb
 alexedwards.net,3,576,kagi-smallweb
 mwl.io,3,575,kagi-smallweb
+david.alvarezrosa.com,3,575,kagi-smallweb
 stylewarning.com,3,573,kagi-smallweb
 micahlerner.com,3,573,kagi-smallweb hn-popularity
 tomtunguz.com,3,573,kagi-smallweb
@@ -942,6 +969,8 @@ rjp.io,3,516,kagi-smallweb
 multiverseemployeehandbook.com,3,515,kagi-smallweb
 scopeofwork.net,3,513,kagi-smallweb
 jerf.org,3,511,kagi-smallweb
+ericswpark.com,3,510,kagi-smallweb
+gyptazy.com,3,510,kagi-smallweb
 angadh.com,3,509,kagi-smallweb
 transistor-man.com,3,508,kagi-smallweb hn-personal-blogs
 thomas-huehn.com,3,504,kagi-smallweb
@@ -970,32 +999,3 @@ jameshfisher.com,3,459,kagi-smallweb hn-popularity
 blog.stuffedcow.net,3,459,kagi-smallweb
 mabez.dev,3,457,kagi-smallweb
 mostlynerdless.de,3,456,kagi-smallweb
-seldo.com,3,451,kagi-smallweb
-rubick.com,3,451,kagi-smallweb
-a.wholelottanothing.org,3,450,kagi-smallweb
-hypirion.com,3,444,kagi-smallweb
-mattrighetti.com,3,438,kagi-smallweb hn-personal-blogs
-parentheticallyspeaking.org,3,438,kagi-smallweb
-pascal.hansotten.com,3,438,kagi-smallweb
-davidlattimore.github.io,3,432,kagi-smallweb
-boristhebrave.com,3,431,kagi-smallweb
-divisbyzero.com,3,431,kagi-smallweb
-myme.no,3,430,kagi-smallweb
-pythonspeed.com,3,429,kagi-smallweb
-internals-for-interns.com,3,429,kagi-smallweb
-jeremyong.com,3,421,kagi-smallweb
-pncnmnp.github.io,3,420,kagi-smallweb hn-personal-blogs
-brevzin.github.io,3,419,kagi-smallweb
-wiki.xxiivv.com,3,413,kagi-smallweb
-joelonsoftware.com,3,410,hn-popularity
-spicyweb.dev,3,403,kagi-smallweb
-val.packett.cool,3,401,kagi-smallweb
-cassidoo.co,3,399,kagi-smallweb
-blog.mattstuchlik.com,3,397,kagi-smallweb
-exple.tive.org,3,388,kagi-smallweb
-grepular.com,3,388,kagi-smallweb
-johnnysswlab.com,3,384,kagi-smallweb
-rhaas.blogspot.com,3,382,kagi-smallweb hn-popularity
-celso.io,3,381,kagi-smallweb
-bastian.rieck.me,3,379,kagi-smallweb hn-personal-blogs
-thisisimportant.net,3,379,kagi-smallweb
