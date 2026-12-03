@@ -1,39 +1,39 @@
 {
-  "updated": "2026-11-14T07:15:33.267Z",
+  "updated": "2026-11-27T08:01:10.693Z",
   "from": "2016-Q1",
   "sites_remaining": 0,
   "eta_hours": 0,
   "run": {
-    "minutes": 32,
-    "sites": 11209,
-    "sites_per_hour": 21270,
-    "deferred": 2085,
-    "measured": 32,
-    "inferred": 0,
-    "browser": 3,
+    "minutes": 109,
+    "sites": 11152,
+    "sites_per_hour": 6141,
+    "deferred": 1541,
+    "measured": 105,
+    "inferred": 5,
+    "browser": 13,
     "static": 0,
-    "failed": 27,
-    "alternates": 58,
-    "cssHits": 29,
-    "cssMisses": 215,
-    "css_cache_hit_rate": 0.12
+    "failed": 90,
+    "alternates": 177,
+    "cssHits": 24,
+    "cssMisses": 1007,
+    "css_cache_hit_rate": 0.02
   },
   "archives": {
     "ia": {
-      "rpm": 13,
-      "requests": 613,
+      "rpm": 15,
+      "requests": 2585,
       "throttled": 0,
       "refusals": 1
     },
     "arquivo": {
       "rpm": 200,
-      "requests": 0,
+      "requests": 4,
       "throttled": 0,
       "refusals": 0
     },
     "arquivo-cdx": {
-      "rpm": 30,
-      "requests": 0,
+      "rpm": 34,
+      "requests": 286,
       "throttled": 0,
       "refusals": 0
     }
