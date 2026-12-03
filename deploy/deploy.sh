@@ -7,7 +7,10 @@ exec 8>/run/fontsovertime-deploy.lock
 flock 8
 
 as_crawler() { runuser -u crawler -- bash -lc "$1"; }
-echo "deploying ${SSH_ORIGINAL_COMMAND:-manually}"
+# GitHub Actions passes the commit SHA as the SSH command; sudoers keeps it for this script.
+sha="${SSH_ORIGINAL_COMMAND:-}"
+[[ "$sha" =~ ^[0-9a-f]{7,40}$ ]] || sha=manually
+echo "deploying $sha"
 
 as_crawler 'cd ~/release && git fetch -q origin main && git reset -q --hard origin/main'
 release=/home/crawler/release

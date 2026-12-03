@@ -110,7 +110,10 @@ chmod 640 /etc/fontsovertime.env
 # Deploy access for GitHub Actions: a user whose key can only run the deploy script.
 install -m 755 "$HOME_DIR/release/deploy/deploy.sh" /usr/local/sbin/fontsovertime-deploy
 id deploy >/dev/null 2>&1 || useradd -m -s /bin/sh deploy
-echo 'deploy ALL=(root) NOPASSWD: /usr/local/sbin/fontsovertime-deploy' > /etc/sudoers.d/fontsovertime-deploy
+cat > /etc/sudoers.d/fontsovertime-deploy <<'SUDOERS'
+Defaults!/usr/local/sbin/fontsovertime-deploy env_keep += "SSH_ORIGINAL_COMMAND"
+deploy ALL=(root) NOPASSWD: /usr/local/sbin/fontsovertime-deploy
+SUDOERS
 chmod 440 /etc/sudoers.d/fontsovertime-deploy
 visudo -cq
 if [ -n "${DEPLOY_PUBKEY:-}" ]; then
