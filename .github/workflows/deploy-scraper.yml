@@ -9,6 +9,8 @@ on:
       - 'deploy/**'
       - 'package.json'
       - 'pnpm-lock.yaml'
+      - 'pnpm-workspace.yaml'
+      - 'patches/**'
       - '.github/workflows/deploy-scraper.yml'
   workflow_dispatch:
 

@@ -1,0 +1,13 @@
+diff --git a/lib/coreBundle.js b/lib/coreBundle.js
+index 8ed8bb5de1b12c7c050191123b22a119298826bb..80509c71faeb5c880e40bb59f43b83673c7f318b 100644
+--- a/lib/coreBundle.js
++++ b/lib/coreBundle.js
+@@ -26733,7 +26733,7 @@ ${text2}`;
+               return;
+             const protocol = socket.getProtocol() ?? void 0;
+             const peerCertificate = socket.getPeerCertificate();
+-            if (!peerCertificate.valid_from) {
++            if (!peerCertificate?.valid_from) {
+               securityDetails = { ...this._certificateDetails.get(certificateCacheKey), protocol };
+               return;
+             }
