@@ -32,16 +32,22 @@ export function readJsonl(path: string): Row[] {
     .map((l) => JSON.parse(l));
 }
 
+export const rowKey = (r: Row) => (r.hn_id ? String(r.hn_id) : r.domain);
+
+export function writeRows(path: string, rows: Row[]) {
+  const sorted = rows.sort((a, b) => a.domain.localeCompare(b.domain) || rowKey(a).localeCompare(rowKey(b)));
+  const text = sorted.map((r) => JSON.stringify(r)).join('\n') + '\n';
+  writeFileSync(path, path.endsWith('.gz') ? gzipSync(text, { level: 9 }) : text);
+  return sorted.length;
+}
+
 export function writeSnapshot(kind: Kind, id: string, rows: Row[]) {
   const path = join(SNAPSHOTS, kind, `${id}.jsonl.gz`);
   mkdirSync(dirname(path), { recursive: true });
-  const key = (r: Row) => (r.hn_id ? String(r.hn_id) : r.domain);
   const byKey = new Map<string, Row>();
-  if (existsSync(path)) for (const r of readJsonl(path)) byKey.set(key(r), r);
-  for (const r of rows) byKey.set(key(r), r);
-  const sorted = [...byKey.values()].sort((a, b) => a.domain.localeCompare(b.domain) || key(a).localeCompare(key(b)));
-  writeFileSync(path, gzipSync(sorted.map((r) => JSON.stringify(r)).join('\n') + '\n', { level: 9 }));
-  return { path, count: sorted.length };
+  if (existsSync(path)) for (const r of readJsonl(path)) byKey.set(rowKey(r), r);
+  for (const r of rows) byKey.set(rowKey(r), r);
+  return { path, count: writeRows(path, [...byKey.values()]) };
 }
 
 export function listSnapshots(kind: Kind) {

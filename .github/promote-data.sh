@@ -11,6 +11,26 @@ git fetch -q origin 'refs/heads/crawl/*:refs/remotes/origin/crawl/*'
 branches="$(git for-each-ref --sort=refname --format='%(refname:strip=3)' refs/remotes/origin/crawl/)"
 [ -n "$branches" ] || { echo "nothing to promote"; exit 0; }
 
+# Copies a branch's changes onto HEAD as one commit, for when replaying its commits conflicts.
+# Snapshot files keep main's rows and take the rows the branch added or changed since its base;
+# other files take the branch's copy.
+merge_rows() {
+  local base="$1" ref="$2" f tmp
+  tmp="$(mktemp -d)"
+  while IFS= read -r -d '' f; do
+    git show "$ref:$f" >"$tmp/branch-${f##*/}" || return 1
+    if [[ "$f" =~ ^data/snapshots/.+\.jsonl(\.gz)?$ ]] && [ -f "$f" ]; then
+      git show "$base:$f" >"$tmp/base-${f##*/}" 2>/dev/null || rm -f "$tmp/base-${f##*/}"
+      node pipeline/merge-rows.ts "$tmp/base-${f##*/}" "$f" "$tmp/branch-${f##*/}" || return 1
+    else
+      mkdir -p "$(dirname "$f")" && cp "$tmp/branch-${f##*/}" "$f" || return 1
+    fi
+    git add -- "$f" || return 1
+  done < <(git diff -z --name-only --no-renames "$base" "$ref")
+  rm -rf "$tmp"
+  git diff --cached --quiet || git commit -q -m "$(git log -1 --format=%s "$ref")"
+}
+
 git checkout -q --detach origin/main
 promoted=()
 rejected=()
@@ -33,8 +53,12 @@ for b in $branches; do
   if ! git rebase -q --onto "$before" "$base" "$ref" >/dev/null 2>&1; then
     git rebase --abort 2>/dev/null || true
     git checkout -q --detach "$before"
-    rejected+=("$b: conflicts with main")
-    continue
+    # Runs that started from the same main rewrite the same compressed snapshots, which git can't merge.
+    if ! merge_rows "$base" "$ref"; then
+      git reset -q --hard "$before"
+      rejected+=("$b: conflicts with main")
+      continue
+    fi
   fi
   mapfile -t files < <(git diff --name-only "$before" HEAD)
   if [ "${#files[@]}" -gt 0 ] && ! node pipeline/check-data.ts "${files[@]}"; then

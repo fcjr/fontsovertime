@@ -66,7 +66,7 @@ The backfill reads quarterly copies of each homepage from the Internet Archive a
 
 The server can't push to `main`. A ruleset lets only the repository admin update it. Each job pushes its data to its own `crawl/<time>-<job>` branch instead. `crawl-pushed.yml` notices the push and wakes `promote-data.yml`, which also runs hourly in case it missed one. Because it always runs `main`'s copy of `.github/promote-data.sh`, the server can't change what it does.
 
-The script replays each branch onto `main`. It rejects a branch that changes anything other than regular files under `data/`, deletes a file, contains a merge or conflicts with `main`. `pipeline/check-data.ts` then parses every changed JSON and JSON Lines file. Rejected branches stay where they are and the workflow fails, so check them by hand.
+The script replays each branch onto `main`. It rejects a branch that changes anything other than regular files under `data/`, deletes a file or contains a merge. If replaying conflicts, which happens when two runs started from the same `main` and rewrote the same compressed snapshot, `pipeline/merge-rows.ts` merges each snapshot by row instead: the branch's new and changed rows replace `main`'s, and its other files replace `main`'s copies. `pipeline/check-data.ts` then parses every changed JSON and JSON Lines file. Rejected branches stay where they are and the workflow fails, so check them by hand.
 
 `promote-data`, `lists` and `opt-out` push to `main` with `MAIN_PUSH_TOKEN`. That's a fine-grained token with contents write access to this repo only, stored in the `main-writer` environment, which only `main` can use.
 
