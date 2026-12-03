@@ -144,6 +144,11 @@ if [ -n "${DEPLOY_PUBKEY:-}" ]; then
 fi
 
 cp "$HOME_DIR/release/deploy/systemd/"* /etc/systemd/system/
+# needrestart restarts services after library updates. Restarting a crawl job waits for the whole
+# run to finish, which holds apt (and any reboot) for hours; the jobs start fresh from their timers.
+if [ -d /etc/needrestart/conf.d ]; then
+  echo '$nrconf{override_rc}{qr(^fontsovertime@)} = 0;' > /etc/needrestart/conf.d/fontsovertime.conf
+fi
 systemctl daemon-reload
 systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer
 
