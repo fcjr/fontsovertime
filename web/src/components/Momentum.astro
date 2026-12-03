@@ -4,7 +4,7 @@ import { date } from '../lib/format';
 import FontName from './FontName.astro';
 
 type MoverFont = FontRef & { adopted: number; dropped: number; net: number; into: string[]; outof: string[] };
-type Flow = { from: FontRef; to: FontRef; count: number; examples: string[] };
+type Flow = { from: FontRef; to: FontRef; count: number; back?: number; examples: string[] };
 type Window = { label: string; from: string | null; to: string | null; switches: number; fonts: MoverFont[]; flows: Flow[] };
 type Source = { sites: number; windows: Record<string, Window>; weeks?: number; since?: string | null };
 export type MomentumData = { crawl: Source; archive: Source };

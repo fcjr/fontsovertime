@@ -5,12 +5,14 @@ interface Props {
   width?: number;
   height?: number;
   label?: string;
+  minSpan?: number;
 }
-const { values, kinds = [], width = 120, height = 32, label } = Astro.props;
+const { values, kinds = [], width = 120, height = 32, label, minSpan = 0 } = Astro.props;
 const known = values.map((v, i) => [i, v] as const).filter(([, v]) => v !== null) as [number, number][];
-const max = Math.max(...known.map(([, v]) => v), 0.0001);
-const min = Math.min(...known.map(([, v]) => v), max);
-const span = max - min || max || 1;
+const hi = Math.max(...known.map(([, v]) => v), 0.0001);
+const lo = Math.min(...known.map(([, v]) => v), hi);
+const span = Math.max(hi - lo, minSpan) || hi || 1;
+const min = hi - lo || minSpan ? (hi + lo) / 2 - span / 2 : lo;
 const pad = 3;
 const x = (i: number) => (values.length <= 1 ? width - pad : pad + (i / (values.length - 1)) * (width - pad * 2));
 const y = (v: number) => height - pad - ((v - min) / span) * (height - pad * 2);

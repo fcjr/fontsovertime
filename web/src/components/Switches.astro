@@ -22,7 +22,7 @@ const { changes, empty = 'No confirmed switches yet. A switch counts once a site
             <a class="dom" href={`/site/${c.domain}`}>
               {c.domain}
             </a>{' '}
-            <span class="verb">changed its {c.role === 'body' ? 'body text' : 'headings'} from</span> <FontName font={c.from} class="from" />{' '}
+            <span class="verb">changed its {(c.roles ?? [c.role]).map((r) => (r === 'body' ? 'body text' : 'headings')).join(' and ')} from</span> <FontName font={c.from} class="from" />{' '}
             <span class="verb">to</span> <FontName font={c.to} class="to" />
           </p>
         </li>

@@ -1,0 +1,248 @@
+---
+import type { FontRef } from '../lib/data';
+import FontName from './FontName.astro';
+
+type Flow = { from: FontRef; to: FontRef; count: number; back?: number; examples: string[] };
+interface Props {
+  flows: Flow[];
+  limit?: number;
+  min?: number;
+}
+const { flows: all, limit = 12, min = 3 } = Astro.props;
+const flows = all.filter((f) => f.count >= min).slice(0, limit);
+
+const UNIT = 9;
+const GAP = 10;
+const SLOT = 34;
+function column(key: 'from' | 'to') {
+  const totals = new Map<string, { font: FontRef; total: number }>();
+  for (const f of flows) {
+    const e = totals.get(f[key].slug) ?? { font: f[key], total: 0 };
+    e.total += f.count;
+    totals.set(f[key].slug, e);
+  }
+  let y = 0;
+  return new Map(
+    [...totals.values()]
+      .sort((a, b) => b.total - a.total)
+      .map((n) => {
+        const h = n.total * UNIT;
+        const node = { ...n, y, h, used: 0 };
+        y += Math.max(h, SLOT) + GAP;
+        return [n.font.slug, node];
+      }),
+  );
+}
+const left = column('from');
+const right = column('to');
+const height = Math.max(...[...left.values(), ...right.values()].map((n) => n.y + Math.max(n.h, SLOT)));
+const order = (m: Map<string, { y: number }>, slug: string) => m.get(slug)!.y;
+const ribbons = [...flows]
+  .sort((a, b) => order(left, a.from.slug) - order(left, b.from.slug) || order(right, a.to.slug) - order(right, b.to.slug))
+  .map((f) => {
+    const l = left.get(f.from.slug)!;
+    const y0 = l.y + l.used;
+    l.used += f.count * UNIT;
+    return { f, y0 };
+  })
+  .sort((a, b) => order(right, a.f.to.slug) - order(right, b.f.to.slug) || order(left, a.f.from.slug) - order(left, b.f.from.slug))
+  .map(({ f, y0 }) => {
+    const r = right.get(f.to.slug)!;
+    const y1 = r.y + r.used;
+    r.used += f.count * UNIT;
+    const h = f.count * UNIT;
+    const d = `M0,${y0} C50,${y0} 50,${y1} 100,${y1} L100,${y1 + h} C50,${y1 + h} 50,${y0 + h} 0,${y0 + h} Z`;
+    const tip = `${f.count} sites switched from ${f.from.name} to ${f.to.name}${f.back ? ` (${f.back} went the other way)` : ''}: ${f.examples.slice(0, 3).join(', ')}`;
+    return { f, d, tip };
+  });
+const top = flows[0];
+---
+
+<figure class="fl" data-flows>
+  <div class="fl-heads small" aria-hidden="true">
+    <span>Switched from</span>
+    <span>to</span>
+  </div>
+  <div class="fl-plot" style={`height:${height}px`} aria-hidden="true">
+    <ul class="fl-col left">
+      {
+        [...left.values()].map((n) => (
+          <li style={`top:${n.y + n.h / 2}px`} data-node={`from:${n.font.slug}`}>
+            <span class="fl-n num">{n.total}</span>
+            <FontName font={n.font} />
+          </li>
+        ))
+      }
+    </ul>
+    <svg viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" width="100%" height={height}>
+      {[...left.values()].map((n) => <rect class="bar" x="0" y={n.y} width="1.2" height={n.h} />)}
+      {[...right.values()].map((n) => <rect class="bar" x="98.8" y={n.y} width="1.2" height={n.h} />)}
+      {
+        ribbons.map(({ f, d, tip }) => (
+          <path d={d} class:list={['rib', { lead: f === top }]} data-tip={tip} data-from={f.from.slug} data-to={f.to.slug} />
+        ))
+      }
+    </svg>
+    <ul class="fl-col right">
+      {
+        [...right.values()].map((n) => (
+          <li style={`top:${n.y + n.h / 2}px`} data-node={`to:${n.font.slug}`}>
+            <FontName font={n.font} />
+            <span class="fl-n num">{n.total}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+  <details class="fl-table">
+    <summary>Show as list</summary>
+    <ol>
+      {
+        flows.map((f) => (
+          <li>
+            {f.from.name} to {f.to.name}: {f.count} {f.count === 1 ? 'site' : 'sites'}
+            {f.back ? `, ${f.back} the other way` : ''} <span class="muted">({f.examples.join(', ')})</span>
+          </li>
+        ))
+      }
+    </ol>
+  </details>
+</figure>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-flows]')) {
+    const ribs = [...root.querySelectorAll<SVGPathElement>('.rib')];
+    const nodes = [...root.querySelectorAll<HTMLElement>('[data-node]')];
+    const focus = (match: ((p: SVGPathElement) => boolean) | null) => {
+      root.classList.toggle('focusing', !!match);
+      for (const p of ribs) p.classList.toggle('on', !!match && match(p));
+      for (const n of nodes) {
+        const [side, slug] = n.dataset.node!.split(':');
+        n.classList.toggle('on', !!match && ribs.some((p) => match(p) && p.dataset[side as 'from' | 'to'] === slug));
+      }
+    };
+    for (const p of ribs) {
+      p.addEventListener('pointerenter', () => focus((q) => q === p));
+      p.addEventListener('pointerleave', () => focus(null));
+    }
+    for (const n of nodes) {
+      const [side, slug] = n.dataset.node!.split(':');
+      n.addEventListener('pointerenter', () => focus((q) => q.dataset[side as 'from' | 'to'] === slug));
+      n.addEventListener('pointerleave', () => focus(null));
+    }
+  }
+</script>
+
+<style>
+  .fl {
+    margin: 0;
+  }
+  .fl-heads {
+    display: flex;
+    justify-content: space-between;
+    color: var(--ink-3);
+    padding: 12px 0 18px;
+  }
+  .fl-plot {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(120px, 1.6fr) minmax(0, 1fr);
+    margin-bottom: 8px;
+  }
+  .fl-plot svg {
+    grid-column: 2;
+    display: block;
+    width: 100%;
+  }
+  .fl-col {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    font-size: 1.375rem;
+    line-height: 1.1;
+  }
+  .fl-col li {
+    position: absolute;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    white-space: nowrap;
+    transition: opacity 150ms ease;
+  }
+  .fl-col li > :global(*:not(.fl-n)) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .left li {
+    justify-content: flex-end;
+    padding-right: 14px;
+  }
+  .right li {
+    padding-left: 14px;
+  }
+  .fl-n {
+    font-size: 0.8125rem;
+    color: var(--ink-3);
+    flex: none;
+  }
+  .bar {
+    fill: var(--ink);
+  }
+  .rib {
+    fill: var(--ink);
+    fill-opacity: 0.1;
+    stroke: var(--paper);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+    transition: fill-opacity 150ms ease;
+    cursor: default;
+  }
+  .rib.lead {
+    fill: var(--signal);
+    fill-opacity: 0.55;
+  }
+  .focusing .rib {
+    fill-opacity: 0.05;
+  }
+  .focusing .rib.on {
+    fill-opacity: 0.6;
+  }
+  .focusing .rib.lead:not(.on) {
+    fill-opacity: 0.15;
+  }
+  .focusing li:not(.on) {
+    opacity: 0.35;
+  }
+  .fl-table {
+    margin-top: 16px;
+    font-size: 0.875rem;
+  }
+  .fl-table summary {
+    cursor: pointer;
+    color: var(--ink-2);
+  }
+  .fl-table ol {
+    margin: 12px 0 0;
+    padding-left: 1.5rem;
+    display: grid;
+    gap: 4px;
+  }
+  @media (max-width: 640px) {
+    .fl-plot {
+      grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr);
+    }
+    .fl-col {
+      font-size: 1.0625rem;
+    }
+    .left li {
+      padding-right: 8px;
+    }
+    .right li {
+      padding-left: 8px;
+    }
+  }
+</style>

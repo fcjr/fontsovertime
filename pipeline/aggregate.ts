@@ -113,6 +113,20 @@ function loadCohorts() {
 }
 loadCohorts();
 const cohortsOf = (domain: string) => [...cohortMembers].filter(([, set]) => set.has(bare(domain))).map(([slug]) => slug);
+const marquee = new Set(
+  existsSync(join(ROOT, 'sites', 'marquee.txt'))
+    ? readFileSync(join(ROOT, 'sites', 'marquee.txt'), 'utf8')
+        .split('\n')
+        .map((l) => bare(l.trim()))
+        .filter(Boolean)
+    : [],
+);
+// Rough fame, for picking which sites to name first: the most visited, then well-known companies.
+const notability = (domain: string) => {
+  const d = bare(domain);
+  return (cohortMembers.get('top-1k')?.has(d) ? 4 : cohortMembers.get('top-5k')?.has(d) ? 2 : 0) + (marquee.has(d) || cohortMembers.get('unicorns')?.has(d) ? 2 : 0);
+};
+const byFame = (a: string, b: string) => notability(b) - notability(a);
 const observations: Obs[] = [];
 const periods: Period[] = [];
 const blocked = new Map<string, { total: number; blocked: number }>();
@@ -222,12 +236,35 @@ for (const [domain, list] of byDomain) {
 const categoryOf = (domain: string, o?: Obs) => siteMeta.get(domain)?.category ?? o?.raw.category ?? 'other';
 const inGroup = (domain: string, slug: string, o?: Obs) => (COHORTS[slug] ? !!cohortMembers.get(slug)?.has(bare(domain)) : categoryOf(domain, o) === slug);
 
-type Change = { date: string; domain: string; category: string; role: 'body' | 'heading'; from: { name: string; slug: string }; to: { name: string; slug: string } };
+type Change = { date: string; domain: string; category: string; role: 'body' | 'heading'; from: { name: string; slug: string }; to: { name: string; slug: string }; flip?: boolean };
 const changes: Change[] = [];
 const eligible = (f: Font | null) => !!f && (!f.generic || f.slug === 'system-ui');
+// "NeuePlakforUnited Rg" and "NeuePlakforUnited Bd", or "FBKis Display" and "Fb Kis Display", are one family.
+const WEIGHT_SUFFIX = /(regular|rg|semibold|bold|bd|medium|md|light|lt|book|thin|black|heavy|italic|webfont|web|variable|vf)$/;
+function family(f: Font) {
+  let s = f.name.toLowerCase().replace(/[^a-z0-9]/g, '');
+  for (let prev = ''; prev !== s; ) {
+    prev = s;
+    s = s.replace(WEIGHT_SUFFIX, '');
+  }
+  return s || f.slug;
+}
+const sameFont = (a: Font, b: Font) => a.slug === b.slug || family(a) === family(b);
+// A site that swaps back within months, or cycles through fonts, is testing or rotating, not switching.
+function markUnsettled<T extends { date: string; from: { slug: string }; to: { slug: string }; flip?: boolean }>(found: T[]) {
+  for (let i = 0; i + 1 < found.length; i++) {
+    const a = found[i];
+    const b = found[i + 1];
+    if (a.to.slug === b.from.slug && b.to.slug === a.from.slug && Date.parse(b.date) - Date.parse(a.date) < 400 * 864e5) a.flip = b.flip = true;
+  }
+  for (let i = 0; i + 2 < found.length; i++)
+    if (Date.parse(found[i + 2].date) - Date.parse(found[i].date) < 90 * 864e5) found[i].flip = found[i + 1].flip = found[i + 2].flip = true;
+  return found;
+}
 for (const [domain, list] of byDomain) {
   const live = list.filter((o) => o.kind !== 'wayback' && o.method === 'browser');
   for (const role of ['body', 'heading'] as const) {
+    const found: Change[] = [];
     let stable: Font | null = null;
     let candidate: Font | null = null;
     let seen = 0;
@@ -239,8 +276,10 @@ for (const [domain, list] of byDomain) {
       const v = o[role];
       if (!eligible(v)) continue;
       if (!stable) stable = v;
-      else if (v!.slug === stable.slug) candidate = null;
-      else {
+      else if (sameFont(v!, stable)) {
+        stable = v;
+        candidate = null;
+      } else {
         if (candidate?.slug === v!.slug) seen++;
         else {
           candidate = v;
@@ -248,12 +287,13 @@ for (const [domain, list] of byDomain) {
           since = o.date;
         }
         if (seen >= 2) {
-          changes.push({ date: since, domain, category: categoryOf(domain, o), role, from: fontRef(stable)!, to: fontRef(v)! });
+          found.push({ date: since, domain, category: categoryOf(domain, o), role, from: fontRef(stable)!, to: fontRef(v)! });
           stable = v;
           candidate = null;
         }
       }
     }
+    changes.push(...markUnsettled(found));
   }
 }
 changes.sort((a, b) => b.date.localeCompare(a.date) || a.domain.localeCompare(b.domain));
@@ -285,6 +325,8 @@ function series(obs: Obs[], role: 'body' | 'heading', slugs: string[], ps = tren
   return result;
 }
 
+const weeklyIndex = trendPeriods.flatMap((p, i) => (p.kind === 'weekly' ? [i] : []));
+
 function ranking(currentObs: Obs[], historyObs: Obs[], role: 'body' | 'heading', limit = TOP, ps = trendPeriods) {
   const counts = [...tally(currentObs, role).values()].sort((a, b) => b.count - a.count || a.font.name.localeCompare(b.font.name));
   const top = counts.slice(0, limit);
@@ -304,7 +346,20 @@ function ranking(currentObs: Obs[], historyObs: Obs[], role: 'body' | 'heading',
       const delta = before.length ? round(avg(recent) - avg(before)) : null;
       return { name: c.font.name, slug: c.font.slug, specimen: specimen(c.font.slug), generic: c.font.generic, count: c.count, share, delta, series: pts };
     }
-    return { name: c.font.name, slug: c.font.slug, specimen: specimen(c.font.slug), generic: c.font.generic, count: c.count, share, delta: prev === null ? null : round(share - prev), series: pts };
+    const live = weeklyIndex.map((i) => w[c.font.slug][i]);
+    const known = live.filter((v): v is number => v !== null);
+    return {
+      name: c.font.name,
+      slug: c.font.slug,
+      specimen: specimen(c.font.slug),
+      generic: c.font.generic,
+      count: c.count,
+      share,
+      delta: prev === null ? null : round(share - prev),
+      series: pts,
+      weekly: live,
+      change: known.length > 1 ? round(known.at(-1)! - known[0]) : null,
+    };
   });
 }
 
@@ -380,6 +435,36 @@ const categoryList = categories.map((slug) => {
 });
 
 const siteGroups = categoryList.filter((c) => c.kind !== 'feed');
+// The home page's recent switches: settled ones from the last four weeks, famous sites first, one per site.
+// Two switches in a row (Inter to system-ui to Die Grotesk) show as one, and so do a body and heading switch to the same font.
+function highlights(limit = 8) {
+  const end = changes[0]?.date;
+  if (!end) return [];
+  const chained = new Map<string, Change>();
+  for (const c of [...changes].reverse()) {
+    if (c.flip || Date.parse(end) - Date.parse(c.date) > 28 * 864e5) continue;
+    const prev = chained.get(`${c.domain}|${c.role}`);
+    chained.set(`${c.domain}|${c.role}`, prev ? { ...c, from: prev.from } : c);
+  }
+  const merged = new Map<string, Change & { roles: ('body' | 'heading')[] }>();
+  for (const c of chained.values()) {
+    if (c.from.slug === c.to.slug) continue;
+    const key = `${c.domain}|${c.from.slug}|${c.to.slug}`;
+    const m = merged.get(key);
+    if (m) {
+      m.roles.push(c.role);
+      if (c.date > m.date) m.date = c.date;
+    } else merged.set(key, { ...c, roles: [c.role] });
+  }
+  const seen = new Set<string>();
+  return [...merged.values()]
+    .sort((a, b) => byFame(a.domain, b.domain) || b.date.localeCompare(a.date) || a.domain.localeCompare(b.domain))
+    .filter((c) => !seen.has(c.domain) && !!seen.add(c.domain))
+    .slice(0, limit)
+    .sort((a, b) => b.date.localeCompare(a.date) || a.domain.localeCompare(b.domain))
+    .map(({ flip, ...c }) => ({ ...c, roles: c.roles.sort() }));
+}
+
 const allFonts = new Map<string, Font>();
 for (const o of [...hnCurrent, ...baseObs]) for (const f of [o.body, o.heading]) if (f && f.slug !== 'unknown') allFonts.set(f.slug, f);
 
@@ -419,6 +504,14 @@ write('overview.json', {
     };
   })(),
   changes: changes.slice(0, 20),
+  weeks: (() => {
+    const domains = new Set(baseObs.map((o) => o.domain));
+    return weeklyIndex.map((i) => {
+      const p = trendPeriods[i];
+      return { id: p.id, date: p.date, kind: p.kind, n: weeklyObs.filter((o) => o.period === p.id && domains.has(o.domain)).length };
+    });
+  })(),
+  highlights: highlights(),
   pairings: pairings(baseObs, 8),
 });
 
@@ -563,7 +656,7 @@ siteIndex.sort((a, b) => a.domain.localeCompare(b.domain));
 write('sites.json', siteIndex);
 write('changes.json', changes.slice(0, 500));
 
-type Transition = { date: string; domain: string; from: Font; to: Font };
+type Transition = { date: string; domain: string; from: Font; to: Font; flip?: boolean };
 function transitions(family: 'archive' | 'crawl') {
   const out: Transition[] = [];
   for (const [domain, list] of byDomain) {
@@ -580,8 +673,10 @@ function transitions(family: 'archive' | 'crawl') {
       const v = o.body;
       if (!eligible(v)) continue;
       if (!stable) stable = v;
-      else if (v!.slug === stable.slug) candidate = null;
-      else {
+      else if (sameFont(v!, stable)) {
+        stable = v;
+        candidate = null;
+      } else {
         if (candidate?.slug === v!.slug) seen++;
         else {
           candidate = v;
@@ -595,16 +690,7 @@ function transitions(family: 'archive' | 'crawl') {
         }
       }
     }
-    const reversed = new Set<number>();
-    for (let i = 0; i + 1 < found.length; i++) {
-      const a = found[i];
-      const b = found[i + 1];
-      if (a.to.slug === b.from.slug && b.to.slug === a.from.slug && Date.parse(b.date) - Date.parse(a.date) < 400 * 864e5) {
-        reversed.add(i);
-        reversed.add(i + 1);
-      }
-    }
-    out.push(...found.filter((_, i) => !reversed.has(i)));
+    out.push(...markUnsettled(found).filter((t) => !t.flip));
   }
   return out;
 }
@@ -632,7 +718,7 @@ function momentum(list: Transition[], sites: number) {
       const key = `${t.from.slug}|${t.to.slug}`;
       const flow = flows.get(key) ?? flows.set(key, { from: t.from, to: t.to, count: 0, examples: [] }).get(key)!;
       flow.count++;
-      if (flow.examples.length < 4) flow.examples.push(t.domain);
+      flow.examples.push(t.domain);
     }
     const first = inWindow.map((t) => t.date).sort()[0] ?? null;
     result[w.key] = {
@@ -646,8 +732,14 @@ function momentum(list: Transition[], sites: number) {
         .sort((a, b) => b.net - a.net || b.adopted - a.adopted),
       flows: [...flows.values()]
         .sort((a, b) => b.count - a.count)
-        .slice(0, 12)
-        .map((f) => ({ from: fontRef(f.from), to: fontRef(f.to), count: f.count, examples: f.examples })),
+        .slice(0, 16)
+        .map((f) => ({
+          from: fontRef(f.from),
+          to: fontRef(f.to),
+          count: f.count,
+          back: flows.get(`${f.to.slug}|${f.from.slug}`)?.count ?? 0,
+          examples: f.examples.sort(byFame).slice(0, 4),
+        })),
     };
   }
   return { sites, windows: result };

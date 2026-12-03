@@ -8,59 +8,139 @@ import Switches from '../components/Switches.astro';
 import FontName from '../components/FontName.astro';
 import TypeMap from '../components/TypeMap.astro';
 import Heatmap from '../components/Heatmap.astro';
-import Momentum, { type MomentumData } from '../components/Momentum.astro';
+import Flows from '../components/Flows.astro';
+import type { MomentumData } from '../components/Momentum.astro';
 import { load, type Overview, type Ranked } from '../lib/data';
 import { date, kb, pct, PLATFORM_LABELS, SOURCE_LABELS, trendText } from '../lib/format';
 import { glyphs, LICENSED_TIP, SYSTEM_TIP } from '../lib/specimen';
 
 const o = load<Overview>('overview.json');
 const momentum = load<MomentumData>('momentum.json');
+const crawl = momentum.crawl.windows.all;
+const flows = crawl.flows;
 const mapSets = [
   { key: 'all', label: 'All sites', n: o.n_sites, items: o.body },
   ...o.categories.map((c) => ({ key: c.slug, label: c.name, n: c.n, items: load<{ body: Ranked[] }>(`category/${c.slug}.json`).body })),
 ];
-const moverFonts = [momentum.crawl, momentum.archive].flatMap((src) => Object.values(src.windows).flatMap((w) => w.fonts.slice(0, 6).concat(w.fonts.slice(-6))));
-const fonts = [...moverFonts, ...mapSets.flatMap((m) => m.items.slice(0, 20)), ...o.matrix.fonts, ...o.body, ...o.heading, ...o.categories.flatMap((c) => c.top.slice(0, 3)), ...o.changes.flatMap((c) => [c.from, c.to]), ...o.pairings.flatMap((p) => [p.heading, p.body])];
+const fonts = [...flows.flatMap((f) => [f.from, f.to]), ...mapSets.flatMap((m) => m.items.slice(0, 20)), ...o.matrix.fonts, ...o.body, ...o.heading, ...o.categories.flatMap((c) => c.top.slice(0, 3)), ...o.highlights.flatMap((c) => [c.from, c.to]), ...o.pairings.flatMap((p) => [p.heading, p.body])];
 const text = glyphs(...fonts.map((f) => f?.name ?? ''));
 const topSix = o.body.filter((f) => !f.generic).slice(0, 6);
-const trend = trendText(o.periods, o.trend_panel, 'homepages using each font for body text');
+const archiveTrend = trendText(o.periods, o.trend_panel, 'homepages using each font for body text');
+const since = o.weeks[0]?.date;
+const weeks = o.weeks.length;
+// The week's finding: the one-way flow of sites between two fonts with the biggest net count.
+const lead = [...flows].sort((a, b) => b.count - (b.back ?? 0) - (a.count - (a.back ?? 0)))[0];
+// Live data first; the archive estimates sit one click away.
+const platform = o.platforms.find((p) => p.key !== 'none');
+const live = o.body.map((f) => ({ ...f, series: f.weekly ?? f.series, delta: f.change ?? null }));
 ---
 
 <Layout fonts={fonts} specimenText={text}>
-  <section class="wrap hero">
-    <h1>What the web is set in</h1>
-    <div class="hero-side">
-      <p class="lede">
-        Every week we load {o.n_sites.toLocaleString()} homepages in a real browser and record which fonts they use{o.latest ? `. Last crawl: ${date(o.latest.date)}` : ''}.
-      </p>
-      <p class="key small">
-        Free fonts appear in their own typeface. <span class="licensed" data-tip={LICENSED_TIP} tabindex="0">Grey names</span> are commercial fonts we can’t license. <span class="sysfont" data-tip={SYSTEM_TIP} tabindex="0">System fonts</span> use your device’s copy.
-        {o.trend_panel && ` Sparklines show the trend across ${o.trend_panel} sites we can trace back in time, dashed where estimated from web archives.`}
-      </p>
-    </div>
-  </section>
+  {
+    lead ? (
+      <section class="band" aria-labelledby="lead-h">
+        <div class="wrap hero">
+          <h1 id="lead-h">
+            <FontName font={lead.to} /> is taking sites from <FontName font={lead.from} />
+          </h1>
+          <div class="balance num" role="img" aria-label={`${lead.count} sites switched from ${lead.from.name} to ${lead.to.name}; ${lead.back ?? 0} switched back.`}>
+            {[
+              { from: lead.from, to: lead.to, n: lead.count },
+              { from: lead.to, to: lead.from, n: lead.back ?? 0 },
+            ].map((r, i) => (
+              <div class:list={['bal-row', { back: i === 1 }]}>
+                <span class="bal-label">
+                  <FontName font={r.from} link={false} /> <span class="bal-arrow">to</span> <FontName font={r.to} link={false} />
+                </span>
+                <span class="bal-track">
+                  <span class="bal-fill" style={`--w:${(r.n / lead.count) * 100}%`} />
+                </span>
+                <span class="bal-n">{r.n}</span>
+              </div>
+            ))}
+          </div>
+          <p class="lede">
+            Sites that switched body font since our first crawl on {since ? date(since) : ''}. Among them{' '}
+            {lead.examples.slice(0, 3).map((d, i, all) => (
+              <>
+                <a href={`/site/${d}`}>{d}</a>
+                {i < all.length - 2 ? ', ' : i === all.length - 2 ? ' and ' : '.'}
+              </>
+            ))}{' '}
+            We load {o.n_sites.toLocaleString()} homepages in a real browser every week and saw {crawl.switches.toLocaleString()} font switches so far{o.latest ? `; the last crawl ran ${date(o.latest.date).replace(/, \d{4}$/, '')}` : ''}.
+          </p>
+        </div>
+      </section>
+    ) : (
+      <section class="wrap hero plain">
+        <h1>What the web is set in</h1>
+        <p class="lede">
+          Every week we load {o.n_sites.toLocaleString()} homepages in a real browser and record which fonts they use{o.latest ? `. Last crawl: ${date(o.latest.date)}` : ''}.
+        </p>
+      </section>
+    )
+  }
 
   <section class="wrap board-wrap" aria-labelledby="body-h">
-    <h2 id="body-h" class="sr-only">Most used body fonts</h2>
-    <Leaderboard fonts={o.body} feature={10} kinds={o.periods.map((p) => p.kind)} />
+    <div class="section-head">
+      <h2 id="body-h">What the web is set in</h2>
+      <a class="more" href="/fonts">Every font</a>
+      <p class="key">
+        Share of homepages, by body font. Lines and changes cover our weekly crawl{since && ` since ${date(since)}`}. Free fonts appear in their own typeface;{' '}
+        <span class="licensed" data-tip={LICENSED_TIP} tabindex="0">grey names</span> are commercial fonts we can’t license, and{' '}
+        <span class="sysfont" data-tip={SYSTEM_TIP} tabindex="0">system fonts</span> use your device’s copy.
+      </p>
+    </div>
+    <Leaderboard fonts={live} feature={10} kinds={o.weeks.map((p) => p.kind)} sparkSpan={0.01} />
+  </section>
+
+  {
+    flows.length > 0 && (
+      <section class="wrap section" aria-labelledby="flow-h">
+        <div class="section-head">
+          <h2 id="flow-h">Where sites are switching</h2>
+          <a class="more" href="/trends">All movers</a>
+          <p>
+            Body font switches in our crawl{since && ` since ${date(since)}`}, confirmed across two crawls. Hover a band for examples.
+          </p>
+        </div>
+        <Flows flows={flows} />
+      </section>
+    )
+  }
+
+  <section class="wrap section" aria-labelledby="changes-h">
+    <div class="section-head">
+      <h2 id="changes-h">Recent switches</h2>
+      <a class="more" href="/changes">All switches</a>
+      <p>Notable sites that changed fonts in the last four weeks.</p>
+    </div>
+    <Switches changes={o.highlights} />
   </section>
 
   <section class="wrap section" aria-labelledby="trend-h">
     <div class="section-head">
       <h2 id="trend-h">Over time</h2>
       <a class="more" href="/compare">Compare any fonts</a>
-      <p>Share of homepages, body text.</p>
     </div>
-    <TrendChart periods={o.periods} series={topSix.map((f) => ({ label: f.name, values: f.series, font: f }))} title={trend.title} caption={trend.caption} height={380} />
-  </section>
-
-  <section class="wrap section" aria-labelledby="move-h">
-    <div class="section-head">
-      <h2 id="move-h">Rising and falling</h2>
-      <a class="more" href="/trends">All movers</a>
-      <p>Fonts sites are switching to and away from.</p>
+    <div class="views" data-views="crawl">
+      <div class="seg" role="group" aria-label="Time span">
+        <button type="button" data-view="crawl" aria-pressed="true">Our weekly crawl</button>
+        <button type="button" data-view="archive" aria-pressed="false">10-year history</button>
+      </div>
+      <div data-panel="crawl">
+        <TrendChart
+          periods={o.weeks}
+          series={topSix.map((f) => ({ label: f.name, values: f.weekly ?? [], font: f }))}
+          title={`Share of homepages, body text, every week since ${since ? date(since) : 'our first crawl'}`}
+          caption={`Every site in our weekly crawl, about ${(Math.round((o.weeks.at(-1)?.n ?? 0) / 100) * 100).toLocaleString()} a week.`}
+          height={360}
+        />
+      </div>
+      <div data-panel="archive" hidden>
+        <TrendChart periods={o.periods} series={topSix.map((f) => ({ label: f.name, values: f.series, font: f }))} title={archiveTrend.title} caption={archiveTrend.caption} height={360} />
+      </div>
     </div>
-    <Momentum data={momentum} id="home" limit={6} flows={false} />
   </section>
 
   <section class="wrap section" aria-labelledby="map-h">
@@ -84,37 +164,28 @@ const trend = trendText(o.periods, o.trend_panel, 'homepages using each font for
   <section class="wrap section" aria-labelledby="serve-h">
     <div class="section-head">
       <h2 id="serve-h">How fonts are served</h2>
-      <p>Where font files come from, and what the sites are built with.</p>
     </div>
-    <div class="two">
-      <StackBar data={o.sources} labels={SOURCE_LABELS} title="Font source for body text" />
-      <div>
-        <p class="fig-title">Site platform</p>
-        <Bars items={o.platforms.slice(0, 7).map((p) => ({ label: PLATFORM_LABELS[p.key] ?? p.key, share: p.share, count: p.count }))} />
-      </div>
+    <div class="serve">
+      <StackBar data={o.sources} labels={SOURCE_LABELS} title="Where body font files come from" />
+      <dl class="facts">
+        <div>
+          <dt>Load a variable font</dt>
+          <dd class="num">{pct(o.variable, 0)}</dd>
+        </div>
+        <div>
+          <dt>Median font weight per homepage</dt>
+          <dd class="num">{kb(o.median_font_bytes)}</dd>
+        </div>
+        <div>
+          <dt>Distinct typefaces in use</dt>
+          <dd class="num">{o.n_fonts.toLocaleString()}</dd>
+        </div>
+        <div>
+          <dt>Most common platform</dt>
+          <dd>{platform ? `${PLATFORM_LABELS[platform.key] ?? platform.key}, ${pct(platform.share, 0)}` : '–'}</dd>
+        </div>
+      </dl>
     </div>
-    <dl class="facts">
-      <div>
-        <dt>Load at least one variable font</dt>
-        <dd class="num">{pct(o.variable, 0)}</dd>
-      </div>
-      <div>
-        <dt>Median font weight per homepage</dt>
-        <dd class="num">{kb(o.median_font_bytes)}</dd>
-      </div>
-      <div>
-        <dt>Distinct typefaces in use</dt>
-        <dd class="num">{o.n_fonts.toLocaleString()}</dd>
-      </div>
-    </dl>
-  </section>
-
-  <section class="wrap section" aria-labelledby="changes-h">
-    <div class="section-head">
-      <h2 id="changes-h">Recent switches</h2>
-      <a class="more" href="/changes">All switches</a>
-    </div>
-    <Switches changes={o.changes.slice(0, 8)} />
   </section>
 
   <section class="wrap section two-col" aria-labelledby="head-h">
@@ -150,22 +221,141 @@ const trend = trendText(o.periods, o.trend_panel, 'homepages using each font for
   </section>
 </Layout>
 
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-views]')) {
+    const buttons = root.querySelectorAll<HTMLButtonElement>('[data-view]');
+    for (const b of buttons)
+      b.addEventListener('click', () => {
+        for (const x of buttons) x.setAttribute('aria-pressed', String(x === b));
+        for (const p of root.querySelectorAll<HTMLElement>('[data-panel]')) p.hidden = p.dataset.panel !== b.dataset.view;
+      });
+  }
+</script>
+
 <style>
+  .band {
+    --band: #2f3dff;
+    background: var(--band);
+    color: #fff;
+  }
   .hero {
-    padding-top: clamp(48px, 8vw, 112px);
-    padding-bottom: 36px;
+    padding-top: clamp(48px, 7vw, 104px);
+    padding-bottom: clamp(48px, 7vw, 96px);
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-    gap: 20px 48px;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-areas: 'h h' 'bal lede';
+    gap: clamp(32px, 5vw, 64px) clamp(32px, 6vw, 88px);
+    align-items: start;
+  }
+  .hero h1 {
+    grid-area: h;
+    font-size: clamp(3rem, 8.4vw, 8.25rem);
+    line-height: 0.9;
+    letter-spacing: -0.015em;
+    max-width: 14ch;
+  }
+  .band :is(h1, .lede, .balance) :global(.fn) {
+    color: inherit;
+  }
+  .band h1 :global(.fn) {
+    text-decoration: none;
+    font-variation-settings: 'wght' 500;
+  }
+  .band h1 :global(.fn:hover) {
+    text-decoration: underline;
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.08em;
+  }
+  .band .lede {
+    grid-area: lede;
+    color: rgb(255 255 255 / 0.86);
+    padding-top: 20px;
+    border-top: 2px solid rgb(255 255 255 / 0.35);
+  }
+  .band .lede a {
+    color: #fff;
+    text-decoration-color: rgb(255 255 255 / 0.5);
+  }
+  .band .lede a:hover {
+    text-decoration-color: #fff;
+  }
+  .band :focus-visible {
+    outline-color: #fff;
+  }
+  .balance {
+    grid-area: bal;
+    display: grid;
+    gap: 18px;
+    padding-top: 20px;
+    border-top: 2px solid #fff;
+  }
+  .bal-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 16px;
     align-items: end;
   }
-  .hero-side {
-    display: grid;
-    gap: 14px;
+  .bal-label {
+    font-size: clamp(1.25rem, 2vw, 1.625rem);
+    line-height: 1.1;
+  }
+  .bal-arrow {
+    font-size: 0.875rem;
+    opacity: 0.7;
+    padding: 0 4px;
+  }
+  .bal-track {
+    grid-row: 2;
+    height: clamp(18px, 2.2vw, 28px);
+    display: block;
+  }
+  .bal-fill {
+    display: block;
+    height: 100%;
+    width: var(--w);
+    background: #fff;
+    transform-origin: left;
+    animation: grow 900ms cubic-bezier(0.2, 0.8, 0.2, 1) 150ms both;
+  }
+  .back .bal-fill {
+    background: rgb(255 255 255 / 0.4);
+    animation-delay: 350ms;
+  }
+  .bal-n {
+    grid-row: 1 / 3;
+    grid-column: 2;
+    font-family: var(--display);
+    font-size: clamp(2.5rem, 4.4vw, 4rem);
+    line-height: 0.85;
+    font-variation-settings: 'wght' 800, 'wdth' 112;
+  }
+  .back .bal-n {
+    opacity: 0.55;
+  }
+  @keyframes grow {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bal-fill {
+      animation: none;
+    }
+  }
+  @media (max-width: 860px) {
+    .hero {
+      grid-template-columns: 1fr;
+      grid-template-areas: 'h' 'bal' 'lede';
+    }
+  }
+  .hero.plain {
+    grid-template-areas: 'h h' 'lede lede';
+  }
+  .board-wrap {
+    padding-top: clamp(48px, 6vw, 80px);
   }
   .key {
     color: var(--ink-3);
-    max-width: 36rem;
   }
   .key :is(.licensed, .sysfont) {
     display: inline-flex;
@@ -174,59 +364,47 @@ const trend = trendText(o.periods, o.trend_panel, 'homepages using each font for
     font-size: 1.0625rem;
     white-space: nowrap;
   }
-  .board-wrap > :global(.podium) {
-    border-top: 2px solid var(--ink);
+  .views {
+    padding-top: 16px;
   }
-  .cats {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .seg {
+    display: inline-flex;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 2px;
+    margin-bottom: 20px;
+  }
+  .seg button {
+    font: inherit;
+    font-size: 0.8125rem;
+    color: var(--ink-2);
+    background: none;
+    border: 0;
+    border-radius: 999px;
+    padding: 5px 12px;
+    cursor: pointer;
+  }
+  .seg button[aria-pressed='true'] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .serve {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-    gap: 0 32px;
-  }
-  .cats > li {
-    padding: 20px 0 24px;
-    border-bottom: 1px solid var(--rule-soft);
-  }
-  .cats h3 a {
-    text-decoration: none;
-  }
-  .cats h3 a:hover {
-    text-decoration: underline;
-  }
-  .cats ol {
-    list-style: none;
-    padding: 0;
-    margin: 14px 0 0;
-    display: grid;
-    gap: 6px;
-  }
-  .cats ol li {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 12px;
-    font-size: 1.375rem;
-    line-height: 1.2;
-  }
-  .two {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
-    gap: 48px;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 32px 64px;
     padding-top: 24px;
+    align-items: start;
   }
-  .fig-title {
-    font-weight: 500;
-    margin-bottom: 12px;
+  @media (max-width: 760px) {
+    .serve {
+      grid-template-columns: 1fr;
+    }
   }
   .facts {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
-    gap: 24px;
-    margin: 40px 0 0;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule-soft);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+    margin: 0;
   }
   .facts dt {
     color: var(--ink-3);
@@ -235,7 +413,8 @@ const trend = trendText(o.periods, o.trend_panel, 'homepages using each font for
   .facts dd {
     margin: 4px 0 0;
     font-family: var(--display);
-    font-size: 2.25rem;
+    font-size: 2rem;
+    line-height: 1.1;
   }
   .two-col {
     display: grid;
