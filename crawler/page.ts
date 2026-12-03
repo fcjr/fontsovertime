@@ -60,7 +60,13 @@ export function sourceOf(url: string) {
   return PROVIDERS.find(([re]) => re.test(host))?.[1] ?? 'self';
 }
 
-export const launch = () => chromium.launch({ channel: process.env.BROWSER_CHANNEL || 'chromium', headless: process.env.HEADLESS !== '0' });
+// Playwright turns Chrome's sandbox off by default; keep it on, since every page we load is untrusted.
+export const launch = () =>
+  chromium.launch({
+    channel: process.env.BROWSER_CHANNEL || 'chromium',
+    headless: process.env.HEADLESS !== '0',
+    chromiumSandbox: process.env.CHROMIUM_SANDBOX !== '0',
+  });
 export const loadExtract = () => readFile(new URL('./extract.js', import.meta.url), 'utf8');
 
 export function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {

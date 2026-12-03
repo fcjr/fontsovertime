@@ -10,7 +10,9 @@ case "$kind" in
 esac
 cd "$dir"
 
-exec 9>"/tmp/fontsovertime-$(basename "$dir").lock"
+# Not in /tmp: each job gets a private /tmp, and deploy.sh needs to see the lock.
+mkdir -p "$HOME/.locks"
+exec 9>"$HOME/.locks/$(basename "$dir").lock"
 if ! flock -n 9; then
   echo "another job is using $dir; skipping $kind"
   exit 0

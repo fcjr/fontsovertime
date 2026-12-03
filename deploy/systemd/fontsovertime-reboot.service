@@ -1,0 +1,6 @@
+[Unit]
+Description=Fonts Over Time: reboot into installed updates when no crawl is running
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/fontsovertime-reboot-if-needed

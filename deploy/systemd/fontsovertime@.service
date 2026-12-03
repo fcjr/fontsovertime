@@ -11,3 +11,24 @@ EnvironmentFile=/etc/fontsovertime.env
 ExecStart=/home/crawler/crawl/deploy/run.sh %i
 TimeoutStartSec=12h
 Nice=5
+# The jobs load thousands of untrusted pages, so confine them: they can write only their own
+# home, get a private /tmp and /dev, and can't gain privileges. Chrome's own sandbox still works,
+# since it relies on user namespaces (allowed by Ubuntu's AppArmor profile for Chrome).
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/crawler
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+UMask=0022

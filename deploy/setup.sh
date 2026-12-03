@@ -80,7 +80,7 @@ if ! as_user "git ls-remote -q $REPO HEAD >/dev/null 2>&1"; then
   exit 1
 fi
 
-for dir in crawl backfill release; do
+for dir in crawl backfill; do
   as_user "[ -d ~/$dir/.git ] || git clone -q $REPO ~/$dir
     cd ~/$dir
     git config user.name fontsovertime-bot
@@ -88,9 +88,16 @@ for dir in crawl backfill release; do
     pnpm install --frozen-lockfile --silent"
 done
 
-as_user 'cd ~/release && pnpm exec playwright install chromium >/dev/null'
+# Root's own checkout, which the crawler can read but not change: root installs the deploy
+# script, the systemd units and the SSH hardening only from here.
+RELEASE=/opt/fontsovertime
+[ -d "$RELEASE/.git" ] || git clone -q https://github.com/fcjr/fontsovertime.git "$RELEASE"
+git -C "$RELEASE" fetch -q origin main
+git -C "$RELEASE" reset -q --hard origin/main
+
+as_user 'cd ~/crawl && pnpm exec playwright install chromium >/dev/null'
 if [ "$channel" = chromium ]; then
-  playwright_version="$(as_user 'cd ~/release && node -p "require(\"playwright/package.json\").version"')"
+  playwright_version="$(as_user 'cd ~/crawl && node -p "require(\"playwright/package.json\").version"')"
   npx -y "playwright@$playwright_version" install-deps chromium || echo "playwright install-deps failed; Chromium may be missing system libraries"
 fi
 
@@ -128,7 +135,8 @@ chown root:"$USER_NAME" /etc/fontsovertime.env
 chmod 640 /etc/fontsovertime.env
 
 # Deploy access for GitHub Actions: a user whose key can only run the deploy script.
-install -m 755 "$HOME_DIR/release/deploy/deploy.sh" /usr/local/sbin/fontsovertime-deploy
+install -m 755 "$RELEASE/deploy/deploy.sh" /usr/local/sbin/fontsovertime-deploy
+install -m 755 "$RELEASE/deploy/reboot-if-needed.sh" /usr/local/sbin/fontsovertime-reboot-if-needed
 id deploy >/dev/null 2>&1 || useradd -m -s /bin/sh deploy
 cat > /etc/sudoers.d/fontsovertime-deploy <<'SUDOERS'
 Defaults!/usr/local/sbin/fontsovertime-deploy env_keep += "SSH_ORIGINAL_COMMAND"
@@ -143,16 +151,22 @@ if [ -n "${DEPLOY_PUBKEY:-}" ]; then
   chmod 600 /home/deploy/.ssh/authorized_keys
 fi
 
-cp "$HOME_DIR/release/deploy/systemd/"* /etc/systemd/system/
+cp "$RELEASE/deploy/systemd/"* /etc/systemd/system/
 # needrestart restarts services after library updates. Restarting a crawl job waits for the whole
 # run to finish, which holds apt (and any reboot) for hours; the jobs start fresh from their timers.
 if [ -d /etc/needrestart/conf.d ]; then
   echo '$nrconf{override_rc}{qr(^fontsovertime@)} = 0;' > /etc/needrestart/conf.d/fontsovertime.conf
 fi
 systemctl daemon-reload
-systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer
+systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer fontsovertime-reboot.timer
 
-bash "$HOME_DIR/release/deploy/harden-ssh.sh"
+# Nothing on a VPS needs modems, removable disks or multipath storage.
+for unit in ModemManager.service udisks2.service multipathd.service multipathd.socket; do
+  systemctl disable --now "$unit" >/dev/null 2>&1 || true
+  systemctl mask "$unit" >/dev/null 2>&1 || true
+done
+
+bash "$RELEASE/deploy/harden-ssh.sh"
 
 echo
 echo "Done. Settings live in /etc/fontsovertime.env."

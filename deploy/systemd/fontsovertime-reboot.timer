@@ -1,0 +1,9 @@
+[Unit]
+Description=Reboot into installed updates on Wednesday mornings, clear of the 03:00 crawls
+
+[Timer]
+OnCalendar=Wed *-*-* 05..10:00:00 UTC
+Unit=fontsovertime-reboot.service
+
+[Install]
+WantedBy=timers.target

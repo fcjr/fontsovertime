@@ -12,12 +12,32 @@ sha="${SSH_ORIGINAL_COMMAND:-}"
 [[ "$sha" =~ ^[0-9a-f]{7,40}$ ]] || sha=manually
 echo "deploying $sha"
 
-as_crawler 'cd ~/release && git fetch -q origin main && git reset -q --hard origin/main'
-release=/home/crawler/release
-echo "release: $(as_crawler 'cd ~/release && git log -1 --format="%h %s"')"
+# Root installs this script and the systemd units only from its own checkout. The crawler's
+# checkouts are off limits: it runs Chrome on thousands of untrusted pages.
+release=/opt/fontsovertime
+[ -d "$release/.git" ] || git clone -q https://github.com/fcjr/fontsovertime.git "$release"
+git -C "$release" fetch -q origin main
+git -C "$release" reset -q --hard origin/main
+echo "release: $(git -C "$release" log -1 --format='%h %s')"
+
+running() {
+  case "$(systemctl show -p ActiveState --value "fontsovertime@$1.service")" in
+    active | activating | deactivating | reloading) return 0 ;;
+  esac
+  return 1
+}
 
 for dir in crawl backfill; do
-  result="$(as_crawler "exec 9>/tmp/fontsovertime-$dir.lock
+  case "$dir" in
+    crawl) kinds="weekly daily hn" ;;
+    backfill) kinds="backfill" ;;
+  esac
+  result=""
+  for kind in $kinds; do
+    if running "$kind"; then result=busy; fi
+  done
+  # The lock also keeps a job from starting while the checkout changes under it.
+  [ -n "$result" ] || result="$(as_crawler "mkdir -p ~/.locks && exec 9>~/.locks/$dir.lock
     flock -n 9 || { echo busy; exit; }
     cd ~/$dir
     [ -z \"\$(git status --porcelain -- data)\" ] || { echo unsaved; exit; }
@@ -28,9 +48,11 @@ for dir in crawl backfill; do
     *unsaved) echo "$dir: has data from an interrupted run; the next job saves it and updates" ;;
     *) echo "$dir: update failed" ;;
   esac
+  if [ "$dir" = crawl ] && [[ "$result" == *updated ]]; then
+    as_crawler 'cd ~/crawl && pnpm exec playwright install chromium >/dev/null'
+  fi
 done
 
-as_crawler 'cd ~/release && pnpm install --frozen-lockfile --silent && pnpm exec playwright install chromium >/dev/null'
 if dpkg -s google-chrome-stable >/dev/null 2>&1; then
   apt-get install -y -q --only-upgrade google-chrome-stable >/dev/null
   echo "chrome: $(google-chrome-stable --version)"
@@ -48,7 +70,8 @@ if [ "$changed" = 1 ]; then
   systemctl daemon-reload
   echo "systemd units updated"
 fi
-systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer >/dev/null 2>&1
+systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer fontsovertime-reboot.timer >/dev/null 2>&1
 
+install -m 755 "$release/deploy/reboot-if-needed.sh" /usr/local/sbin/fontsovertime-reboot-if-needed
 install -m 755 "$release/deploy/deploy.sh" /usr/local/sbin/fontsovertime-deploy
 systemctl list-timers 'fontsovertime-*' --no-pager

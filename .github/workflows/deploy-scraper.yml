@@ -35,6 +35,9 @@ jobs:
   deploy:
     needs: test
     runs-on: ubuntu-latest
+    # The SCRAPER_* secrets live in this environment, which only main can use, so a workflow
+    # pushed on another branch can't read them.
+    environment: crawl-server
     steps:
       # The server only speaks post-quantum SSH, which the runner's OpenSSH can't, so the job
       # builds the client from deploy/openssh.env, the same version the server runs.
