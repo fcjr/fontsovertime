@@ -76,7 +76,7 @@ domain,category,body_font,heading_font,platform,sources,method,observed
 8888.bg,popular,Roboto,Roboto,,google self,browser,2026-11-01
 888scoreonline.net,popular,Arial,Arial,,,browser,2026-11-29
 91mobiles.com,popular,Roboto,Roboto,,google,browser,2026-11-29
-91wheels.com,popular,Roboto,Roboto,nextjs,,wayback-browser,2023-08-15
+91wheels.com,popular,Roboto,Roboto,nextjs,,wayback-browser,2023-11-15
 99acres.com,popular,Open Sans,Open Sans,,,wayback-browser,2023-08-15
 99minutos.com,startups,Barlow,Barlow,webflow,google,browser,2026-11-29
 99xo4.com,popular,system-ui,system-ui,,,browser,2026-11-29
@@ -897,7 +897,7 @@ baldurbjarnason.com,indie,Piazzolla,Piazzolla,,self,browser,2026-11-29
 bale.ai,popular,Shabnam,Shabnam,nextjs,self,browser,2026-11-29
 balenciaga.com,ecommerce,BB,BB CondBold,,self,browser,2026-11-29
 ballerine.com,startups,Bricolage Grotesque,Instrument Sans,webflow,google self,browser,2026-11-29
-ballondor.com,popular,system-ui,system-ui,nextjs,,wayback-browser,2025-08-15
+ballondor.com,popular,system-ui,system-ui,nextjs,,wayback-browser,2025-11-15
 baltimoresun.com,news,Noto Sans,Noto Sans,wordpress,google self,browser,2026-11-29
 bama.ir,popular,Peyda,Peyda,nuxt,self,browser,2026-11-29
 bamboohr.com,saas,Inter,Inter,,self,browser,2026-11-29
@@ -1221,7 +1221,7 @@ blogsystem5.substack.com,indie,SF Pro,SF Pro,,google,browser,2026-11-29
 blooket.com,popular,Nunito,Nunito,,google,browser,2026-11-29
 bloom.diy,startups,Inter,Inter,nextjs,adobe self,browser,2026-11-29
 bloomapp.com,startups,Inter,Inter,webflow,google self,browser,2026-11-29
-bloomberg.com,news,BWHaas Grotesk,BWHaas Grotesk,nextjs,self,browser,2026-12-03
+bloomberg.com,news,BWHaas Grotesk,BWHaas Grotesk,nextjs,google self,browser,2026-12-03
 bloomingdales.com,ecommerce,Avenir LT W01 55 Roman,Avenir LT W01 85 Heavy,,,wayback-browser,2019-05-15
 bloomtech.com,startups,Open Sans,Titillium Web,webflow,google self,browser,2026-11-29
 bloomtext.com,startups,Proxima Soft,Proxima Soft,nextjs,adobe,browser,2026-11-29
@@ -1367,13 +1367,13 @@ broadcom.com,enterprise,Inter,Inter,,self,browser,2026-11-29
 broccoli.com,startups,font Geist,font Geist,nextjs,self,browser,2026-11-29
 bronco.ai,startups,Geist,Geist,,self,browser,2026-11-29
 brooker.co.za,indie,Tahoma,Tahoma,,,browser,2026-11-29
-brooklinen.com,ecommerce,BrandonTextWeb,ToledoTS,shopify,self,browser,2026-12-03
+brooklinen.com,ecommerce,BrandonTextWeb,BrandonTextWeb,shopify,self,browser,2026-12-03
 brown.edu,universities,Times New Roman,Minion Pro,,adobe self,browser,2026-11-29
 browser-use.com,startups,Geist,Geist,nextjs,self,browser,2026-11-29
 browseros.com,startups,Inter,Inter,nextjs,self,browser,2026-11-29
 browserstack.com,startups,Inter,Inter,wordpress,self,browser,2026-11-29
 brr.fyi,indie,Jost,Jost,,self,browser,2026-11-29
-brta.gov.bd,popular,Kalpurushregular,Kalpurushregular,,,wayback-browser,2020-05-15
+brta.gov.bd,popular,Kalpurushregular,Kalpurushregular,,,wayback-browser,2020-08-15
 brumby.com,startups,Rethink Sans,TASA Orbiter,,self,browser,2026-11-29
 bryanbraun.com,indie,PT Serif,PT Sans,,self,browser,2026-11-29
 bsky.app,popular,Inter,Inter,,self,browser,2026-11-29
@@ -1968,7 +1968,7 @@ computrabajo.com,popular,Arial,Arial,,,browser,2026-11-29
 compyle.ai,startups,Inter,Inter,,google,browser,2026-11-29
 concordmaterials.com,startups,Lato,Lato,,self,browser,2026-11-29
 concourse.ai,startups,Zalando Sans,season Mix,nextjs,self,browser,2026-11-29
-concursolutions.com,popular,Helvetica Neue,Open Sans,,,wayback-browser,2021-02-15
+concursolutions.com,popular,Times New Roman,Times New Roman,,,wayback-browser,2025-11-15
 condor.energy,startups,Inter,Inter,nextjs,self,browser,2026-11-29
 conductor.build,startups,system-ui,system-ui,nextjs,self,browser,2026-11-29
 conductorquantum.com,startups,ui-monospace,Inter,nextjs,self,browser,2026-11-29
@@ -2018,6 +2018,7 @@ coolmathgames.com,popular,Figtree,Excon,nextjs,self,browser,2026-11-29
 coolrom.com,popular,Verdana,Verdana,,,browser,2026-11-01
 cooper.edu,universities,Trade Gothic Next W01,Foundry Gridnik,,self,browser,2026-11-29
 copado.com,startups,Montserrat,Montserrat,webflow,google,browser,2026-11-29
+cope.es,popular,lato,lato,,,wayback-browser,2018-08-15
 coperniq.io,startups,Rubik,Rubik,framer,google self,browser,2026-11-29
 copetti.org,indie,Helvetica,Helvetica,,,browser,2026-11-29
 coppel.com,popular,Arial,Arial,nextjs,self,browser,2026-11-29
@@ -2267,7 +2268,7 @@ dataannotation.tech,popular,Inter,Tomato Grotesk,nextjs,self,browser,2026-11-29
 databricks.com,saas,DM Sans,DM Sans,gatsby,self,browser,2026-12-03
 databuddy.cc,startups,lt Superior,lt Superior,nextjs,self,browser,2026-11-29
 datacurve.ai,startups,suisse Intl,Exposure,nextjs,self,browser,2026-11-29
-datadoghq.com,saas,NationalWeb,National,,self,browser,2026-12-03
+datadoghq.com,saas,National,National,,self,browser,2026-12-03
 datadrivenbioscience.com,startups,Sarabun,Sarabun,squarespace,google self,browser,2026-11-29
 datafold.com,startups,Aspekta 400,Aspekta 400,,self,browser,2026-11-29
 dataform.co,startups,Open Sans,Poppins,nextjs,,wayback-browser,2021-05-15
@@ -2672,7 +2673,7 @@ easypost.com,startups,Poppins,Poppins,wordpress,google self,browser,2026-11-29
 easysyncr.me,popular,Plus Jakarta Sans,Plus Jakarta Sans,,google,browser,2026-11-29
 easytrader.ir,popular,IRANSans,Pinar,,self,browser,2026-11-29
 eaton-works.com,indie,IBM Plex Sans,IBM Plex Sans,,self,browser,2026-11-29
-eba.gov.tr,popular,Helvetica Neue,Helvetica Neue,,,wayback-browser,2021-02-15
+eba.gov.tr,popular,Helvetica Neue,Helvetica Neue,,,wayback-browser,2021-05-15
 ebanx.com,startups,Inter,Topol,nextjs,self,browser,2026-11-29
 ebay.com,ecommerce,Market Sans,Market Sans,,google self,browser,2026-10-28
 ebc.com.br,popular,Raleway,Raleway,,,wayback-browser,2019-02-15
@@ -2783,7 +2784,7 @@ elodin.systems,startups,IBM Plex Sans,IBM Plex Sans,webflow,google self,browser,
 eloquentai.co,startups,Geist,Geist,nextjs,self,browser,2026-11-29
 elpais.com,news,Majrit Tx,Majrit Tx,,self,static,2026-12-03
 elpalaciodehierro.com,popular,Gotham,Gotham,,self,browser,2026-11-01
-elperiodico.com,popular,Open Sans,Open Sans,,,wayback-browser,2018-02-15
+elperiodico.com,popular,Open Sans,Open Sans,,,wayback-browser,2018-05-15
 elphinstone.us,startups,Instrument Sans,Newsreader,,google,browser,2026-11-29
 elster.de,popular,Open Sans,Open Sans,,self,browser,2026-11-29
 eltiempo.es,popular,Roboto Condensed,Poppins,,self,browser,2026-10-25
@@ -3054,7 +3055,7 @@ fastshot.ai,startups,Montserrat,Poppins,,self,browser,2026-11-29
 fastvideosave.net,popular,Inter,Inter,,self,browser,2026-11-29
 fathom.ai,startups,Sora,Sora,webflow,self,browser,2026-11-29
 fatllama.com,startups,Lato,Lato,nextjs,self,browser,2026-11-29
-fattoincasadabenedetta.it,popular,Lato,Lato,wordpress,,wayback-browser,2021-02-15
+fattoincasadabenedetta.it,popular,Satoshi,Parclo Serif,wordpress,,wayback-browser,2023-02-15
 fawanews.sc,popular,Times New Roman,Times New Roman,,,browser,2026-11-29
 faymas.in,popular,Inter,Inter,nextjs,self,browser,2026-11-29
 faz.net,news,Source Serif,Source Serif,nuxt,self,browser,2026-11-29
@@ -3076,7 +3077,7 @@ fec.gov,government,Karla,Gandhi,,self,browser,2026-11-29
 fed10.ai,startups,Geist,Atacama,,google self,browser,2026-11-29
 federalregister.gov,government,Roboto,Roboto,,google self,browser,2026-11-29
 federalreserve.gov,government,Arial,Georgia,,self,browser,2026-11-29
-fedex.com,enterprise,Fed Ex Sans,Fed Ex Sans,,self,browser,2026-12-03
+fedex.com,enterprise,Fed Ex Sans,Fed Ex Sans,,self,browser,2026-11-30
 fedoraproject.org,devtools,Open Sans,Montserrat,nuxt,self,browser,2026-11-29
 feedzai.com,startups,Geist,Geist,wordpress,self,browser,2026-11-29
 feldy.ai,startups,General Sans,General Sans,framer,google self,browser,2026-11-29
@@ -3141,7 +3142,7 @@ finta.com,startups,abc Oracle,abc Oracle,nextjs,self,browser,2026-11-29
 fintelite.ai,startups,Plus Jakarta Sans,Plus Jakarta Sans,,self,browser,2026-11-29
 fintoc.com,startups,DM Sans,DM Sans,nextjs,self,browser,2026-11-29
 fintual.com,startups,Fintual Sans App,Fintual Sans App,nextjs,self,browser,2026-11-29
-finya.de,popular,Poppins,Poppins,,,wayback-browser,2024-02-15
+finya.de,popular,Figtree,Figtree,,,wayback-browser,2025-02-15
 fire.co,startups,Fira Sans,Source Serif,,google self,browser,2026-11-29
 firebase.google.com,devtools,Google Sans,Google Sans,,google,browser,2026-11-29
 firebender.com,startups,system-ui,system-ui,,,browser,2026-11-29
@@ -3853,7 +3854,7 @@ gumroad.com,saas,ABC Favorit,ABC Favorit,,self,browser,2026-12-03
 gunbroker.com,popular,Times New Roman,Times New Roman,,,wayback-browser,2023-05-15
 guruhotel.com,startups,DM Sans,DM Sans,nextjs,self,browser,2026-11-29
 gustedt.wordpress.com,indie,Alegreya,Alegreya,wordpress,self,browser,2026-11-29
-gusto.com,saas,Matter,Matter,nextjs,self,browser,2026-12-02
+gusto.com,saas,Matter,Matter,nextjs,self,browser,2026-12-03
 gutgutgoose.com,startups,Figtree,Inter,framer,google self,browser,2026-11-29
 gva.es,popular,Roboto,Roboto,,,wayback-browser,2023-02-15
 gwars.io,popular,Tahoma,Tahoma,,,browser,2026-11-29
@@ -4267,7 +4268,7 @@ iisc.ac.in,universities,Source Sans,Playfair Display,wordpress,google self,brows
 iitb.ac.in,universities,Segoe UI,Segoe UI,,self,browser,2026-11-29
 iitd.ac.in,universities,Titillium Web,Titillium Web,,google self,browser,2026-11-29
 ikco.ir,popular,IRANSans,IRANSans,,,wayback-browser,2021-05-15
-ikea.com,ecommerce,Noto IKEA,Noto IKEA,,self,browser,2026-12-01
+ikea.com,ecommerce,Noto IKEA,Noto IKEA,,self,browser,2026-12-03
 ikman.lk,popular,Open Sans,Open Sans,,,wayback-browser,2025-08-15
 ilabservice.ai,startups,Inter,Inter,,google,browser,2026-11-29
 ilbe.com,popular,Verdana,Verdana,,self,browser,2026-11-29
@@ -4738,7 +4739,7 @@ justwatch.com,popular,Lato,Lato,nuxt,self,browser,2026-11-29
 justworks.com,startups,Oately,Oately,nuxt,self,browser,2026-11-29
 jutarnji.hr,popular,Archivo,Archivo,,google self,browser,2026-11-29
 jutsoo.com,startups,Inter,Satoshi,nextjs,fontshare google self,browser,2026-11-29
-juxia.com,popular,Microsoft YaHei,Microsoft YaHei,,,wayback-browser,2021-08-15
+juxia.com,popular,Microsoft YaHei,Microsoft YaHei,,,wayback-browser,2025-02-15
 juxta.com,startups,Aktiv Grotesk,Aktiv Grotesk,webflow,adobe self,browser,2026-11-29
 juzibot.com,startups,PingFang,PingFang,,self,browser,2026-11-29
 jvns.ca,indie,Montserrat,Montserrat,,,browser,2026-11-29
@@ -4966,7 +4967,7 @@ kucoin.com,startups,Kufox Sans,Kufox Sans,nextjs,self,browser,2026-11-29
 kular.ai,startups,Pp neue machina,Pp neue machina,webflow,,wayback-browser,2024-08-15
 kuleuven.be,universities,Source Sans,Source Serif,,google self,browser,2026-11-29
 kuli.one,startups,Manrope,Manrope,,google,browser,2026-11-29
-kulichki.net,popular,Times New Roman,Times New Roman,,,wayback-browser,2024-02-15
+kulichki.net,popular,Times New Roman,Times New Roman,,,wayback-browser,2025-02-15
 kumanga.com,popular,Roboto,Roboto,,google self,browser,2026-11-29
 kunduz.com,startups,Inter,Inter,nextjs,self,browser,2026-11-29
 kupi.cz,popular,Trivia Seznam,Inter,,google self,browser,2026-11-29
@@ -5200,7 +5201,7 @@ lila.ai,startups,Kmr Apparat,Kmr Apparat,webflow,self,browser,2026-11-29
 lilianweng.github.io,indie,system-ui,system-ui,,self,browser,2026-11-29
 lilly.com,enterprise,Ringside Sans,Ringside Sans,,self,browser,2026-11-22
 lim.run,startups,Geist,Geist,,google,browser,2026-11-29
-limitlesstcg.com,popular,Open Sans,Open Sans,,,wayback-browser,2025-08-15
+limitlesstcg.com,popular,Open Sans,Open Sans,,,wayback-browser,2025-11-15
 limnion.ai,startups,Inter,Inter,,google,browser,2026-11-29
 lina.sh,indie,monospace,monospace,,,browser,2026-11-29
 lindependant.fr,popular,Hind Siliguri,Hind Siliguri,,self,browser,2026-11-29
@@ -5273,7 +5274,7 @@ llvm.org,devtools,Times New Roman,Times New Roman,,,browser,2026-11-29
 lmax.com,startups,Source Sans,Lato,wordpress,self,browser,2026-11-29
 lmu.de,universities,Roboto,Roboto,,self,browser,2026-11-29
 lnav.org,indie,system-ui,system-ui,,google,browser,2026-11-29
-lne.es,popular,Times New Roman,Times New Roman,,,wayback-browser,2017-05-15
+lne.es,popular,Times New Roman,Times New Roman,,,wayback-browser,2018-02-15
 loadedfiles.net,popular,Manrope,Manrope,,google,browser,2026-11-29
 lob.com,startups,Messina Sans,Messina Seriff,webflow,self,browser,2026-11-29
 loc.gov,government,Open Sans,Roboto Slab,,self,browser,2026-11-29
@@ -5769,7 +5770,7 @@ michigan.gov,government,Montserrat,Montserrat,,google,browser,2026-11-29
 micora.com,startups,Montserrat,Montserrat,,google,browser,2026-11-29
 microhealth.com,startups,Onest,Safiro,nextjs,self,browser,2026-11-29
 micron.com,enterprise,MicronBasis,MicronBasis,,self,browser,2026-11-29
-microsoft.com,enterprise,Segoe UI,Segoe UI,,inline self,static,2026-12-03
+microsoft.com,enterprise,Segoe UI,Segoe UI,,self,browser,2026-12-03
 microverse.org,startups,Montserrat,Domine,webflow,google,browser,2026-11-29
 microworkers.com,popular,Roboto,Roboto,,self,browser,2026-11-29
 micsi.co,startups,Inter,IBM Plex Sans,wordpress,self,browser,2026-11-29
@@ -6188,7 +6189,7 @@ net-empregos.com,popular,Nunito,Nunito,,google self,browser,2026-11-29
 net.hr,popular,Proxima Nova,Proxima Nova,,adobe self,browser,2026-11-29
 netbeez.net,startups,DM Sans,GRIFTER,wordpress,google self,browser,2026-11-29
 netdocuments.com,startups,Neue Haas Grotesk,PP Mori,wordpress,adobe self,browser,2026-11-29
-netflix.com,enterprise,Netflix Sans,Netflix Sans,,google self,browser,2026-12-03
+netflix.com,enterprise,Netflix Sans,Netflix Sans,,self,browser,2026-12-03
 netkeiba.com,popular,Meiryo,Meiryo,,,browser,2026-11-29
 netlify.com,devtools,Systemia,Systemia,,google self,browser,2026-12-03
 netmaker.io,startups,Inter,Inter,webflow,self,browser,2026-11-29
@@ -6328,7 +6329,7 @@ nomura.co.jp,popular,Noto Sans JP,Marcellus,,google self,browser,2026-10-04
 noom.com,startups,Untitled Sans,Untitled Sans,wordpress,self,browser,2026-11-29
 noon.com,popular,Noontree,Noontree,,google self,browser,2026-11-29
 nooneshappy.com,indie,Hedvig Letters Serif,Hedvig Letters Serif,,self,browser,2026-11-29
-noor-book.com,popular,Noto Kufi Arabic,Noto Kufi Arabic,,,wayback-browser,2022-02-15
+noor-book.com,popular,Noto Kufi Arabic,Noto Kufi Arabic,,,wayback-browser,2025-08-15
 noorahealth.org,startups,Fellix,Fellix,wordpress,self,browser,2026-11-29
 noperator.dev,indie,Eb Garamond,Eb Garamond,,,browser,2026-11-29
 nordkurier.de,popular,Ubuntu,Ubuntu,,self,browser,2026-11-29
@@ -6908,7 +6909,7 @@ paymaya.com,popular,Montserrat,Montserrat,,,wayback-browser,2021-11-15
 paymetrust.net,popular,Inter,Lausanne,framer,self,browser,2026-11-29
 paymongo.com,startups,Banana Grotesk,Lora,nextjs,self,browser,2026-11-29
 payna.com,startups,DM Sans,EB Garamond,nextjs,self,browser,2026-11-29
-paypal.com,enterprise,PayPal Pro Text,PayPal Pro,,self,browser,2026-12-02
+paypal.com,enterprise,PayPal Pro Text,PayPal Pro,,self,browser,2026-12-03
 paysponge.com,startups,Inter,Inter,nextjs,,browser,2026-11-29
 paystack.com,startups,Graphik,Boing,nuxt,google self,browser,2026-11-29
 paywithflux.com,startups,Lato,Lato,webflow,google,browser,2026-11-29
@@ -7100,7 +7101,7 @@ playtime.ph,popular,Inter,Inter,,google,browser,2026-11-29
 playwright.dev,devtools,system-ui,system-ui,,,browser,2026-11-29
 plbrault.com,indie,Nunito,Arvo,gatsby,self,browser,2026-11-29
 pledge.health,startups,system-ui,system-ui,nextjs,,browser,2026-11-29
-pleinevie.fr,popular,Roboto Condensed,Roboto Condensed,wordpress,,wayback-browser,2022-08-15
+pleinevie.fr,popular,Roboto Condensed,Roboto Condensed,wordpress,,wayback-browser,2022-11-15
 plek.ai,startups,Inter,Inter,,self,browser,2026-11-29
 plena.health,startups,Inter,Inter,,google self,browser,2026-11-29
 pleo.io,startups,Pleo Scandi Gellix Headline,Pleo Scandi Gellix Headline,,google self,browser,2026-11-29
@@ -7121,7 +7122,7 @@ plusidentity.com,startups,SF Pro,SF Pro,,,wayback-browser,2021-08-15
 plutis.io,startups,EuclidCircularA,EuclidCircularA,,self,browser,2026-11-29
 pluto.markets,startups,Inter,Britti Sans,framer,self,browser,2026-11-29
 plyxl.com,startups,Host Grotesk,Red Hat Display,nextjs,self,browser,2026-11-29
-pmaymis.gov.in,popular,Helvetica Neue,Helvetica Neue,,,wayback-browser,2021-02-15
+pmaymis.gov.in,popular,Helvetica Neue,Helvetica Neue,,,wayback-browser,2021-08-15
 pmi.com,enterprise,Lato,Lato,,google self,browser,2026-11-29
 pmkisan.gov.in,popular,Inter,Inter,,self,browser,2026-11-29
 pnb.bank.in,popular,PT Sans,PT Sans,,google self,browser,2026-11-29
@@ -7152,7 +7153,7 @@ polemosindustries.com,startups,Necto,Michroma,nextjs,self,browser,2026-11-29
 policyfly.com,startups,Nexa,Nexa,framer,google self,browser,2026-11-29
 poliglota.org,startups,Open Sans Self Hosted,Montserrat Self Hosted,webflow,google self,browser,2026-11-29
 polimi.it,universities,Manrope,Manrope,,google self,browser,2026-11-29
-politico.com,news,Din 2014,Din 2014,,adobe google self,browser,2026-12-02
+politico.com,news,Din 2014,Din 2014,,adobe google self,browser,2026-12-03
 politico.eu,news,Söhne,Söhne,wordpress,self,browser,2026-11-29
 politiken.dk,news,Flama Semi Condensed,Capitolium,,self,browser,2026-11-29
 poliziadistato.it,popular,Arial,Arial,,google self,browser,2026-11-29
@@ -8908,7 +8909,7 @@ taoofmac.com,indie,Un Georgia,Un Georgia,,,wayback-browser,2026-05-15
 tappityapp.com,startups,Hanken Grotesk,Hanken Grotesk,,google,browser,2026-11-29
 tara.ai,startups,GD Sherpa,GD Sherpa,,,browser,2026-11-29
 tarebio.com,startups,Newsreader,Newsreader,,self,browser,2026-11-29
-target.com,ecommerce,Helvetica for Target,Helvetica for Target,nextjs,google self,browser,2026-12-03
+target.com,ecommerce,Helvetica for Target,Helvetica for Target,nextjs,self,browser,2026-12-03
 tarifflo.com,startups,Inter,Inter,nextjs,google,browser,2026-11-29
 tarjimly.org,startups,DM Sans,DM Sans,webflow,google,browser,2026-11-29
 tarsal.co,startups,ABC Diatype Mono,Untitled Serif,webflow,google self,browser,2026-09-27
@@ -9568,7 +9569,7 @@ ualberta.ca,universities,sans-serif,DIN,,,wayback-browser,2020-05-15
 uasd.edu.do,popular,Sf Text,Maison Neue,wordpress,self,browser,2026-11-29
 ub.edu,universities,Times New Roman,Times New Roman,,,wayback-browser,2022-02-15
 ubc.ca,universities,Whitney SSm A,Whitney SSm A,,self,browser,2026-11-29
-uber.com,enterprise,Uber Move Text,Uber Move Text,,self,browser,2026-12-03
+uber.com,enterprise,Uber Move Text,Uber Move,,self,browser,2026-12-03
 ubereats.com,popular,Uber Move Text,Uber Move,,self,browser,2026-11-29
 ubicloud.com,startups,Bevietnampro,Bevietnampro,webflow,google self,browser,2026-11-29
 ubits.com,saas,Inter Tight,Inter Tight,webflow,google,browser,2026-11-29
@@ -10136,7 +10137,7 @@ warrant.dev,startups,monospace,monospace,,,browser,2026-11-29
 wartank.ru,popular,Arial,Arial,,,browser,2026-11-29
 warwick.ac.uk,universities,Neue Haas Grotesk,Neue Haas Grotesk,,adobe self,browser,2026-11-29
 washington.edu,universities,Open Sans,Encode Sans,wordpress,google self,browser,2026-11-29
-washingtonpost.com,news,Postoni,Postoni,nextjs,self,browser,2026-12-03
+washingtonpost.com,news,Franklin Gothic,Postoni,nextjs,self,browser,2026-12-03
 washu.edu,universities,Ivystyle Sans,Ivypresto Headline,wordpress,adobe,browser,2026-11-29
 wasmer.io,startups,Gilroy,Gilroy,nextjs,self,browser,2026-11-29
 wasmtime.dev,devtools,IBM Plex Sans,Metropolis,,google self,browser,2026-11-29
@@ -10587,7 +10588,7 @@ zellbury.com,popular,Roboto,Space Grotesk,shopify,google self,browser,2026-11-29
 zeloscloud.io,startups,Inter,Inter,nextjs,self,browser,2026-11-29
 zencoder.com,startups,Satoshi,Area Inktrap,nextjs,adobe self,browser,2026-11-29
 zendar.io,startups,Inter,Instrument Serif,,self,browser,2026-11-29
-zendesk.com,saas,Arial,Arial,nextjs,self,browser,2026-12-03
+zendesk.com,saas,Vanilla Sans,Vanilla Sans,nextjs,self,browser,2026-12-03
 zenefits.com,startups,Centra No2,Centra No2,,self,browser,2026-11-29
 zenflow.com,startups,Inter,Inter,webflow,google,browser,2026-11-29
 zenoti.com,startups,DM Sans,Dinamit,nextjs,self,browser,2026-11-29
