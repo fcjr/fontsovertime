@@ -666,7 +666,7 @@ const csvEscape = (v: unknown) => (v == null ? '' : /[",\n]/.test(String(v)) ? `
 const csv = [
   'domain,category,body_font,heading_font,platform,sources,method,observed',
   ...siteIndex.map((s) => {
-    const o = current.get(s.domain)!;
+    const o = current.get(s.domain) ?? byDomain.get(s.domain)!.at(-1)!;
     return [s.domain, s.category, s.body?.name, s.heading?.name, s.platform, o.sources.join(' '), s.method, s.date].map(csvEscape).join(',');
   }),
 ].join('\n');
