@@ -54,9 +54,13 @@ The `opt-out` workflow handles opt-out issues. Once it verifies the DNS record o
 
 The weekly, daily, Hacker News and archive backfill jobs run on one small Linux server. Ubuntu 24.04 or newer with 4 vCPUs and 8 GB is plenty. On x86-64 it uses Google Chrome, and Playwright's Chromium elsewhere.
 
-1. As root, run `DEPLOY_PUBKEY="ssh-ed25519 ..." bash deploy/setup.sh`, or pipe it from GitHub. The first run prints the server's own deploy key. Add it to the repo with write access and run the script again.
+1. Make two ML-DSA-44/Ed25519 keys with OpenSSH 10.6 or newer (`ssh-keygen -t mldsa44-ed25519`): one for you, one for GitHub Actions. Log in as the server's sudo user and run `sudo ADMIN_PUBKEY="ssh-mldsa44-ed25519 ..." DEPLOY_PUBKEY="ssh-mldsa44-ed25519 ..." bash deploy/setup.sh`, or pipe it from GitHub. The first run prints the server's own deploy key. Add it to the repo with write access and run the script again. The run ends by making SSH post-quantum only and prints the line for the `SCRAPER_KNOWN_HOSTS` secret.
 2. Settings live in `/etc/fontsovertime.env`. They cover the residential proxy URL, the proxy bandwidth cap per run, crawl concurrency and optional healthchecks.io URLs.
 3. The weekly crawl runs on Sundays and the daily one Monday to Saturday, both at 03:00 UTC. The Hacker News crawl runs on Tuesdays at 12:00 UTC, and the backfill every six hours until it runs out of work. `systemctl list-timers 'fontsovertime-*'` lists the timers and `journalctl -u 'fontsovertime@*'` shows the logs.
+
+The server only speaks post-quantum SSH. `deploy/harden-ssh.sh` builds OpenSSH from source into `/opt/openssh`, since Ubuntu's can't use ML-DSA keys. It allows only ML-DSA-44/Ed25519 host and user keys, hybrid ML-KEM/sntrup key exchange and 256-bit ciphers, only for your user and `deploy`, with no root login, no forwarding and no passwords. The firewall lets in nothing but SSH. Clients need OpenSSH 10.6 or newer. If you lose your key, use the host's rescue mode. For OpenSSH security releases, bump `deploy/openssh.env`, push, and rerun `sudo ADMIN_PUBKEY="..." bash ~crawler/release/deploy/harden-ssh.sh` on the server.
+
+GitHub doesn't accept ML-DSA keys yet, so the server's own key for pulling from GitHub is ed25519, but that connection requires post-quantum key exchange.
 
 Each crawl visits every site directly and retries timeouts. Then it retries sites that blocked the server, this time through the proxy. It skips the proxy for sites whose robots.txt disallows all crawlers, and stops using it once it reaches `PROXY_MAX_MB`. The backfill never uses the proxy.
 
@@ -72,7 +76,7 @@ The script replays each branch onto `main`. It rejects a branch that changes any
 
 ## Deploys
 
-Pushes that touch the crawler, pipeline or deploy files run the tests, then `deploy-scraper.yml`. It connects to the server as the `deploy` user, whose key can only run `deploy/deploy.sh`. That script updates the checkouts, Chrome, Playwright's browser and the systemd units. A job already running picks up new code on its next run. The repository secrets are `SCRAPER_SSH_KEY`, `SCRAPER_KNOWN_HOSTS` and `SCRAPER_HOST`. The server accepts only post-quantum SSH (ML-DSA-44/Ed25519 keys), which the runner's OpenSSH can't do, so the job builds OpenSSH from source and caches it. Bump `OPENSSH_VERSION` and `OPENSSH_SHA256` in `deploy-scraper.yml` for OpenSSH security releases.
+Pushes that touch the crawler, pipeline or deploy files run the tests, then `deploy-scraper.yml`. It connects to the server as the `deploy` user, whose key can only run `deploy/deploy.sh`. That script updates the checkouts, Chrome, Playwright's browser and the systemd units. A job already running picks up new code on its next run. The repository secrets are `SCRAPER_SSH_KEY`, `SCRAPER_KNOWN_HOSTS` and `SCRAPER_HOST`. `SCRAPER_SSH_KEY` is an ML-DSA-44/Ed25519 key and `SCRAPER_KNOWN_HOSTS` holds the server's ML-DSA host key. The runner's OpenSSH can't use them, so the job builds the version in `deploy/openssh.env` and caches it.
 
 The site is a Cloudflare Worker serving static assets (`wrangler.jsonc`). `deploy-site.yml` deploys it on every push to `main`, which includes promoted crawl data, site list refreshes and opt-outs. It runs `pnpm build`, which aggregates `data/snapshots` into `data/agg` and builds `web/dist`, then `wrangler deploy`. Its secrets live in the `production` environment, which only `main` can deploy to:
 

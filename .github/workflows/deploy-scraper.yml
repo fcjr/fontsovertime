@@ -35,14 +35,20 @@ jobs:
   deploy:
     needs: test
     runs-on: ubuntu-latest
-    env:
-      # The runner's OpenSSH is too old for the server's ML-DSA keys, so the job builds its own client.
-      OPENSSH_VERSION: 10.6p2
-      OPENSSH_SHA256: 9ae44872090cf2f06b3cf9ff147e7f16f309671340763ed2f99248398ae29d5b
     steps:
+      # The server only speaks post-quantum SSH, which the runner's OpenSSH can't, so the job
+      # builds the client from deploy/openssh.env, the same version the server runs.
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: deploy/openssh.env
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
       - name: Pick the OpenSSH cache key
         id: openssh
-        run: echo "key=openssh-$OPENSSH_VERSION-$(. /etc/os-release && echo "$ID$VERSION_ID")-$(uname -m)-openssl$(openssl version | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+        run: |
+          grep -E '^OPENSSH_(VERSION|SHA256)=' deploy/openssh.env >> "$GITHUB_ENV"
+          . deploy/openssh.env
+          echo "key=openssh-$OPENSSH_VERSION-$(. /etc/os-release && echo "$ID$VERSION_ID")-$(uname -m)-openssl$(openssl version | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         id: cache
         with:

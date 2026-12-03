@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 # One-time setup for the crawl server (Ubuntu 24.04 or newer, run as root). Safe to rerun.
+# Ends by making SSH post-quantum only (deploy/harden-ssh.sh); all keys are ssh-mldsa44-ed25519.
+# ADMIN_USER: the sudo user you log in as, not root. Defaults to whoever ran sudo.
+# ADMIN_PUBKEY: that user's public key. It replaces their other keys.
 # DEPLOY_PUBKEY: public key GitHub Actions uses to deploy; it can only run the deploy script.
 set -euo pipefail
 
@@ -9,6 +12,17 @@ HOME_DIR="/home/$USER_NAME"
 PNPM_VERSION=10.28.0
 
 if [ "$(id -u)" != 0 ]; then echo "run as root" >&2; exit 1; fi
+export ADMIN_USER="${ADMIN_USER:-${SUDO_USER:-}}" ADMIN_PUBKEY="${ADMIN_PUBKEY:-}"
+for key in "$ADMIN_PUBKEY" "${DEPLOY_PUBKEY:-ssh-mldsa44-ed25519 }"; do
+  case "$key" in
+    "ssh-mldsa44-ed25519 "*) ;;
+    *) echo "ADMIN_PUBKEY and DEPLOY_PUBKEY must be ssh-mldsa44-ed25519 keys (ssh-keygen -t mldsa44-ed25519, OpenSSH 10.6+)" >&2; exit 1 ;;
+  esac
+done
+if [ -z "$ADMIN_USER" ] || [ "$ADMIN_USER" = root ]; then
+  echo "run with sudo, or set ADMIN_USER to the sudo user you log in as (not root)" >&2
+  exit 1
+fi
 export DEBIAN_FRONTEND=noninteractive
 
 apt-get update -q
@@ -47,9 +61,15 @@ fi
 id "$USER_NAME" >/dev/null 2>&1 || useradd -m -s /bin/bash "$USER_NAME"
 as_user() { runuser -u "$USER_NAME" -- bash -lc "$1"; }
 
-as_user 'mkdir -p ~/.ssh && chmod 700 ~/.ssh
-  [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -q -t ed25519 -N "" -C "fontsovertime crawler" -f ~/.ssh/id_ed25519
-  ssh-keyscan -q github.com >> ~/.ssh/known_hosts 2>/dev/null; sort -u -o ~/.ssh/known_hosts ~/.ssh/known_hosts'
+# GitHub doesn't accept ML-DSA keys yet, so the crawler's key is ed25519, but its key exchange
+# is post-quantum and the crawler insists on that. GitHub's host keys come from its API.
+install -d -m 700 -o "$USER_NAME" -g "$USER_NAME" "$HOME_DIR/.ssh"
+curl -fsSL https://api.github.com/meta | jq -r '.ssh_keys[] | "github.com " + .' > "$HOME_DIR/.ssh/known_hosts"
+pq_kex="$(ssh -Q kex | grep -x -E 'mlkem768x25519-sha256|sntrup761x25519-sha512(@openssh.com)?' | paste -sd, -)"
+printf 'Host github.com\n  KexAlgorithms %s\n' "$pq_kex" > "$HOME_DIR/.ssh/config"
+chown "$USER_NAME:$USER_NAME" "$HOME_DIR/.ssh/known_hosts" "$HOME_DIR/.ssh/config"
+chmod 600 "$HOME_DIR/.ssh/config"
+as_user '[ -f ~/.ssh/id_ed25519 ] || ssh-keygen -q -t ed25519 -N "" -C "fontsovertime crawler" -f ~/.ssh/id_ed25519'
 
 if ! as_user "git ls-remote -q $REPO HEAD >/dev/null 2>&1"; then
   echo
@@ -126,6 +146,8 @@ fi
 cp "$HOME_DIR/release/deploy/systemd/"* /etc/systemd/system/
 systemctl daemon-reload
 systemctl enable --now fontsovertime-weekly.timer fontsovertime-daily.timer fontsovertime-hn.timer fontsovertime-backfill.timer
+
+bash "$HOME_DIR/release/deploy/harden-ssh.sh"
 
 echo
 echo "Done. Settings live in /etc/fontsovertime.env."
