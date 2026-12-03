@@ -35,7 +35,31 @@ jobs:
   deploy:
     needs: test
     runs-on: ubuntu-latest
+    env:
+      # The runner's OpenSSH is too old for the server's ML-DSA keys, so the job builds its own client.
+      OPENSSH_VERSION: 10.6p2
+      OPENSSH_SHA256: 9ae44872090cf2f06b3cf9ff147e7f16f309671340763ed2f99248398ae29d5b
     steps:
+      - name: Pick the OpenSSH cache key
+        id: openssh
+        run: echo "key=openssh-$OPENSSH_VERSION-$(. /etc/os-release && echo "$ID$VERSION_ID")-$(uname -m)-openssl$(openssl version | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: ~/openssh
+          key: ${{ steps.openssh.outputs.key }}
+      - name: Build OpenSSH
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q libssl-dev zlib1g-dev
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-$OPENSSH_VERSION.tar.gz"
+          echo "$OPENSSH_SHA256  openssh-$OPENSSH_VERSION.tar.gz" | sha256sum -c -
+          tar xzf "openssh-$OPENSSH_VERSION.tar.gz"
+          cd "openssh-$OPENSSH_VERSION"
+          ./configure -q --sysconfdir=/etc/ssh
+          make -s -j"$(nproc)" ssh
+          install -D -m 755 ssh ~/openssh/bin/ssh
       - name: Deploy to the crawl server
         env:
           KEY: ${{ secrets.SCRAPER_SSH_KEY }}
@@ -47,4 +71,6 @@ jobs:
           printf '%s\n' "$KEY" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          export PATH="$HOME/openssh/bin:$PATH"
+          ssh -V
           ssh -i ~/.ssh/deploy_key -o BatchMode=yes -o IdentitiesOnly=yes "deploy@$HOST" "$SHA"

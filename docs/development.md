@@ -72,7 +72,7 @@ The script replays each branch onto `main`. It rejects a branch that changes any
 
 ## Deploys
 
-Pushes that touch the crawler, pipeline or deploy files run the tests, then `deploy-scraper.yml`. It connects to the server as the `deploy` user, whose key can only run `deploy/deploy.sh`. That script updates the checkouts, Chrome, Playwright's browser and the systemd units. A job already running picks up new code on its next run. The repository secrets are `SCRAPER_SSH_KEY`, `SCRAPER_KNOWN_HOSTS` and `SCRAPER_HOST`.
+Pushes that touch the crawler, pipeline or deploy files run the tests, then `deploy-scraper.yml`. It connects to the server as the `deploy` user, whose key can only run `deploy/deploy.sh`. That script updates the checkouts, Chrome, Playwright's browser and the systemd units. A job already running picks up new code on its next run. The repository secrets are `SCRAPER_SSH_KEY`, `SCRAPER_KNOWN_HOSTS` and `SCRAPER_HOST`. The server accepts only post-quantum SSH (ML-DSA-44/Ed25519 keys), which the runner's OpenSSH can't do, so the job builds OpenSSH from source and caches it. Bump `OPENSSH_VERSION` and `OPENSSH_SHA256` in `deploy-scraper.yml` for OpenSSH security releases.
 
 The site is a Cloudflare Worker serving static assets (`wrangler.jsonc`). `deploy-site.yml` deploys it on every push to `main`, which includes promoted crawl data, site list refreshes and opt-outs. It runs `pnpm build`, which aggregates `data/snapshots` into `data/agg` and builds `web/dist`, then `wrangler deploy`. Its secrets live in the `production` environment, which only `main` can deploy to:
 
