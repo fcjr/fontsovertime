@@ -1,0 +1,15 @@
+{
+  "sites": 264,
+  "started": "2026-12-05T03:00:07.230Z",
+  "retried": 4,
+  "retry_recovered": 0,
+  "static_recovered": 0,
+  "counts": {
+    "ok": 235,
+    "error": 4,
+    "blocked": 24,
+    "http_error": 1
+  },
+  "seconds": 435,
+  "finished": "2026-12-05T03:07:22.007Z"
+}
