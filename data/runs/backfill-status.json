@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-13T01:08:42.498Z",
+  "updated": "2026-12-13T07:02:15.104Z",
   "from": "2016-Q1",
   "sites_remaining": 0,
   "eta_hours": 0,
   "run": {
-    "minutes": 67,
-    "sites": 11095,
-    "sites_per_hour": 9891,
-    "deferred": 2932,
-    "measured": 52,
+    "minutes": 58,
+    "sites": 11093,
+    "sites_per_hour": 11506,
+    "deferred": 2991,
+    "measured": 43,
     "inferred": 0,
-    "browser": 6,
+    "browser": 3,
     "static": 0,
-    "failed": 45,
-    "alternates": 87,
-    "cssHits": 32,
-    "cssMisses": 617,
-    "css_cache_hit_rate": 0.05
+    "failed": 39,
+    "alternates": 76,
+    "cssHits": 44,
+    "cssMisses": 505,
+    "css_cache_hit_rate": 0.08
   },
   "archives": {
     "ia": {
       "rpm": 15,
-      "requests": 1528,
+      "requests": 1262,
       "throttled": 0,
       "refusals": 1
     },
