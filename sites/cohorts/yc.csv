@@ -93,7 +93,7 @@ lanyrd.com,Lanyrd,winter-2011,acquired
 goatgroup.com,GOAT Group,winter-2011,active
 crunchbase.com,OrderAhead,winter-2011,acquired
 drchrono.com,DrChrono,winter-2011,acquired
-zerocater.com,Zerocater,winter-2011,active
+zerocater.com,Zerocater,winter-2011,acquired
 storyworth.com,Storyworth,winter-2011,active
 talkbin.com,TalkBin,winter-2011,acquired
 chartio.com,Chartio,summer-2010,acquired
@@ -139,7 +139,6 @@ olark.com,Olark,summer-2009,active
 lockitron.com,Lockitron,summer-2009,acquired
 renthop.com,RentHop,summer-2009,active
 lingt.com,Lingt,summer-2009,active
-heyzap.com,Heyzap,winter-2009,acquired
 volantio.com,Volantio,winter-2009,active
 airbnb.com,Airbnb,winter-2009,public
 divvyshot.com,Divvyshot,winter-2009,acquired
@@ -276,7 +275,6 @@ truelinkfinancial.com,True Link,summer-2013,active
 datarank.com,Datarank,summer-2013,acquired
 webflow.com,Webflow,summer-2013,active
 weilos.com,Weilos,summer-2013,acquired
-echolocker.com,Echo Locker,summer-2013,acquired
 42technologies.com,42,winter-2014,active
 abacus.com,Abacus,winter-2014,acquired
 boostable.com,Boostable,winter-2014,acquired
@@ -299,7 +297,7 @@ kimonolabs.com,Kimono Labs,winter-2014,acquired
 getkuna.com,Kuna Systems,winter-2014,acquired
 devcycle.com,DevCycle,winter-2014,acquired
 emailio.com,Emailio,winter-2014,active
-memebox.com,MBX,winter-2014,active
+mbx.co,MBX,winter-2014,active
 motionlead.com,Motionlead,winter-2014,acquired
 nextcaller.com,Next Caller,winter-2014,acquired
 1degree.org,One Degree,winter-2014,active
@@ -449,6 +447,7 @@ nimblerx.com,NimbleRx,winter-2015,active
 spirehealth.com,Spire Health,winter-2015,acquired
 lumi.com,Lumi,winter-2015,acquired
 mashgin.com,Mashgin,winter-2015,active
+posthaven.com,Posthaven,winter-2013,active
 triplebyte.com,Triplebyte,summer-2015,acquired
 lugg.com,Lugg,summer-2015,active
 goteleport.com,Teleport,summer-2015,active
@@ -491,11 +490,11 @@ zeplin.io,Zeplin,summer-2015,active
 microhealth.com,Microhealth,summer-2015,active
 fountain.com,Fountain,summer-2015,active
 oolusolar.com,Oolu,summer-2015,acquired
-picktrace.com,PickTrace,summer-2015,active
+picktrace.com,PickTrace,summer-2015,acquired
 plateiq.com,Plate IQ,summer-2015,active
 redcarpetup.com,RedCarpetUp,summer-2015,active
 scentbird.com,Scentbird,summer-2015,active
-shapescale.com,Shape (ShapeScale),summer-2015,active
+shapescale.com,ShapeScale,summer-2015,active
 shredvideo.com,Shred Video,summer-2015,active
 xendit.co,Xendit,summer-2015,active
 xfers.com,Xfers,summer-2015,acquired
@@ -538,7 +537,7 @@ m.io,Mio,winter-2016,active
 focal.systems,Focal Systems,winter-2016,active
 ablehealth.com,Able Health,winter-2016,acquired
 truebill.com,Truebill,winter-2016,acquired
-deako.com,Deako,winter-2016,active
+deako.com,Deako,winter-2016,acquired
 gocopia.com,Copia,winter-2016,active
 gigwell.com,Gigwell,winter-2016,active
 lendedu.com,LendEDU,winter-2016,acquired
@@ -676,7 +675,7 @@ loopsupport.com,Loop Support,winter-2017,acquired
 rippling.com,Rippling,winter-2017,active
 lvl5.ai,lvl5,winter-2017,acquired
 arthena.com,Arthena,winter-2017,acquired
-thesleepreset.com,Sleep Reset,winter-2017,active
+thesleepreset.com,Sleep Reset,winter-2017,acquired
 shipamax.com,Shipamax,winter-2017,acquired
 flyvoly.com,Volansi,winter-2017,acquired
 bloomtext.com,BloomAPI,winter-2017,active
@@ -685,7 +684,6 @@ mdalgorithms.com,MDalgorithms Inc.,winter-2017,active
 extern.com,Extern,winter-2017,active
 rentrezi.com,REZI,winter-2017,active
 ledgerinvesting.com,Ledger Investing,winter-2017,active
-scaphold.io,Scaphold.io,winter-2017,acquired
 nuvola.tech,Nuvola,winter-2017,active
 upcall.com,Upcall,winter-2017,active
 theessential.com,The Essential,winter-2017,active
@@ -704,7 +702,6 @@ veryfi.com,Veryfi  Inc.,winter-2017,active
 weflywright.com,Wright Electric,winter-2017,active
 tolemi.com,Tolemi,winter-2017,active
 aellaapp.com,Aella,winter-2017,active
-hivyapp.com,Hivy,winter-2017,acquired
 collectly.co,Collectly,winter-2017,active
 request.network,Request Network,winter-2017,active
 alemhealth.com,AlemHealth,winter-2017,active
@@ -734,7 +731,6 @@ upkeep.com,UpKeep,winter-2017,acquired
 faire.com,Faire,winter-2017,active
 ridecell.com,Ridecell,winter-2012,active
 kidpass.com,KidPass,winter-2017,acquired
-indeelabs.com,Indee Labs,winter-2017,active
 effectivealtruism.org,The Centre for Effective Altruism,winter-2017,active
 livelyme.com,Lively  Inc.,winter-2017,active
 dosteducation.com,Dost Education,winter-2017,active
@@ -801,7 +797,6 @@ newfront.com,Newfront,winter-2018,acquired
 guilded.gg,Guilded,summer-2017,acquired
 honeydue.com,Honeydue,summer-2017,acquired
 flow.space,Flowspace,summer-2017,active
-skyscrape.us,Skyscrape,summer-2017,active
 d-id.com,D-ID,summer-2017,active
 tesseract.space,Tesseract,summer-2017,active
 oncobox.com,Oncobox,summer-2017,active
@@ -840,7 +835,6 @@ preciousapp.com,Precious,winter-2018,active
 mayhem.gg,Mayhem,winter-2018,acquired
 quantstamp.com,Quantstamp,winter-2018,active
 spellbrush.com,Spellbrush,winter-2018,active
-beanstalk.farm,Beanstalk,winter-2018,active
 blueberrypediatrics.com,Blueberry Pediatrics,winter-2018,active
 getshogun.com,Shogun,winter-2018,active
 jasper.ai,Jasper.ai,winter-2018,active
@@ -1094,7 +1088,7 @@ probablygenetic.com,Probably Genetic,winter-2019,active
 supernova.io,Supernova,winter-2019,active
 doorport.com,Doorport,winter-2019,acquired
 termius.com,Termius,winter-2019,active
-superorder.com,Superorder,summer-2019,active
+superorder.com,Superorder,summer-2019,acquired
 bunkerhillhealth.com,Bunkerhill Health,winter-2019,active
 handle.com,Handle,winter-2019,active
 excepgen.com,Excepgen,winter-2019,active
@@ -1106,7 +1100,6 @@ pyxai.com,Pyxai,winter-2019,active
 deel.com,Deel,winter-2019,active
 helloaxel.com,Axel Travel,winter-2019,active
 doppler.com,Doppler,winter-2019,acquired
-ravn.com,Ravn,winter-2019,active
 usecaribou.com,Caribou,winter-2019,active
 wren.co,Wren,summer-2019,active
 instapathbio.com,Instapath Inc.,winter-2019,active
@@ -1132,7 +1125,6 @@ nowports.com,Nowports,winter-2019,active
 seawisecapital.com,Seawise Capital,winter-2019,acquired
 slapdash.com,Slapdash,winter-2019,acquired
 zippi.com.br,Zippi,summer-2019,active
-shiokmeats.com,Shiok Meats,winter-2019,acquired
 acciojob.com,AccioJob,winter-2019,active
 beacons.ai,Beacons,summer-2019,active
 kovi.com.br,Kovi,winter-2019,acquired
@@ -1173,7 +1165,7 @@ naturallclub.com,NaturAll Club,winter-2019,active
 accept.inc,Accept.inc (formerly BoardRE),winter-2019,acquired
 taalifoods.com,Taali Inc,winter-2019,active
 ychoicetx.com,YourChoice Therapeutics,winter-2019,active
-memfault.com,Memfault,winter-2019,acquired
+nordicsemi.com,Memfault,winter-2019,acquired
 eclipsefoods.com,Eclipse Foods,winter-2019,active
 catch.co,Catch,winter-2019,acquired
 buymeacoffee.com,Buy Me a Coffee,winter-2019,active
@@ -1229,7 +1221,7 @@ upequity.com,UpEquity,summer-2019,active
 localyze.com,Localyze,summer-2019,acquired
 zetasurgical.com,ZETA SURGICAL,summer-2019,active
 openreplay.com,OpenReplay,summer-2019,active
-withbanner.com,Banner,summer-2019,active
+withbanner.com,Banner,summer-2019,acquired
 greencanopynode.com,Green Canopy NODE,summer-2019,active
 canix.com,Canix,summer-2019,active
 outtalent.com,Outtalent,summer-2019,active
@@ -1239,9 +1231,9 @@ joinflo.com,Flo,summer-2019,active
 millionmarker.com,Million Marker,summer-2019,active
 getbouncer.com,Bouncer,summer-2019,acquired
 withcompound.com,Compound,summer-2019,acquired
-hatchways.io,Hatchways,summer-2019,active
+onbento.com,Bento,summer-2019,active
 rosebud.ai,Rosebud AI,summer-2019,active
-rutter.com,Rutter,summer-2019,active
+rutter.com,Rutter,summer-2019,acquired
 directshifts.com,DirectShifts,summer-2019,active
 arpeggiobio.com,Arpeggio Bio,summer-2019,active
 kernsystems.com,Kern Systems,summer-2019,active
@@ -1382,7 +1374,7 @@ buildbuddy.io,BuildBuddy,winter-2020,active
 vori.com,Vori,winter-2020,active
 quill.co,Quill,winter-2020,active
 kinter.ai,Kinter,winter-2020,active
-joincandidhealth.com,Candid Health,winter-2020,active
+candidhealth.com,Candid Health,winter-2020,active
 todesktop.com,ToDesktop,winter-2020,active
 revenir.ai,Revenir,winter-2020,active
 photoroom.com,Photoroom,summer-2020,active
@@ -1418,11 +1410,10 @@ adyn.com,adyn,summer-2020,active
 raycast.com,Raycast,winter-2020,active
 anglehealth.com,Angle Health,winter-2020,active
 openbiome.org,OpenBiome,winter-2020,active
-isabl.io,Isabl,winter-2020,active
+isabl.io,Isabl,winter-2020,acquired
 nexu.mx,Nexu,winter-2020,active
 odastudio.ai,Oda,winter-2020,active
 delt.ai,delt.ai,winter-2020,acquired
-daedalus.de,Daedalus,winter-2020,active
 avion.health,Avion,winter-2020,active
 getsomatic.com,SOMATIC,winter-2020,active
 thndr.app,Thndr,summer-2020,active
@@ -1431,7 +1422,6 @@ electroneek.com,ElectroNeek,winter-2020,active
 hent.com.br,Hent,winter-2020,acquired
 investbamboo.com,Bamboo,winter-2020,active
 futuralabs.io,FUTURA,winter-2020,active
-tajir.app,Tajir,winter-2020,active
 fondeadora.com,Fondeadora,winter-2020,active
 linkana.com,Linkana,winter-2020,active
 bego.ai,BeGo,winter-2020,active
@@ -1479,7 +1469,6 @@ ziphq.com,Zip,summer-2020,active
 increase.com,Increase,summer-2020,active
 lifesci-key.com,LSK Technologies,summer-2020,acquired
 luminai.com,Luminai,summer-2020,active
-command.ai,Command AI,summer-2020,acquired
 tryjeeves.com,Jeeves,summer-2020,active
 roboflow.com,Roboflow,summer-2020,active
 supertokens.com,SuperTokens,summer-2020,active
@@ -1519,7 +1508,7 @@ farmako.ai,Farmako Healthcare,summer-2020,active
 kernalbio.com,Kernal Biologics,summer-2020,active
 corecare.ai,CoreCare,summer-2020,active
 speedscale.com,Speedscale,summer-2020,active
-swif.ai,Swif.ai,summer-2020,active
+swif.ai,Swif.ai UEM,summer-2020,active
 humanloop.com,Humanloop,summer-2020,acquired
 arist.co,Arist,summer-2020,active
 cradlefinance.com,Cradle,summer-2020,active
@@ -1603,7 +1592,6 @@ mozartdata.com,Mozart Data,summer-2020,active
 riogrande.co,Riogrande,summer-2020,acquired
 reflect.run,Reflect,summer-2020,acquired
 inspectify.com,Inspectify,summer-2020,active
-cloverapp.co,Clover,summer-2020,acquired
 zuddl.com,Zuddl,summer-2020,active
 parrotsoftware.io,Parrot Software 🦜,summer-2020,active
 hellosaur.us,Hellosaurus,summer-2020,acquired
@@ -1611,7 +1599,6 @@ tryfinch.com,Finch,summer-2020,active
 fieldguide.com,Fieldguide,summer-2020,active
 herondata.io,Heron,summer-2020,active
 hub.la,Hubla,summer-2020,active
-clau.com,Clau,summer-2020,active
 todoscomemos.com,Todos Comemos,summer-2020,active
 futurefields.io,Future Fields,summer-2020,active
 rarebird.coffee,Rarebird,summer-2020,active
@@ -1620,7 +1607,7 @@ verifiable.com,Verifiable,summer-2020,active
 getmatter.app,Matter,summer-2020,active
 gilgameshpharmaceutical.com,Gilgamesh Pharmaceuticals,summer-2020,active
 webiny.com,Webiny,winter-2021,active
-gather.town,Gather,summer-2019,active
+gather.town,Gather,summer-2019,acquired
 abacum.ai,Abacum,winter-2021,active
 atratopago.com,Atrato,winter-2021,active
 runway.team,Runway,winter-2021,acquired
@@ -1670,6 +1657,7 @@ weekday.works,Weekday,winter-2021,active
 trysmartcuts.com,Smartcuts,winter-2021,active
 zeptonow.com,Zepto,winter-2021,active
 getpesto.com,Pesto,winter-2021,active
+pragmaticleaders.io,Pragmatic Leaders (Ankai Inc),winter-2021,active
 laudspeaker.com,Laudspeaker,winter-2021,acquired
 axiom.ai,Axiom.ai,winter-2021,active
 segments.ai,Segments.ai,winter-2021,acquired
@@ -1714,7 +1702,7 @@ dashlabs.ai,Dashlabs.ai,winter-2021,active
 orbillion.com,Orbillion Bio,winter-2021,acquired
 kodo.com,Kodo,winter-2021,active
 quadrant.health,Quadrant Health,winter-2021,active
-udhaar.pk,Udhaar App,winter-2021,active
+rupin.pk,Rupin,winter-2021,active
 topkey.io,Topkey,winter-2021,active
 mindee.com,Mindee,winter-2021,active
 weweb.io,weweb.io,winter-2021,active
@@ -1730,7 +1718,6 @@ popl.co,Popl,winter-2021,active
 fathom.ai,Fathom,winter-2021,acquired
 true3d.com,True3D,winter-2021,active
 briohr.com,BrioHR,winter-2021,active
-firstsupport.ai,FirstSupport.ai,winter-2021,active
 rinsed.com,Rinsed,winter-2021,active
 trymeasured.com,Measured,winter-2021,active
 r2.co,R2,winter-2021,acquired
@@ -1755,7 +1742,7 @@ trendpop.com,Trendpop,winter-2021,acquired
 lighttwist.com,LightTwist,winter-2021,active
 veerahealth.com,Veera Health,winter-2021,active
 logisticsos.com,LogisticsOS,winter-2021,active
-gethomebase.com,Homebase,winter-2021,active
+flowmingo.ai,Flowmingo,winter-2021,active
 partnered.com,Partnered,winter-2021,acquired
 opencode.ai,OpenCode,winter-2021,active
 darrow.ai,Darrow,winter-2021,active
@@ -1854,7 +1841,7 @@ jiga.io,Jiga,winter-2021,active
 vendease.com,Vendease,winter-2021,active
 marqvision.com,MarqVision,summer-2021,active
 wasp-lang.dev,Wasp,winter-2021,active
-hubuc.com,HUBUC,winter-2021,active
+hubuc.com,HUBUC,winter-2021,acquired
 turingcollege.com,Turing College,winter-2021,active
 djamo.com,Djamo,winter-2021,active
 hoop.dev,hoop.dev,winter-2021,active
@@ -2046,7 +2033,7 @@ niraenergy.com,Nira Energy,winter-2022,active
 intellect.co,Intellect,summer-2021,active
 cartpanda.com,Cartpanda,summer-2021,active
 lootrush.com,LootRush,summer-2021,active
-scispot.io,Scispot,summer-2021,active
+scispot.com,Scispot,summer-2021,active
 yemaachi.com,Yemaachi Biotechnology,summer-2021,active
 momomedical.com,Momo Medical,summer-2021,active
 lemfi.com,LemFi,summer-2021,active
@@ -2096,7 +2083,7 @@ sirka.io,Sirka,summer-2021,active
 akutehealth.com,Akute Health,summer-2021,active
 writesonic.com,Writesonic,summer-2021,active
 matrubials.com,Matrubials,summer-2021,active
-breakaway.app,The Breakaway,summer-2021,active
+breakaway.app,The Breakaway,summer-2021,acquired
 float.xyz,Float,summer-2021,active
 transastra.com,TransAstra Corporation,summer-2021,active
 trycoast.com,Coast,summer-2021,active
@@ -2113,7 +2100,7 @@ litnerd.com,Litnerd,summer-2021,active
 noloco.io,Noloco,summer-2021,active
 chari.com,Chari,summer-2021,active
 tenyks.ai,Tenyks,summer-2021,active
-withpillar.com,Pillar,summer-2021,active
+withpillar.com,Pillar,summer-2021,acquired
 adni.co,Adni,summer-2021,active
 infina.vn,Infina,summer-2021,active
 telm.ai,Telmai,summer-2021,active
@@ -2238,7 +2225,6 @@ capuchin.ai,Capuchin,winter-2022,active
 sievedata.com,Sieve,winter-2022,active
 selia.co,Selia,winter-2022,active
 policyfly.com,PolicyFly,winter-2022,active
-lumibot.com,Lumina,winter-2022,active
 ravion.com,Ravion,winter-2022,active
 hubble.com,Hubble Network,winter-2022,active
 trellus.ai,Trellus,winter-2022,active
@@ -2260,7 +2246,7 @@ hellocozmo.ai,Cozmo AI,winter-2022,active
 sota2.com,Sota2,winter-2022,active
 loops.so,Loops,winter-2022,active
 wagetap.com,Wagetap,winter-2022,active
-onorca.dev,Stably AI (Orca),winter-2022,active
+orca.dev,Stably AI (Orca),winter-2022,active
 properfinance.io,Proper,winter-2022,acquired
 itsjack.com,Transfez,winter-2022,active
 perlstreet.com,Perl Street,winter-2022,active
@@ -2303,7 +2289,7 @@ shuttlecentral.com,Shuttle Central,winter-2022,active
 dioptra.ai,Dioptra,winter-2022,acquired
 upswell.ai,Bobidi,winter-2022,active
 hyperbeam.com,Hyperbeam,winter-2022,active
-getironleap.io,Embedded Labs,winter-2022,active
+embeddedlabs.ai,Embedded Labs,winter-2022,active
 ankr.us,Ankr Health,winter-2022,active
 upbanx.com,UpBanx,winter-2022,active
 mysivi.ai,MySivi,winter-2022,active
@@ -2316,17 +2302,16 @@ munily.com,Munily,winter-2022,active
 getlenk.com,Lenk,winter-2022,active
 haddock.app,haddock,winter-2022,active
 fintelite.ai,Fintelite,winter-2022,active
-cerebrium.ai,Cerebrium,winter-2022,active
+cerebrium.ai,Cerebrium,winter-2022,acquired
 lexter.ai,Lexter.ai,winter-2022,active
 joinoto.com,Oto,winter-2022,active
 versableai.com,Versable,winter-2022,active
-elementary-data.com,Elementary,winter-2022,active
+elementary-data.com,Elementary,winter-2022,acquired
 agentnoon.com,Agentnoon,winter-2022,active
 firezone.dev,Firezone,winter-2022,active
 phasebiolabs.com,Phase Biolabs,winter-2022,active
 lightmeter.io,Lightmeter,winter-2022,active
 mosaicvoice.ai,MosaicVoice,winter-2022,active
-creizer.com,Creizer,winter-2022,active
 stockunlock.com,Stock Unlock,winter-2022,active
 lancedb.com,LanceDB,winter-2022,active
 omoi.com,Omoi (formerly Azuki),winter-2022,active
@@ -2344,7 +2329,7 @@ cardda.com,Cardda,winter-2022,active
 nationalfinanceolympiad.com,National Finance Olympiad,winter-2022,active
 bakool.id,Bakool,winter-2022,active
 reforgedlabs.com,Reforged Labs,winter-2022,active
-groundmail.dev,Groundmail,winter-2022,active
+groundbox.dev,Groundbox,winter-2022,active
 hokali.com,HOKALI,winter-2022,active
 axis.xyz,Axis,winter-2022,active
 flagright.com,Flagright,winter-2022,active
@@ -2447,7 +2432,7 @@ numida.com,Numida,winter-2022,active
 pina.id,PINA,winter-2022,active
 joonhealth.co,Joon Health,winter-2022,active
 cypherhq.io,Cypher,winter-2022,acquired
-trueplace.ca,Trueplace,winter-2022,active
+aldro.com,Aldro,winter-2022,active
 iotflows.com,IoTFlows Inc,winter-2022,active
 in-unison.com,UNISON,winter-2022,active
 venue.ink,Venue.ink,winter-2022,active
@@ -2471,7 +2456,7 @@ quikpago.com,QUIK,winter-2022,active
 clupp.com.mx,Clupp,winter-2022,active
 vobi.com.br,Vobi,winter-2022,active
 withrider.com,Rider,winter-2022,acquired
-shaped.ai,Shaped,winter-2022,active
+shaped.ai,Shaped,winter-2022,acquired
 belozfi.com.mx,BelozFi,winter-2022,active
 floathealth.com,Float Health,winter-2022,active
 gojom.com,GoJom,winter-2022,active
@@ -2491,7 +2476,6 @@ mahaana.com,Mahaana Wealth,winter-2022,active
 avocademy.com,Avocademy,winter-2022,active
 usepostal.com,Postal,winter-2022,active
 finku.id,Finku,winter-2022,active
-aycfund.com,AYC Fund,winter-2022,active
 kokocares.org,Koko,winter-2022,active
 anjahealth.com,Anja Health,winter-2022,acquired
 revivingmind.com,Reviving Mind,winter-2022,active
@@ -2500,7 +2484,7 @@ kenobi.ai,Kenobi,winter-2022,active
 darsel.tech,Darsel,winter-2022,active
 theankler.com,The Ankler,winter-2022,active
 netmaker.io,Netmaker,winter-2022,active
-olympianmotors.com,Olympian Motors,winter-2022,active
+olympus.auto,Olympus Auto,winter-2022,active
 gimo.vn,GIMO,winter-2022,active
 trynara.com,Nara,winter-2022,acquired
 powerhouseai.com,Powerhouse AI,winter-2022,active
@@ -2533,7 +2517,7 @@ jutsoo.com,Jutsoo,winter-2022,active
 onboard.io,Onboard.io,winter-2022,active
 freshfactory.id,Fresh Factory,winter-2022,active
 remihq.com,Remi,winter-2022,active
-credibook.com,CrediBook,winter-2022,active
+forevrtime.com,Forevr,winter-2022,active
 mono.la,Mono,winter-2022,active
 lizza.link,Lizza,winter-2022,active
 realitydefender.com,Reality Defender,winter-2022,active
@@ -2544,7 +2528,7 @@ bbymilk.com,BBy,winter-2022,active
 medplum.com,Medplum,summer-2022,active
 simplehash.com,SimpleHash,winter-2022,acquired
 eugittx.com,Eugit Therapeutics,summer-2022,active
-holapana.com,Pana,summer-2022,active
+joinpana.com,Pana,summer-2022,active
 poly.app,Poly,summer-2022,active
 albiware.com,Albiware Inc.,summer-2022,active
 uselayerup.com,Layerup,summer-2022,active
@@ -2573,7 +2557,7 @@ devyce.com,Devyce,summer-2022,active
 buntinglabs.com,Bunting Labs,summer-2022,active
 pasito.ai,Pasito,summer-2022,active
 erad.co,erad,summer-2022,active
-blitznocode.com,Blitz,summer-2022,active
+blitzgraph.com,Blitz,summer-2022,active
 cerrion.com,Cerrion,summer-2022,active
 alterya.dev,Alterya,summer-2022,acquired
 truebiz.io,TrueBiz,summer-2022,active
@@ -2581,10 +2565,8 @@ impractical.ai,Impractical,summer-2022,active
 coupl.money,Coupl,summer-2022,active
 codexa.com.br,CODEXA,summer-2022,active
 moneco.app,Moneco,summer-2022,active
-trychamp.co,Champ,summer-2022,active
 trebu.ai,Trebu,summer-2022,active
 serinus.bio,Serinus Biosciences,summer-2022,active
-drtreat.com,Dr. Treat,summer-2022,active
 arraylabs.io,Array Labs,summer-2022,active
 fetii.com,Fetii,summer-2022,active
 craze.ai,Craze,summer-2022,active
@@ -2662,7 +2644,7 @@ usefini.com,Fini,summer-2022,active
 cobbery.com,Cobbery,summer-2022,active
 featherhq.com,Feather,summer-2022,active
 search-artemis.com,Artemis Search,summer-2022,active
-accountablevr.com,Accountable,summer-2022,active
+accountablevr.com,Accountable,summer-2022,acquired
 getplutto.com,Plutto,summer-2022,active
 getanchor.co,Anchor,summer-2022,active
 kombo.dev,Kombo,summer-2022,active
@@ -2670,13 +2652,11 @@ unthread.io,Unthread,summer-2022,acquired
 quindar.space,Quindar,summer-2022,active
 ekho.com,Ekho,summer-2022,active
 ruffnauts.com,Vinci Games,summer-2022,active
-wandsolar.com,Wand Solar,summer-2022,active
 aiprise.com,AiPrise,summer-2022,active
 compup.io,CompUp,summer-2022,active
 lamin.ai,Lamin,summer-2022,active
 nsave.com,nsave,summer-2022,active
 joinrelay.app,Relay Health,summer-2022,active
-relate.so,Relate,summer-2022,active
 ad.army,Ad Army,summer-2022,active
 sanifu.ai,Sanifu,summer-2022,active
 thehomli.com,HOMLI,summer-2022,active
@@ -2690,15 +2670,15 @@ getfoodcourt.com,FoodCourt,summer-2022,active
 getsolum.com,Solum Health,summer-2022,active
 firecrawl.dev,Firecrawl,summer-2022,active
 uplinkapp.io,UpLink,summer-2022,acquired
-superbar.ai,Superbar,summer-2022,active
+lumier.ai,Lumier,summer-2022,active
 uselevers.com,Levers,summer-2022,active
 drahim.sa,Drahim 💰,summer-2022,active
 kravemart.com,Krave Mart,summer-2022,active
 oneleet.com,Oneleet,summer-2022,active
-autone.io,autone,summer-2022,active
+autone.io,autone,summer-2022,acquired
 entvin.com,Entvin,summer-2022,active
 wondercraft.ai,Wondercraft,summer-2022,active
-blockscope.co,Blockscope,summer-2022,active
+substrateco.xyz,Substrate,summer-2022,active
 relevium-medical.com,Relevium Medical,summer-2022,active
 useclearline.com,Clearline,summer-2022,active
 jamble.com,Jamble,summer-2022,active
@@ -2837,16 +2817,16 @@ wildmoose.ai,Wild Moose,winter-2023,active
 shortloop.dev,ShortLoop,winter-2023,active
 buildjet.com,BuildJet,winter-2023,active
 booth.ai,Booth AI,winter-2023,acquired
-trytruewind.com,Truewind,winter-2023,active
+truewind.ai,Truewind,winter-2023,active
 tableflow.com,TableFlow,winter-2023,active
-overlord.app,Overlord,winter-2023,active
+forfeit.app,Forfeit,winter-2023,active
 orchid.health,Orchid,winter-2023,active
 teclada.com,Teclada,winter-2023,active
 1stcollab.com,1stCollab,winter-2023,active
 storyboarder.com,Storyboarder,winter-2023,active
 icepanel.io,IcePanel,winter-2023,active
 helicone.ai,Helicone,winter-2023,acquired
-ariglad.com,Ariglad,winter-2023,active
+ariglad.com,Ariglad,winter-2023,acquired
 222.place,222,winter-2023,active
 variance.com,Variance,winter-2023,active
 fintool.com,Fintool,winter-2023,acquired
@@ -2862,11 +2842,11 @@ fluidinvesting.com,Fluid Markets,winter-2023,active
 shortbread.ai,Shortbread,winter-2023,active
 onshore.com,Onshore,winter-2023,active
 sherloqdata.io,Sherloq,winter-2023,active
-honeydew.ai,Honeydew,winter-2023,active
+honeydew.ai,Honeydew,winter-2023,acquired
 finic.ai,Finic,winter-2023,active
 koywe.com,Koywe,winter-2023,active
 gethipposcribe.com,Hippo Scribe,winter-2023,active
-infiniaweb.com,Infinia,winter-2023,active
+infinia.xyz,Infinia,winter-2023,active
 noya.io,Noya Software,winter-2023,active
 vitalize.care,Vitalize,winter-2023,active
 radicalaero.com,Radical,winter-2023,active
@@ -2921,7 +2901,7 @@ resend.com,Resend,winter-2023,active
 unstatiq.com,Unstatiq,winter-2023,active
 buildwithfern.com,Fern,winter-2023,acquired
 trysuperapi.com,SuperAPI,winter-2023,active
-helloconduit.com,Conduit,winter-2023,active
+getconduit.ai,Conduit,winter-2023,active
 berryai.com,Berry,winter-2023,active
 persist-ai.com,Persist AI,winter-2023,active
 rex.fit,rex.fit,winter-2023,active
@@ -2959,7 +2939,7 @@ finta.com,Finta,winter-2023,active
 speedylabs.ai,Speedy Labs,winter-2023,active
 speccheckrx.com,SpecCheck,winter-2023,active
 runautomat.com,Automat,winter-2023,active
-pierre.co,Pierre,winter-2023,active
+pierre.co,Pierre,winter-2023,acquired
 yuma.ai,Yuma AI,winter-2023,active
 vaero.ai,Vaero,winter-2023,active
 metal.so,Metal,winter-2023,active
@@ -2990,7 +2970,7 @@ aivideo.com,AIVideo.com,summer-2023,active
 stellarsleep.com,Stellar Sleep,summer-2023,active
 ohmicbiosciences.com,Ohmic Biosciences,summer-2023,active
 magicloops.dev,Magic Loops,summer-2023,active
-sweetspot.so,Sweetspot,summer-2023,active
+sweetspot.so,Sweetspot,summer-2023,acquired
 soharhealth.com,Sohar Health,summer-2023,acquired
 bland.com,Bland AI,summer-2023,active
 godiligent.ai,Diligent,summer-2023,active
@@ -3009,7 +2989,6 @@ electricair.io,Electric Air,summer-2023,active
 craftwork.com,Craftwork,summer-2023,active
 lio.ai,Lio (formerly askLio),summer-2023,active
 solveintelligence.com,Solve Intelligence,summer-2023,active
-talc.ai,Talc,summer-2023,active
 airgoods.com,Airgoods,summer-2023,active
 datashare.co,DataShare,summer-2023,active
 getrevamp.ai,Revamp,summer-2023,active
@@ -3032,9 +3011,7 @@ arcimus.com,Arcimus,summer-2023,active
 micsi.co,MICSI,summer-2023,active
 withterminal.com,Terminal,summer-2023,active
 corgea.com,Corgea,summer-2023,active
-serra.io,Serra,summer-2023,active
 outset.ai,Outset,summer-2023,active
-hegel-ai.com,Hegel AI,summer-2023,active
 shasta.health,Shasta Health,summer-2023,active
 healthharbor.co,Health Harbor,summer-2023,active
 menza.ai,Menza,winter-2026,active
@@ -3069,7 +3046,7 @@ empirical.health,Empirical Health,summer-2023,active
 lifestylerx.io,LifestyleRx,summer-2023,active
 gladestudio.ai,Glade,summer-2023,active
 thecareoasis.com,CareOasis,summer-2023,active
-guac.com,Guac,summer-2023,active
+guac.com,Guac,summer-2023,acquired
 letter.ai,Letter AI,summer-2023,active
 continue.dev,Continue,summer-2023,acquired
 rimward.ai,Rimward,summer-2023,active
@@ -3094,7 +3071,6 @@ rankai.ai,Rankai,summer-2023,active
 sola-solutions.com,Sola,summer-2023,active
 readbean.app,Read Bean,summer-2023,active
 automorphic.ai,Automorphic,summer-2023,active
-baserun.ai,Baserun,summer-2023,active
 safetykit.com,SafetyKit,summer-2023,active
 vectorshift.ai,VectorShift,summer-2023,active
 envelopebudgeting.com,Envelope,summer-2023,active
@@ -3117,7 +3093,7 @@ nanograb.com,Nanograb,summer-2023,active
 collectpure.com,Pure,summer-2023,active
 happyrobot.ai,HappyRobot,summer-2023,active
 cedalio.com,Cedalio,summer-2023,active
-certainlyhealth.com,Certainly Health,summer-2023,active
+shoparoo.ai,Shoparoo AI,summer-2023,active
 tryterracotta.com,Terracotta AI,summer-2023,active
 fiber.ai,Fiber AI,summer-2023,active
 recipeui.com,RecipeUI,summer-2023,active
@@ -3129,12 +3105,10 @@ edencaremedical.com,Eden Care,summer-2023,active
 paradedb.com,ParadeDB,summer-2023,active
 cairhealth.com,Cair Health,summer-2023,active
 buildtrayd.com,Trayd,summer-2023,active
-webhound.ai,Webhound,summer-2023,active
 dili.com,dili,summer-2023,active
 roame.travel,Roame,summer-2023,active
 cheq.money,CheqUPI,summer-2023,acquired
 getcargo.io,Cargo,summer-2023,active
-inconvo.com,Inconvo,summer-2023,active
 shadeform.ai,Shadeform,summer-2023,active
 flowiseai.com,FlowiseAI,summer-2023,acquired
 itsaffinity.com,Affinity,summer-2023,active
@@ -3156,7 +3130,7 @@ autotab.com,Autotab,summer-2023,acquired
 opensteer.com,Opensteer,summer-2023,active
 singularityus.com,Singularity,summer-2023,active
 tempo.new,Tempo,summer-2023,active
-cembla.com,Cembla,summer-2023,active
+statular.com,Statular,summer-2023,active
 coba.ai,Coba,summer-2023,active
 catxre.com,Catamaran,summer-2023,acquired
 askjo.ai,jo,spring-2026,active
@@ -3207,7 +3181,6 @@ shopgarage.com,Garage,winter-2024,active
 keystroke.ai,Keystroke,winter-2024,active
 aidyhq.com,Aidy,winter-2024,active
 pivotrobotics.com,Pivot Robotics,winter-2024,active
-fractal-labs.gg,Fractal Labs,winter-2024,active
 agenticlabs.com,Agentic Labs,winter-2024,active
 usecarousel.com,Carousel Technologies,winter-2024,active
 basalt.space,Basalt,winter-2024,active
@@ -3254,7 +3227,7 @@ cpgscout.ai,Scout,winter-2024,active
 onconsul.com,Consul,winter-2024,acquired
 clarionhealth.com,Clarion,winter-2024,active
 tamarind.bio,Tamarind Bio,winter-2024,active
-gloglo.com,GloGlo,winter-2024,active
+parabolic.bio,Parabolic Bio,winter-2024,active
 inquery.ai,InQuery,winter-2024,active
 infinityapp.in,Infinity,winter-2024,active
 pandas-ai.com,PandasAI,winter-2024,active
@@ -3263,7 +3236,6 @@ vibrantlabs.com,Vibrant Labs,winter-2024,active
 beparallel.com,Parallel,winter-2024,active
 fuseinsight.com,Fuse,summer-2024,active
 feldy.ai,Feldy,winter-2024,active
-firebender.com,Firebender,winter-2024,active
 useresonance.com,Resonance,winter-2024,acquired
 nanocorp.so,NanoCorp,winter-2024,active
 usecentralize.com,Centralize,winter-2024,active
@@ -3283,7 +3255,7 @@ bilanc.co,Bilanc,winter-2024,active
 superagent.sh,Superagent,winter-2024,active
 joincarma.com,Carma,winter-2024,active
 toma.so,Toma,winter-2024,active
-whip.run,Whip,winter-2024,active
+tensorfuse.io,Tensorfuse,winter-2024,active
 trieve.ai,Trieve,winter-2024,acquired
 conduit.ai,Conduit,winter-2024,active
 elodin.systems,Elodin,winter-2024,active
@@ -3296,7 +3268,6 @@ offdeal.io,OffDeal,winter-2024,active
 voicepanel.com,Voicepanel,winter-2024,active
 opencall.ai,Opencall,winter-2024,active
 clarum.ai,Clarum,winter-2024,active
-edgetrace.ai,EdgeTrace,winter-2024,active
 manifoldfreight.com,Manifold Freight,winter-2024,active
 prosights.co,ProSights,winter-2024,active
 centauri-ai.tech,Centauri AI,winter-2024,active
@@ -3338,7 +3309,6 @@ rove.com,Rove,winter-2024,active
 retellai.com,Retell AI,winter-2024,active
 useocular.com,Ocular AI,winter-2024,active
 adapted.app,Adapted,winter-2024,active
-vistapower.com,Vista Power,winter-2024,active
 deepnight.com,Deepnight,winter-2024,active
 xpaycheckout.com,xPay,winter-2024,active
 aquavoice.com,Aqua Voice,winter-2024,active
@@ -3389,7 +3359,7 @@ million.dev,Million,winter-2024,active
 retailreadyai.com,RetailReady,winter-2024,active
 dropback.com,Dropback,winter-2024,active
 joinforge.app,Forge Rewards,winter-2024,active
-marrlabs.com,Marr Labs,winter-2024,active
+marrlabs.com,Marr Labs,winter-2024,acquired
 coval.dev,Coval,summer-2024,active
 parcelbio.com,ParcelBio,winter-2024,active
 angstrom-ai.com,Ångström AI,summer-2024,active
@@ -3433,11 +3403,11 @@ videogen.io,VideoGen,summer-2024,active
 phonely.ai,Phonely,summer-2024,active
 corgi.com,Corgi,summer-2024,active
 party.build,Party,summer-2024,active
-wordware.ai,Wordware,summer-2024,active
+sauna.ai,Sauna,summer-2024,active
 sorcerer.earth,Sorcerer,summer-2024,active
 firstwork.com,FirstWork,summer-2024,active
 ideate.xyz,ideate.xyz,summer-2024,active
-stardrift.ai,Stardrift,summer-2024,active
+saffron.sh,Saffron,summer-2024,active
 decisional.com,Decisional AI,summer-2024,active
 leeroo.com,Leeroo,spring-2025,active
 azalearobotics.com,Azalea Robotics Corporation,summer-2024,active
@@ -3451,7 +3421,6 @@ cloudglue.dev,Cloudglue,summer-2024,active
 willowvoice.com,Willow,spring-2025,active
 rewbi.com,Rewbi,summer-2024,active
 proxis.ai,Proxis,summer-2024,active
-zuni.app,Zuni,summer-2024,active
 scape.app,Scape,summer-2024,active
 deepsim.io,DeepSim  Inc.,summer-2024,active
 useoffstream.com,Offstream,summer-2024,active
@@ -3476,7 +3445,6 @@ runpulse.com,Pulse,summer-2024,active
 plumefinder.com,Plume,summer-2024,active
 ledgerup.ai,LedgerUp,summer-2024,active
 dmodel.ai,d_model,summer-2024,active
-himodus.com,Modus,summer-2024,active
 lighthouz.ai,Lighthouz AI,summer-2024,active
 mitohealth.com,Mito Health,summer-2024,active
 thesynthesis.company,The Synthesis Company,summer-2024,active
@@ -3493,7 +3461,6 @@ cmux.com,cmux,summer-2024,active
 getpanora.com,Panora,summer-2024,active
 alunadata.com,Aluna,summer-2024,active
 ontramobility.com,Ontra Mobility,summer-2024,active
-trypromi.com,Promi,summer-2024,active
 overstandlabs.com,Overstand Labs,winter-2025,active
 expand.ai,expand.ai,summer-2024,active
 clearly-ai.com,Clearly AI,summer-2024,active
@@ -3509,19 +3476,17 @@ anara.com,Anara,summer-2024,active
 joinplanbase.com,Planbase,summer-2024,active
 redouble.ai,Redouble AI,summer-2024,active
 dimely.com,Dimely,summer-2024,active
-sharpe.sh,Sharpe,summer-2024,active
 drillbit.com,Drillbit,summer-2024,active
 titanio.ai,Titanio,summer-2024,active
 biocartesian.com,Biocartesian,summer-2024,active
 winfunc.com,winfunc,summer-2024,active
-opslane.com,Opslane,summer-2024,active
+macbox.ai,Macbox,summer-2024,active
 autumnlabs.io,Autumn Labs,summer-2024,active
 conductorquantum.com,Conductor Quantum,summer-2024,active
 paxai.com,Pax,summer-2024,active
 stempad.com,Stempad,summer-2024,active
 beebettor.com,BeeBettor,summer-2024,active
 withdavid.ai,David AI,summer-2024,active
-magelegal.com,Mage Legal,summer-2024,active
 distro.app,Distro,summer-2024,active
 remade.ai,Remade,summer-2024,acquired
 piggyrobotics.com,Piggy Robotics,fall-2025,active
@@ -3549,9 +3514,8 @@ usesimple.ai,Simple AI,summer-2024,active
 palmier.io,Palmier,summer-2024,active
 refactor.co,Refactor,summer-2024,active
 paasa.com,Paasa,summer-2024,active
-you-shift.com,YouShift,winter-2025,active
+youshift.com,YouShift,winter-2025,active
 cartage.ai,Cartage,summer-2024,active
-sonatoria.com,Sonatoria,summer-2024,active
 useodo.com,Odo,summer-2024,active
 finosu.com,Finosu,summer-2024,active
 haystack.sh,Haystack,summer-2024,active
@@ -3696,7 +3660,6 @@ consus.io,Consus,fall-2024,active
 capy.ai,Capy,fall-2024,active
 innate.bot,Innate,fall-2024,active
 usegander.com,Gander,fall-2024,acquired
-alexcodes.app,Alex,fall-2024,active
 kilvin.ai,Kilvin,fall-2024,active
 diffusion.studio,Diffusion Studio,fall-2024,active
 metreecs.com,Metreecs,fall-2024,active
@@ -3715,7 +3678,6 @@ laminar.com,Laminar,fall-2024,active
 freestyle.ai,Freestyle,fall-2024,active
 relvy.ai,Relvy AI,fall-2024,active
 embercopilot.ai,Ember,fall-2024,active
-canvas.inc,Canvas,fall-2024,active
 careforce.ai,Careforce,fall-2024,active
 usesynth.ai,Synth,fall-2024,active
 roundabout.tech,Roundabout Technologies,fall-2024,active
@@ -3730,7 +3692,6 @@ aviro.ai,Aviro,spring-2025,active
 reviserobotics.com,Revise Robotics,winter-2025,active
 outship.ai,Outship,winter-2025,active
 bild.ai,Bild AI,winter-2025,active
-usecandor.ai,Candor,winter-2025,active
 vetnio.com,Vetnio,winter-2025,active
 leapingai.com,Leaping AI,winter-2025,active
 flowtel.ai,Flowtel,winter-2025,active
@@ -3785,7 +3746,7 @@ cardamon.ai,Cardamon,winter-2025,active
 trybezel.com,Bezel,winter-2025,active
 zeroentropy.dev,ZeroEntropy,winter-2025,acquired
 okihome.ai,Oki,winter-2025,active
-cifrato.ai,Cifrato,winter-2025,active
+cifrato.co,Cifrato,winter-2025,active
 mosaic.so,Mosaic,winter-2025,active
 getswerve.com,Swerve,winter-2025,active
 osmosis.ai,Osmosis,winter-2025,active
@@ -3803,6 +3764,7 @@ asteroid.ai,Asteroid,winter-2025,active
 macadamialabs.com,Macadamia,winter-2025,active
 lucid.ai,Lucid,winter-2025,active
 pickle.com,Pickle,winter-2025,active
+bindwell.com,Bindwell,winter-2025,active
 stillwind.ai,Stillwind,winter-2025,active
 harbera.com,Harbera,winter-2025,active
 joincenote.com,Cenote,winter-2025,active
@@ -3819,6 +3781,7 @@ generaltrajectory.com,General Trajectory,winter-2025,active
 rejot.dev,ReJot,winter-2025,active
 agentin.ai,Agentin AI,winter-2025,active
 bystreet.com,Bystreet,winter-2025,active
+valkai.com,Valkai,winter-2025,active
 waypointtransit.com,Waypoint Transit,winter-2025,active
 withriviera.com,Riviera,winter-2025,active
 confident-ai.com,Confident AI,winter-2025,active
@@ -3843,7 +3806,6 @@ misprint.com,Misprint,winter-2025,active
 afterquery.com,AfterQuery,winter-2025,active
 mastra.ai,Mastra,winter-2025,active
 forgeautomation.ca,Forge Automation,winter-2025,active
-archon.inc,Archon,winter-2025,active
 retrofit.shop,Retrofit,winter-2025,active
 startpinch.com,Pinch,winter-2025,active
 optifye.ai,Optifye.ai,winter-2025,active
@@ -3852,7 +3814,7 @@ permitify.com,Permitify,winter-2025,active
 goodshelf.com,Goodshelf,winter-2025,active
 corsair.dev,Corsair,winter-2025,active
 proception.ai,Proception Inc,winter-2025,active
-wozcode.com,Woz,winter-2025,active
+wozcode.com,Woz,winter-2025,acquired
 spott.io,Spott,winter-2025,active
 rebolt.ai,Rebolt,winter-2025,active
 roark.ai,Roark,winter-2025,active
@@ -3880,7 +3842,7 @@ artifact.engineer,Artifact,winter-2025,active
 assistant-ui.com,assistant-ui,winter-2025,active
 artil.ai,Artil,winter-2025,active
 vantel.com,Vantel,winter-2025,active
-ambral.com,Ambral,summer-2025,active
+measuredintelligence.ai,Ambral,summer-2025,active
 blindpay.com,BlindPay,winter-2025,active
 wayline.com,Wayline,summer-2025,active
 mentra.glass,Mentra,winter-2025,active
@@ -3897,7 +3859,7 @@ getnao.io,nao Labs,spring-2025,active
 bitboard.work,BitBoard,spring-2025,active
 golf.dev,Golf,spring-2025,active
 autostep.ai,Autostep,spring-2026,active
-cubic.dev,cubic,spring-2025,active
+cubic.dev,cubic,spring-2025,acquired
 bloom.diy,Bloom,spring-2025,active
 serafis.ai,Serafis,summer-2025,active
 avallon.ai,Avallon AI,spring-2025,active
@@ -3947,7 +3909,7 @@ photoniumoptics.com,Photonium,spring-2025,active
 labric.co,Labric,spring-2025,active
 opusense.com,Opusense AI,spring-2025,active
 clidey.com,Clidey,spring-2025,active
-habit.inc,HABIT,spring-2025,active
+habit.inc,HABIT Labs,spring-2025,active
 kaizenautomation.com,Kaizen,spring-2025,active
 ticketwallet.com,Ticket Wallet,spring-2025,active
 runrl.com,RunRL,spring-2025,active
@@ -3962,7 +3924,6 @@ getanana.com,Anana,spring-2025,active
 irbc.com,IRBC,spring-2025,active
 thetasoftware.com,Theta,spring-2025,active
 novoflow.io,Novoflow,spring-2025,active
-prisminference.com,Prism,spring-2025,active
 withnixo.com,Nixo,summer-2025,active
 qualgent.ai,QualGent,spring-2025,active
 humanbehavior.co,Human Behavior,spring-2025,active
@@ -4045,7 +4006,7 @@ lanesurf.com,Lanesurf,summer-2025,active
 args.io,args,summer-2025,active
 golpoai.com,Golpo,summer-2025,active
 shorpay.com,Shor,summer-2025,active
-usebidflow.com,Bidflow,winter-2026,active
+wyepower.co,Wye Power,summer-2025,active
 theliva.ai,Liva AI,summer-2025,active
 useplaygent.com,Playgent,summer-2025,active
 vernerobotics.com,Verne Robotics,summer-2025,active
@@ -4058,7 +4019,7 @@ n0labs.com,Null Labs,fall-2025,active
 bitrig.com,Bitrig,summer-2025,active
 gru.space,GRU Space,winter-2026,active
 effigov.com,EffiGov,summer-2025,active
-designarena.ai,Design Arena,summer-2025,active
+intelligence.ai,Intelligence,summer-2025,active
 lotas.ai,Lotas,summer-2025,active
 returnsignals.com,Signals,winter-2026,active
 monarcha.ai,Monarcha,summer-2025,active
@@ -4108,7 +4069,7 @@ embedder.com,Embedder,summer-2025,active
 costream.ai,Costream,summer-2025,active
 epicenter.so,Epicenter,summer-2025,active
 trychannel3.com,Channel3,summer-2025,active
-ghosteye.ai,GhostEye,summer-2025,active
+ghosteye.com,GhostEye,summer-2025,active
 normal.ai,Normal,summer-2025,active
 comena.ai,Comena,summer-2025,active
 vibeflow.ai,VibeFlow,summer-2025,active
@@ -4143,12 +4104,12 @@ idler.ai,idler,summer-2025,active
 trymaximal.com,Maximal,summer-2025,active
 humoniq.ai,Humoniq,summer-2025,active
 nautilus.co,Nautilus,summer-2025,active
-avelishealth.com,Avelis Health,summer-2025,active
+avelianhealth.com,Avelian Health,summer-2025,active
 evergrovelabs.com,Evergrove,summer-2026,active
 pares.ai,PARES AI,summer-2025,active
 foresight.tt,Foresight,spring-2026,active
 altur.io,Altur,summer-2025,active
-quotain.com,Quotain,summer-2025,active
+jevonian.com,Jevonian,summer-2025,active
 withmetis.ai,Metis,summer-2025,acquired
 f4.dev,F4 Industries,summer-2025,active
 sira.team,Sira,summer-2025,active
@@ -4171,7 +4132,7 @@ juxta.com,Juxta,summer-2025,active
 buttoncomputer.com,Button Computer,winter-2026,active
 useflywheel.ai,Flywheel AI,summer-2025,active
 stagewise.io,stagewise,summer-2025,active
-clodo.ai,CLODO,summer-2025,active
+primarymade.com,Primary,summer-2025,active
 fleetline.ai,Fleetline,summer-2025,active
 magnetictax.com,Magnetic,summer-2025,active
 modelence.com,Modelence,summer-2025,active
@@ -4190,10 +4151,11 @@ ruvo.com,Ruvo,summer-2025,active
 aventindustrial.com,Avent,summer-2025,active
 getburnt.ai,burnt,summer-2025,active
 freyavoice.ai,Freya,summer-2025,active
+sottoring.com,sotto,summer-2025,active
 luminal.com,Luminal,summer-2025,active
 realroots.com,RealRoots,summer-2025,active
 upliftai.org,Uplift AI,summer-2025,active
-getpaloma.ai,Paloma,summer-2025,active
+paloma.here,Paloma,summer-2025,active
 usemixy.com,Mixy,fall-2025,active
 heyblue.com,Blue,summer-2025,active
 digipals.app,Digipals,fall-2025,active
@@ -4244,7 +4206,6 @@ flick.art,Flick,fall-2025,active
 sembleai.com,Semble,fall-2025,active
 clerked.ai,Clerked,fall-2025,active
 sellraze.com,SellRaze,fall-2025,active
-lakonia.us.com,Lakonia,fall-2025,active
 meetalder.com,Alder,fall-2025,active
 answerthis.io,AnswerThis,fall-2025,active
 sf-tensor.com,SF Tensor,fall-2025,active
@@ -4275,7 +4236,7 @@ caseyinsure.com,Casey,fall-2025,active
 paceline.bio,Paceline Bio,fall-2025,active
 oxus-ai.com,Oxus,winter-2026,active
 darwinrobotics.ai,Darwin Robotics,fall-2025,active
-radiusbrowser.com,Radius,fall-2025,active
+radius.computer,Radius,fall-2025,active
 cortexrobot.ai,Cortex AI,fall-2025,active
 pixleyai.com,Pixley AI,fall-2025,active
 leadbay.ai,Leadbay,fall-2025,active
@@ -4376,7 +4337,7 @@ lucenthq.com,Lucent,winter-2026,active
 runanywhere.ai,RunAnywhere,winter-2026,active
 lance.live,Lance,winter-2026,active
 docurahealth.com,Docura Health,winter-2026,active
-meetmirabelle.com,Mirabelle,winter-2026,active
+mirabelle.com,Mirabelle,winter-2026,active
 axisanalysis.com,Axis,winter-2026,active
 lexius.ai,Lexius,winter-2026,active
 tryasimov.ai,Asimov,winter-2026,active
@@ -4387,6 +4348,7 @@ sentrial.com,Sentrial,winter-2026,active
 legalos.ai,LegalOS,winter-2026,active
 getfuchsia.ai,Fuchsia,spring-2026,active
 cofia.ai,Cofia,winter-2026,active
+protent.ai,Protent,winter-2026,active
 baseframe.co,BaseFrame,winter-2026,active
 strandai.com,Strand AI,winter-2026,active
 beaconhealth.ai,Beacon Health,winter-2026,active
@@ -4414,7 +4376,7 @@ schedulingwiz.com,Scheduling Wizard,winter-2026,active
 luel.ai,Luel,winter-2026,active
 aemon.ai,Aemon,winter-2026,active
 ashr.io,Ashr,winter-2026,active
-codewisp.ai,CodeWisp,winter-2026,active
+playpetlings.com,CodeWisp,winter-2026,active
 tryoctapulse.com,OctaPulse,winter-2026,active
 beyondreachlabs.com,Beyond Reach Labs,winter-2026,active
 milliray.com,Milliray,winter-2026,active
@@ -4422,14 +4384,14 @@ ramain.ai,RamAIn,winter-2026,active
 moritzlegal.com,Moritz,winter-2026,active
 usesalus.ai,Salus,winter-2026,active
 eigenpal.com,EigenPal,winter-2026,active
-sparkles.dev,Sparkles,winter-2026,active
+taskhorse.ai,Taskhorse,winter-2026,active
 fern.bot,Fern,winter-2026,active
 perfectly.so,Perfectly,winter-2026,active
 orthogonal.com,Orthogonal,winter-2026,active
 ventura.ai,Ventura,winter-2026,active
 drafted.ai,Drafted,spring-2026,active
 terranox.ai,Terranox AI,winter-2026,active
-paysponge.com,Sponge,winter-2026,active
+sandboost.com,Sponge,winter-2026,active
 mangomedical.io,Mango Medical,winter-2026,active
 rapidfolio.com,Rapidfolio,summer-2026,active
 confluence.sh,Confluence Labs,winter-2026,active
@@ -4482,7 +4444,7 @@ constellation.space,Constellation Space,winter-2026,active
 byteport.com,Byteport,winter-2026,active
 heypocket.com,Pocket,winter-2026,active
 bubblelab.ai,Bubble Lab,winter-2026,active
-archal.ai,Archal,summer-2026,active
+sensor.dev,Sensor.dev,summer-2026,active
 polymathlabs.ai,Polymath,winter-2026,active
 voxelenergy.com,Voxel Energy,winter-2026,active
 netter.ai,Netter,spring-2026,active
@@ -4495,7 +4457,6 @@ sequencemkts.com,Sequence Markets,winter-2026,active
 doomersion.com,Doomersion,winter-2026,active
 o11.ai,o11,winter-2026,active
 anchorhead.ai,Anchorhead,winter-2026,active
-tryremy.ai,Remy AI,winter-2026,active
 chasi.ai,Chasi,winter-2026,active
 goekpa.com,Ekpa,summer-2026,active
 getbalance.ai,Balance,winter-2026,active
@@ -4504,7 +4465,7 @@ general.legal,General Legal,winter-2026,active
 corelayer.com,Corelayer,winter-2026,active
 booko.com,Booko,winter-2026,active
 foreman.co,Foreman,winter-2026,active
-myturnstone.ai,Turnstone,winter-2026,active
+turnstone.bot,Turnstone,winter-2026,active
 squid.energy,Squid,winter-2026,active
 inth.com,Inth,spring-2026,active
 fed10.ai,Fed10,winter-2026,active
@@ -4521,10 +4482,9 @@ pingdream.com,Dream,summer-2026,active
 tsenta.com,Tsenta,summer-2026,active
 copperlane.ai,Copperlane,winter-2026,active
 controlseat.com,Control Seat,summer-2026,active
-talkingcomputers.ai,Talking Computers,winter-2026,active
 veriad.com,Veriad,winter-2026,active
 tryvela.ai,Vela,winter-2026,active
-cova.care,Cova,summer-2026,active
+carewithcova.com,Cova,summer-2026,active
 mochacare.com,MochaCare,winter-2026,active
 voygr.tech,VOYGR,winter-2026,active
 pothlabs.com,Poth Labs,summer-2026,active
@@ -4546,7 +4506,7 @@ dispatch.space,Dispatch,spring-2026,active
 superpenguin.ai,Carrot Labs,winter-2026,active
 unifold.io,Unifold,winter-2026,active
 ae-dyn.com,Applied Electrodynamics  Inc.,summer-2026,active
-wayco.ai,Wayco,winter-2026,active
+casehelp.com,Wayco,winter-2026,active
 shofo.ai,Shofo,winter-2026,active
 openvector.com,OpenVector,summer-2026,active
 remix.re,Remix,winter-2026,active
@@ -4581,9 +4541,8 @@ twolabs.ai,Twolabs,spring-2026,active
 lightsprint.ai,LightSprint,spring-2026,active
 discoveredmaterials.com,Discovered Materials,spring-2026,active
 trysaffron.ai,Saffron,spring-2026,active
-trychert.com,Chert,spring-2026,active
+chert.dev,Chert,spring-2026,active
 ninefives.com,Nine Fives,spring-2026,active
-standardgaussian.com,Standard Gaussian,spring-2026,active
 inloop-robotics.com,InLoop Robotics,spring-2026,active
 getdayjob.ai,Dayjob,spring-2026,active
 thecompany.company,The Company Company,fall-2026,active
@@ -4598,6 +4557,7 @@ superlog.sh,Superlog,spring-2026,active
 govguard.com,GovGuard,spring-2026,active
 kinro.com,Kinro,spring-2026,active
 junocompanion.com,Juno,spring-2026,active
+microsandbox.dev,microsandbox,spring-2027,active
 zolvo.com,Zolvo,spring-2026,active
 interfaze.ai,Interfaze,spring-2026,active
 elyrasystems.com,Elyra,spring-2026,active
@@ -4606,7 +4566,7 @@ wealor.ai,Wealor,spring-2026,active
 gethevn.com,HEVN  inc,spring-2026,active
 kelai.ai,KelAI,spring-2026,active
 deepinteractions.ai,Deep Interactions,spring-2026,active
-baymachines.com,BayMachines,spring-2026,active
+baymachines.com,BAYMACHINES,spring-2026,active
 pavoot.com,Pavoot,spring-2026,active
 madrone.cool,Madrone,spring-2026,active
 shotwell.ai,shotwell.ai,spring-2026,active
@@ -4660,13 +4620,13 @@ decuff.ai,decuff,spring-2026,active
 tday.com,tday.com,spring-2026,active
 general-instinct.com,General Instinct,spring-2026,active
 valctrl.com,ValCtrl,spring-2026,active
-reasonmachines.com,Reason Machines,fall-2026,active
+reason.bot,Reason,fall-2026,active
 zibralabs.ai,Zibra Labs,spring-2026,active
 plan0.ai,PLAN0 AI,spring-2026,active
 usecollarai.com,Collar,fall-2026,active
 armature.tech,Armature,spring-2026,active
 soriaanalytics.com,Soria,spring-2026,active
-aseonlabs.com,Aseon Labs,spring-2026,active
+aseon.com,Aseon Labs,spring-2026,active
 walter.one,Walter,spring-2026,active
 chronicle-labs.com,Chronicle Labs,spring-2026,active
 tasklet.ai,Tasklet,spring-2026,active
@@ -4674,7 +4634,7 @@ watolabs.com,Wato,spring-2026,active
 kuli.one,Kuli,spring-2026,active
 tryardent.com,Ardent,spring-2026,active
 getbiostack.com,BioStack Platforms,spring-2026,active
-silmaril.dev,Silmaril,spring-2026,active
+silmaril.security,Silmaril,spring-2026,active
 joincurrent.io,Current,spring-2026,active
 saudara.ai,Saudara AI,spring-2026,active
 memory.store,Memory Store,spring-2026,active
@@ -4720,7 +4680,7 @@ latticehealthai.com,Lattice Health,spring-2026,active
 tryastraea.com,Astraea,spring-2026,active
 arlo1.com,Arlo Industries,spring-2026,active
 pumpgtm.com,PumpGTM,spring-2026,active
-tridentsecurity.io,Trident,summer-2026,active
+trident.security,Trident,summer-2026,active
 flowscope.com,flowscope,spring-2026,active
 klaimee.ai,Klaimee,spring-2026,active
 elbic.com,elbic (formerly KugelAudio),spring-2026,active
@@ -4782,7 +4742,6 @@ musicarena.io,MusicArena,summer-2026,active
 bernardhq.com,Bernard,summer-2026,active
 trystudio.ai,Studio,summer-2026,active
 prized.dev,Prized,summer-2026,active
-tryrote.com,Rote,winter-2027,active
 orchestra.ai,Orchestra,summer-2026,active
 synapsesemi.org,Synapse Semiconductor,summer-2026,active
 speko.com,Speko,summer-2026,active
@@ -4792,7 +4751,7 @@ jcode.sh,Jcode,summer-2026,active
 insurf.io,Insurf,summer-2026,active
 impact-drones.com,IMPACT Drones,summer-2026,active
 verdantapp.com,Verdant,summer-2026,active
-generalcontextlabs.com,General Context Labs,summer-2026,active
+generalcontextlabs.com,General Context,summer-2026,active
 lyon.so,Lyon,fall-2026,active
 rise-reforming.com,Rise Reforming,summer-2026,active
 floracene.com,Floracene,summer-2026,active
@@ -4825,7 +4784,6 @@ manifoldindustries.ai,Manifold,summer-2026,active
 rasyn.ai,Rasyn,summer-2026,active
 alkera.ai,Alkera AI,fall-2026,active
 linklane.ai,LinkLane,winter-2027,active
-usedefinite.com,Definite,winter-2027,active
 callbook.ai,Callbook AI,summer-2026,active
 tarifflo.com,Tarifflo Inc.,summer-2026,active
 traceforce.ai,Traceforce,summer-2026,active
@@ -4834,8 +4792,8 @@ standardmachines.com,Standard Machines,summer-2026,active
 agencytool.com,Agency Tool Company,summer-2026,active
 snowstone.ai,Snowstone,summer-2026,active
 molagri.com,Molagri,summer-2026,active
-peer-freight.com,Peer,summer-2026,active
-elitehq.ai,Elite,summer-2026,active
+peerfreight.ai,Peer,summer-2026,active
+elitecompany.co,Elite,summer-2026,active
 flowmanual.com,FlowManual,summer-2026,active
 talentpluto.com,Pluto,summer-2026,active
 machine0.io,machine0,summer-2026,active
@@ -4853,7 +4811,7 @@ usealmanac.com,Almanac,summer-2026,active
 whitespacehq.ai,Whitespace,summer-2026,active
 useclick.ai,Click,summer-2026,active
 akonlabs.com,Akon Labs,summer-2026,active
-heygradon.com,Gradon,fall-2026,active
+gradon.ai,Gradon,fall-2026,active
 aktoria.com,Aktoria Robotics,summer-2026,active
 rational.to,Rational,summer-2026,active
 omanta.com,Omanta,summer-2026,active
@@ -4861,8 +4819,8 @@ fabraix.com,Fabraix,summer-2026,active
 getqlo.com,Qlo,summer-2026,active
 heytenor.com,Tenor,summer-2026,active
 daqstra.com,Daqstra,summer-2026,active
-risklytics.com,Risklytics,fall-2026,active
-latolabs.io,LATO,summer-2026,active
+risklytics.com,Risklytics,winter-2027,active
+lato.com,LATO,summer-2026,active
 neuromorphic.vision,Neuromorphic,summer-2026,active
 neuronindustries.com,Neuron Industries,summer-2026,active
 arbital.xyz,Arbital,summer-2026,active
@@ -4880,7 +4838,7 @@ lucaiq.com,Luca IQ,summer-2026,active
 pacificmachines.com,Pacific,summer-2026,active
 bear.inc,Bear,summer-2026,active
 executor.sh,Executor,summer-2026,active
-waybill.to,Waybill,summer-2026,active
+hellokaju.com,Kaju,summer-2026,active
 ronanrx.com,RonanRx Inc.,summer-2026,active
 marengox.com,Marengo,summer-2026,active
 lumeria.com,Lumeria,summer-2026,active
@@ -4896,7 +4854,7 @@ radley.health,Radley,summer-2026,active
 caregp.com.au,Care GP,winter-2027,active
 praxisrobotics.io,Praxis Robotics,summer-2026,active
 levocred.com,Levocred AI,summer-2026,active
-axelrodlabs.com,Axelrod,summer-2026,active
+axelrod.com,Axelrod,summer-2026,active
 trycarsignal.com,CarSignal,summer-2026,active
 decawork.ai,Decawork,summer-2026,active
 getpennant.ai,Pennant,summer-2026,active
@@ -4935,17 +4893,18 @@ wondering.app,Wondering,summer-2026,active
 hillstar.ai,HillStar,fall-2026,active
 vernius.systems,Vernius Systems  Inc.,summer-2026,active
 onecli.sh,OneCLI,summer-2026,active
-nex.ai,Nex,summer-2026,active
+tally.so,Sidekick,summer-2026,active
 dawnxr.com,Dawn Industries,summer-2026,active
 cuebench.dev,CueBench,summer-2026,active
 autoresearch.inc,Autoresearch  Inc.,summer-2026,active
 robocurve.org,Robocurve,summer-2026,active
 salemroboticsinc.com,Salem Robotics Inc,summer-2026,active
 allia.health,Allia Health,summer-2026,active
+sisyphuslabs.ai,Sisyphus Labs,winter-2027,active
 osseus.ai,Osseus,summer-2026,active
 hardwareintelligence.ai,hardware intelligence,summer-2026,active
 vorflux.ai,Vorflux,fall-2026,active
-thebillow.ai,Billow AI Labs,summer-2026,active
+thebillow.ai,Billow,summer-2026,active
 atomarine.co,Atomarine,summer-2026,active
 magmahq.ai,Magma,summer-2026,active
 grep.ai,Grep AI,fall-2026,active
@@ -4973,8 +4932,8 @@ chempilot.ai,ChemPilot.ai,fall-2026,active
 veeza.ai,Veeza AI,fall-2026,active
 petrichorbio.com,Petrichor,fall-2026,active
 kailashlabs.com,Kailash Labs,fall-2026,active
-reific.co,Reific,fall-2026,active
-toposlab.com,Topos,fall-2026,active
+reific.com,Reific,fall-2026,active
+swarmageddon.ai,Swarmageddon,fall-2026,active
 saccade.health,Saccade,fall-2026,active
 agent37.com,Agent 37,fall-2026,active
 openscaffold.ai,OpenScaffold,fall-2026,active
@@ -5022,6 +4981,7 @@ myhelios.com,Helios Intelligence,fall-2026,active
 invertix.ai,Invertix,fall-2026,active
 ravenphone.com,Raven,fall-2026,active
 openactuation.com,Open Actuation,fall-2026,active
+mogura.ai,Mogura,fall-2026,active
 dydema.com,Dydema,fall-2026,active
 plek.ai,Plek AI,fall-2026,active
 repovive.com,Repovive,fall-2026,active
@@ -5031,7 +4991,7 @@ quivly.ai,Quivly AI,fall-2026,active
 ordolabs.ai,Ordo Labs,fall-2026,active
 runpraxis.ai,Praxis,fall-2026,active
 shepherdrobotics.ai,Shepherd Robotics,fall-2026,active
-deployrobotics.co,Deploy,fall-2026,active
+deployrobotics.co,Deploy Robotics,fall-2026,active
 lucebox.com,Lucebox,winter-2027,active
 kairoxsys.com,Kairox Systems,fall-2026,active
 caladh.com,Caladh,fall-2026,active
@@ -5072,6 +5032,7 @@ archangelhealth.ai,Archangel Health,fall-2026,active
 hiyam.ai,Yam,fall-2026,active
 ailitrail.com,Ailit,fall-2026,active
 native.no,Native,fall-2026,active
+hexera.ai,Hexera,winter-2027,active
 shireintelligence.com,Shire Intelligence,fall-2026,active
 silicamachines.com,Silica,fall-2026,active
 runlatent.ai,Latent,fall-2026,active
@@ -5112,7 +5073,7 @@ tilion.com,Tilion,fall-2026,active
 tryclean.ai,Clean,fall-2026,active
 blinka.co,Blinka,fall-2026,active
 rezora.io,Rezora IO,fall-2026,active
-volaren.ai,Volaren,fall-2026,active
+volaren.com,Volaren,fall-2026,active
 joinspine.ai,Spine,fall-2026,active
 elithia.com,Elithia,fall-2026,active
 useterse.ai,Terse,fall-2026,active
@@ -5136,7 +5097,8 @@ canos.ai,Canos,fall-2026,active
 hellotrepo.com,Trepo,fall-2026,active
 hundred.systems,Hundred,fall-2026,active
 ninesrobotics.ai,Nines,fall-2026,active
-get-stasis.com,STASIS,fall-2026,active
+nutationresearch.com,Nutation Research,fall-2026,active
+wearstasis.com,STASIS,fall-2026,active
 tilo.so,Tilo,fall-2026,active
 kairoshealthai.com,Kairos Health,fall-2026,active
 withkiwi.ai,Kiwi,fall-2026,active
@@ -5151,7 +5113,7 @@ prototypes.fun,Proto,fall-2026,active
 maritime.sh,Maritime,fall-2026,active
 spm.us,Super Powers Mobility (SPM),fall-2026,active
 deepmark.me,DeepMark,fall-2026,active
-flashdrive.ai,FlashDrive,fall-2026,active
+flashdrive.com,FlashDrive,fall-2026,active
 plyxl.com,Plyxl,winter-2027,active
 boxes.dev,Boxes.dev,fall-2026,active
 gojinko.com,Jinko,fall-2026,active
@@ -5161,18 +5123,37 @@ keresaero.com,Keres,fall-2026,active
 aikidotechnologies.com,Aikido Technologies,fall-2026,active
 spacesheep.dev,Spacesheep,fall-2026,active
 godpack.com,Godpack,winter-2027,active
-championeffect.com,ChampionEffect Inc.,fall-2026,active
+championeffect.com,ChampionEffect,fall-2026,active
 nuumrobotics.com,Nuum Robotics,winter-2027,active
+sculpta.bio,Sculpta,winter-2027,active
 gatherhq.com,GatherHQ,fall-2026,active
 tesser.sh,Tesser,winter-2027,active
+mayter.ai,Mayter,winter-2027,active
 colony.tech,Colony,winter-2027,active
 xulux.ai,Xulux,winter-2027,active
+loandock.com,Loandock,winter-2027,active
 spitalabs.com,SPITA Labs,winter-2027,active
+cloudfield.ai,Cloudfield,winter-2027,active
+protoflow.ai,ProtoFlow AI,winter-2027,active
+agentweb.us,AgentWeb,winter-2027,active
 datanodelabs.com,DataNode,winter-2027,active
-clusy.io,Clusy Inc.,winter-2027,active
+fluid.sh,Fluid,winter-2027,active
 meetluminary.ai,Luminary,winter-2027,active
 viberobotics.co,Vibe Robotics,winter-2027,active
+calmea.com,calmea,winter-2027,active
+phaserobotics.cc,Phase Robotics,winter-2027,active
 asterlinetrading.com,Asterline,winter-2027,active
+brookset.com,Brookset,winter-2027,active
 tryrender.ai,Render,winter-2027,active
 opsis.app,Opsis,winter-2027,active
 hiroindustries.com,HIRO Industries,winter-2027,active
+before.co,Before Health,winter-2027,active
+melso.ai,Melso,winter-2027,active
+usejog.com,Jog,winter-2027,active
+satorusgroup.com,Satorus Group,winter-2027,active
+trytorque.ai,Torque,winter-2027,active
+pancake.ai,Pancake,winter-2027,active
+infinilearn.com,Infinilearn,winter-2027,active
+usesesa.com,SESA,winter-2027,active
+paradigmmachines.ai,Paradigm Machines,winter-2027,active
+archean.bio,Archean Sciences,winter-2027,active
